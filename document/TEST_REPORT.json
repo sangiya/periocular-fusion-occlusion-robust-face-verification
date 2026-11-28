@@ -1,22 +1,28 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "release_guards": {
     "tests": 9,
     "failures": 0
   },
   "CPU_pipeline_recovery": {
     "tests": 15,
-    "failures": 0
+    "failures": 0,
+    "environment": "existing manus/data_plan/.venv; system Python does not contain torch"
   },
-  "code_compile": "passed",
+  "code_compile": {
+    "python_files": 48,
+    "status": "passed"
+  },
   "training_started": false,
-  "independent_figures": {
-    "raw_score_files": 120,
-    "byte_identical_figures": 5
+  "inline_figures": {
+    "figures": 5,
+    "both_venue_sources_checked": true,
+    "data_audit": "INLINE_FIGURE_AUDIT.json"
   },
-  "paired_interval_reconstruction": {
-    "comparisons": 10,
-    "passed": true
+  "source_zip_compilation": {
+    "ieee_main": 10,
+    "ieee_supplement": 3,
+    "arxiv_combined": 13
   },
-  "figure_interval_audits": "Prior independent audit records retained; their result/source/figure inputs are unchanged by repository cleanup."
+  "note": "No result, frozen manifest or executed training/evaluation source bytes changed."
 }

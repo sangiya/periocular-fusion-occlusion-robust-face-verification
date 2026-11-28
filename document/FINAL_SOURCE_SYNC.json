@@ -1,41 +1,45 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "status": "passed",
+  "base_commit": "8ca328bc3ca57adf6028ce18965d1eb999a22a97",
+  "main_scientific_text_change": "Latest author-approved wording, spacing fix and targeted grammar/interpretation corrections; all numeric table rows and references preserved.",
   "source_archive_builds": [
     {
       "folder": "submission_ieee",
       "entry_point": "main.tex",
       "pages": 10,
-      "fresh_source_archive_compile": "passed on 2026-11-28 after layout-only source-note/abstract correction",
-      "PDF_text_matches_canonical": true
+      "fresh_source_archive_compile": "passed, pdfLaTeX, three passes"
     },
     {
       "folder": "submission_ieee",
       "entry_point": "supplement.tex",
       "pages": 3,
-      "fresh_source_archive_compile": "passed after source-note removal on 2026-11-28",
-      "PDF_text_matches_canonical": true
+      "fresh_source_archive_compile": "passed, pdfLaTeX, three passes"
     },
     {
       "folder": "submission_arxiv",
       "entry_point": "main.tex",
       "pages": 13,
-      "fresh_source_archive_compile": "passed after source-note removal on 2026-11-28",
-      "PDF_text_matches_canonical": true
+      "fresh_source_archive_compile": "passed, pdfLaTeX, three passes"
     }
   ],
-  "supplement_basis": "Latest author-approved upload, with exactly two local recovery clarifications. Main pointer changed from Section IX to VIII.",
-  "numerical_table_values_unchanged": 65,
+  "main_tables": 10,
+  "supplement_tables": 3,
   "references": 38,
-  "figure_PDFs_identical_across_venues": 6,
+  "inline_main_figures": 5,
+  "main_source_zip_members": [
+    "main.tex",
+    "IEEEtran.cls"
+  ],
+  "arxiv_source_zip_members": [
+    "main.tex",
+    "supplement_body.tex",
+    "IEEEtran.cls",
+    "fig_gated_architecture.pdf"
+  ],
+  "word_exports": "regenerated from current sources; editable single-column layout",
   "current_primary_result_grid": 15,
-  "retained_current_result_manifest_and_signed_core_source_bytes_unchanged_from_base_commit": true,
-  "base_commit": "669c708642f5aa1c121e99a53c6be8f892460eaa",
-  "main_scientific_text_change": "Supplemental Section IX -> VIII only.",
+  "new_training_or_inference": false,
   "public_submission_performed": false,
-  "author_supplement_wording_approved": true,
-  "unresolved_clearance": "Image-use permissions, consent and the applicable ethics-review requirement remain unverified; no committee approval or exemption claimed.",
-  "source_note_status": "Removed from all supporting-material versions at author request, 28 November 2026.",
-  "repository_cleanup_record": "document/REPOSITORY_CLEANUP.json",
-  "shared_tree_scope": "Latest manuscripts and full current reproducibility evidence. Private submission forms and superseded editorial records excluded."
+  "unresolved_clearance": "Image-use permissions, consent, applicable ethics-review requirement and author disclosure compliance remain unverified."
 }

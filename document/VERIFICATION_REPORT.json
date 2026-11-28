@@ -21,7 +21,8 @@
       "headline_mean_SD_cells": 200,
       "references": 38,
       "venue_source_alignment": true,
-      "source_archives": 2,
+      "source_archives": 3,
+      "inline_main_figures": 5,
       "compiled_PDF_bindings": 3,
       "supplement_SFace_AUC_cells": 10
     }

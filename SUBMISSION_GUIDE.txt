@@ -1,47 +1,44 @@
-CURRENT MANUSCRIPT FILE GUIDE - 28 NOVEMBER 2026
+CURRENT MANUSCRIPT FILE GUIDE - 29 NOVEMBER 2026
 
 IEEE T-BIOM
-  Main PDF: submission_ieee/IEEE_TBIOM_Paper.pdf (10 pages)
-  Separate supplement: submission_ieee/IEEE_TBIOM_Supplement.pdf (3 pages)
-  LaTeX: submission_ieee/main.tex and submission_ieee/supplement.tex
-  Source upload: submission_ieee/IEEE_TBIOM_Source.zip
-  Editable copies: IEEE_TBIOM_Paper.docx and IEEE_TBIOM_Supplement.docx
-  The source ZIP contains two TeX files and six used vector figures.
-  Compile main.tex and supplement.tex separately with XeLaTeX.
+Main LaTeX upload: submission_ieee/IEEE_TBIOM_Source.zip
+  Exactly main.tex and IEEEtran.cls. All five graphs are inline PGFPlots.
+  Select pdfLaTeX and main.tex. No separate main-paper image upload is needed.
+Main review PDF: submission_ieee/IEEE_TBIOM_Paper.pdf (10 pages).
+Supplementary Material for Review: submission_ieee/IEEE_TBIOM_Supplement.pdf (3 pages).
+Optional supplement source: submission_ieee/IEEE_TBIOM_Supplement_Source.zip
+  supplement.tex, IEEEtran.cls, fig_gated_architecture.pdf.
+Current editable Word exports are provided; their pagination differs from the PDF.
 
 arXiv
-  Local review PDF: submission_arxiv/arXiv_Preprint.pdf (13 pages)
-  Source upload: submission_arxiv/arXiv_Source.zip
-  Select main.tex and XeLaTeX, with a supported TeX Live version (2025
-  was checked). main.tex includes supplement_body.tex. The supporting
-  material is appended, not a second top-level article.
-  The source ZIP contains both TeX files and six used vector figures.
-  Bibliography entries are inline; no .bib or .bbl file is used.
-  Upload the source ZIP rather than the full research archive. Review the
-  actual server-generated PDF before completing a submission.
+Source upload: submission_arxiv/arXiv_Source.zip
+  main.tex, supplement_body.tex, IEEEtran.cls, fig_gated_architecture.pdf.
+Select pdfLaTeX and main.tex. The same main-paper text and supporting material
+are compiled together into arXiv_Preprint.pdf (13 pages).
+Bibliography is inline; no BibTeX run, .bib or .bbl is needed.
+Inspect the server-generated PDF before completing any submission.
 
-RESEARCH REPOSITORY
-  README.md identifies the current paper and source-code entry points.
-  WINDOWS_REPRODUCTION_GUIDE.md explains the preserved CPU execution layout.
-  manifests/README.txt distinguishes final protocols from cleaning inputs.
-  Run python code/verify_results.py to check the archived result arithmetic.
-  Source images, pretrained models and full trained checkpoints are excluded.
+REPRODUCIBILITY
+python code/verify_results.py
+python -m unittest discover -s code/tests -v
+python tools/package_release.py --check
+python tools/inline_figures.py --check  (NumPy required)
+
+All 15 CPU models and current results remain unchanged. No new inference or
+training was performed for this final manuscript synchronization. Standalone
+plot PDFs are retained as reproducibility assets, not main-upload dependencies.
+Source face images, pretrained model weights and full trained checkpoints
+are excluded. The supplement retains the architecture diagram.
 
 STATUS
-  The dated source-list note has been removed. The abstract keeps reliable
-  performance together with an ordinary space. Current paper and supplement
-  results, figures, references and frozen protocols are aligned across venues.
-  No external submission, acceptance or data-use clearance is asserted.
-  Complete image-use permissions, participant consent and the applicable
-  ethics-review requirement remain unverified. The author reports no committee
-  review; no formal approval or exemption is claimed.
+Current wording, numeric tables, references and supporting material are aligned
+across IEEE and arXiv. Build and source-sync reports record actual checks.
+The source uses a nonbreaking space between guarantee and reliable.
+No external submission, acceptance or data-use clearance is asserted.
+Complete image-use permissions, participant consent and the applicable
+ethics-review requirement remain unverified; no committee review, formal
+approval or exemption is claimed. Disclosure compliance requires author review.
 
-Official guidance last checked 23 November 2026:
-  https://ieee-biometrics.org/publications/t-biom/author-instructions/
-  https://info.arxiv.org/help/submit_tex.html
-  https://info.arxiv.org/help/faq/texlive.html
-
-Submission-only administration and old editorial revision records have been
-removed from the shared tree. The author's local submission bundles and a
-verified external recovery archive preserve the removed files. See
-  document/REPOSITORY_CLEANUP.json
+Official instructions are linked from the journal and arXiv sites; local
+compilation is not portal validation. Submission administration is kept outside
+the public research tree. Earlier versions remain recoverable in Git history.

@@ -1,51 +1,47 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
+  "compiler": "pdfLaTeX, TeX Live 2026 (TinyTeX v2026.11)",
   "inputs": {
-    "submission_ieee/fig_auc_cross_dataset.pdf": "8b41719e1a2184a76481349493ce1e45ad58479210660dcefc301683ead8c8ef",
+    "submission_ieee/IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
+    "submission_ieee/main.tex": "8f09aeb9c004c74f80988d786adfb790bfca40f2df156553c9483516f0e8ba4e",
     "submission_ieee/fig_gated_architecture.pdf": "7d7ccffd3d4b8a3b454f174a24da127e223d6f2a3a0476bee2d4dd51873a062d",
-    "submission_ieee/fig_mfr2_roc.pdf": "ee42a96e84af8f9cd57c1a0d5887746c6fc30f7c8de44882d7f49f5ae3e1c651",
-    "submission_ieee/fig_rof_masked_roc.pdf": "2e5cc4147c03965e8bc7ea0ab10821ffd3effef8a02cfbb75288c048b81bd0ee",
-    "submission_ieee/fig_rof_masked_scores.pdf": "8f2955c4f5c792c0be40869472f6a4ee29db3e3b7e7e41084bc612c421037336",
-    "submission_ieee/fig_rof_sunglasses_roc.pdf": "54a55a61d472ab94e972e553c25a42c4130d63ba824f1c1c6a55998a9f8fe74d",
-    "submission_ieee/main.tex": "619abb6c63c011d4d8e41926defcf62771205f8d4cbfdf2c4148348449030ca3",
-    "submission_ieee/supplement.tex": "84a8c20982074da7c686bba9b3ca1db4605321022de4e58caad8cf7cb6358407",
-    "submission_arxiv/fig_auc_cross_dataset.pdf": "8b41719e1a2184a76481349493ce1e45ad58479210660dcefc301683ead8c8ef",
+    "submission_ieee/supplement.tex": "77c2cf620a2f055706fcdeef0efe1804d856614628a745da5d16afb4bf450f43",
+    "submission_arxiv/IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
     "submission_arxiv/fig_gated_architecture.pdf": "7d7ccffd3d4b8a3b454f174a24da127e223d6f2a3a0476bee2d4dd51873a062d",
-    "submission_arxiv/fig_mfr2_roc.pdf": "ee42a96e84af8f9cd57c1a0d5887746c6fc30f7c8de44882d7f49f5ae3e1c651",
-    "submission_arxiv/fig_rof_masked_roc.pdf": "2e5cc4147c03965e8bc7ea0ab10821ffd3effef8a02cfbb75288c048b81bd0ee",
-    "submission_arxiv/fig_rof_masked_scores.pdf": "8f2955c4f5c792c0be40869472f6a4ee29db3e3b7e7e41084bc612c421037336",
-    "submission_arxiv/fig_rof_sunglasses_roc.pdf": "54a55a61d472ab94e972e553c25a42c4130d63ba824f1c1c6a55998a9f8fe74d",
-    "submission_arxiv/main.tex": "f46889fc8a6aae47e43f3988f5723da85a440f41527af68c86371fdbb1828ba5",
+    "submission_arxiv/main.tex": "849ac99991d13fc8336ecfdebee82ca7c0a5dbd6658f7a373aecf3054b2b17d4",
     "submission_arxiv/supplement_body.tex": "579895e8192ad8c5fa60f7cdef5f7ef418efba11b1cf5ff8364e42879612e470"
   },
   "pdfs": [
     {
       "file": "submission_ieee/IEEE_TBIOM_Paper.pdf",
-      "sha256": "94e3668db35fea91f7c518273af6b67a181c2e2b0da92f68046a6db81c71ff7e",
+      "sha256": "d121438ecd5dcfdd17e927d9f2ad127eda2d20d851ca5bcbad1ae72454713c59",
       "pages": 10,
       "overfull_boxes": 0,
       "missing_characters": 0,
       "undefined_citations_or_references": false,
-      "source_archive_compile": "Recompiled for 2026-11-28 layout fix; extracted-source ZIP build checked separately."
+      "source_archive_compile": "passed: extracted source ZIP, three pdfLaTeX passes on 2026-11-29",
+      "underfull_messages": 2
     },
     {
       "file": "submission_ieee/IEEE_TBIOM_Supplement.pdf",
-      "sha256": "52c9538917809598767171c664324dedc8dafeac09bb55ddf74b86b75756b677",
+      "sha256": "0f434ed7a399bf15c60dd6af7c5105b21537406e72509ab452d2e48d8ea70b7b",
       "pages": 3,
       "overfull_boxes": 0,
       "missing_characters": 0,
       "undefined_citations_or_references": false,
-      "source_archive_compile": "Rebuilt after author-requested dated source-note removal; archive compilation checked separately."
+      "source_archive_compile": "passed: extracted source ZIP, three pdfLaTeX passes on 2026-11-29",
+      "underfull_messages": 0
     },
     {
       "file": "submission_arxiv/arXiv_Preprint.pdf",
-      "sha256": "e03a62270a13b7a6bdbca8658627d3316040429382ef7599a62e49d32c242095",
+      "sha256": "b332f28873b880affa07a8bfa7c41e114419fb2232c9dbcb8724605874444a82",
       "pages": 13,
       "overfull_boxes": 0,
       "missing_characters": 0,
       "undefined_citations_or_references": false,
-      "source_archive_compile": "Rebuilt after author-requested dated source-note removal; archive compilation checked separately."
+      "source_archive_compile": "passed: extracted source ZIP, three pdfLaTeX passes on 2026-11-29",
+      "underfull_messages": 2
     }
   ],
-  "validation": "Local builds checked after removal of the dated source-list note. Main-paper abstract spacing fix retained; scientific content and ethics paragraphs unchanged. Not portal validation."
+  "validation": "Extracted source ZIP builds; main-paper inline plots; source tables and references synchronized. No portal submission performed."
 }

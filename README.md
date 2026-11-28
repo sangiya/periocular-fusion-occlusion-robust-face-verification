@@ -2,7 +2,7 @@
 
 Research by **Sangiya Pararajasingham**, Independent Researcher. [ORCID](https://orcid.org/0009-0005-3407-2154).
 
-This repository contains the current manuscripts, training and evaluation code, frozen protocols, recorded scores and verification tools. Updated 28 November 2026. Journal/arXiv submission and acceptance are not asserted.
+This repository contains the current manuscripts, training and evaluation code, frozen protocols, recorded scores and verification tools. Updated 29 November 2026. Journal/arXiv submission and acceptance are not asserted.
 
 ## Read the paper
 
@@ -11,7 +11,7 @@ This repository contains the current manuscripts, training and evaluation code, 
 | IEEE T-BIOM manuscript | [Paper, 10 pages](submission_ieee/IEEE_TBIOM_Paper.pdf) and [Supplement, 3 pages](submission_ieee/IEEE_TBIOM_Supplement.pdf) | [LaTeX](submission_ieee/main.tex), [Supplement LaTeX](submission_ieee/supplement.tex), [Paper Word](submission_ieee/IEEE_TBIOM_Paper.docx), [Supplement Word](submission_ieee/IEEE_TBIOM_Supplement.docx) |
 | arXiv preprint version | [Paper with supporting material, 13 pages](submission_arxiv/arXiv_Preprint.pdf) | [LaTeX](submission_arxiv/main.tex), [Supporting material](submission_arxiv/supplement_body.tex) |
 
-The [IEEE source ZIP](submission_ieee/IEEE_TBIOM_Source.zip) and [arXiv source ZIP](submission_arxiv/arXiv_Source.zip) each contain two TeX files and six used vector figures. The arXiv version appends the supporting material; the IEEE version keeps it separate. References are included in the TeX files. See [the file guide](SUBMISSION_GUIDE.txt).
+The [IEEE main source ZIP](submission_ieee/IEEE_TBIOM_Source.zip) contains only `main.tex` and the unmodified `IEEEtran.cls`: all five graphs are drawn inside the source with PGFPlots. Upload the [supplement PDF](submission_ieee/IEEE_TBIOM_Supplement.pdf) separately; its [source ZIP](submission_ieee/IEEE_TBIOM_Supplement_Source.zip) is also available. The [arXiv source ZIP](submission_arxiv/arXiv_Source.zip) contains `main.tex`, `supplement_body.tex`, `IEEEtran.cls`, and the architecture PDF. Compile with **pdfLaTeX**. The arXiv version appends the same supporting material; IEEE keeps it separate. References are inline. See [the file guide](SUBMISSION_GUIDE.txt).
 
 ## Verify the recorded results
 
@@ -69,3 +69,5 @@ The author confirms no external funding, no competing interests and no ethics co
 Use [CITATION.cff](CITATION.cff) to cite the research software and manuscript. Software licensing is recorded in [code/LICENSE](code/LICENSE); the existing data/documentation licence is in [LICENSE](LICENSE). These licences do not grant rights to third-party dataset images or pretrained weights.
 
 Only current paper versions and current result families are kept in the shared tree. The [cleanup record](document/REPOSITORY_CLEANUP.json) documents removal of submission-only administration, superseded editorial records and generated test output. Previous versions remain recoverable through Git history.
+
+The current inline figures can be checked with `python tools/inline_figures.py --check` (NumPy required). Standalone figure PDFs remain reproducibility assets; the main-paper upload does not depend on them. The Word copies were regenerated from the current sources; they use an editable single-column layout, and the IEEE PDF remains authoritative.

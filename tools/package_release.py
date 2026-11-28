@@ -24,7 +24,8 @@ def source_files(folder,entrypoints):
         for figure in re.findall(r'\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}',text):
             if Path(figure).name!=figure:raise ValueError('Expected flat figure path: '+figure)
             items[figure]=(folder/figure).read_bytes()
-    assert len(items)==8 and sum(n.endswith('.tex') for n in items)==2 and sum(n.endswith('.pdf') for n in items)==6
+        if re.search(r'\\documentclass(?:\[[^]]*\])?\{IEEEtran\}',text):
+            items['IEEEtran.cls']=(folder/'IEEEtran.cls').read_bytes()
     return items
 
 def payloads(root):
@@ -49,10 +50,10 @@ def main():
         assert set(data)==set(manifest['files']),'Packaged membership changed'
         for name,contents in data.items():assert manifest['files'][name]=={'sha256':hashlib.sha256(contents).hexdigest(),'bytes':len(contents)},name
         print('Final release manifest: ALL CHECKS PASSED ('+str(len(data))+' files)');return
-    for folder,entries,archive in [('submission_ieee',['main.tex','supplement.tex'],'IEEE_TBIOM_Source.zip'),('submission_arxiv',['main.tex'],'arXiv_Source.zip')]:
+    for folder,entries,archive in [('submission_ieee',['main.tex'],'IEEE_TBIOM_Source.zip'),('submission_ieee',['supplement.tex'],'IEEE_TBIOM_Supplement_Source.zip'),('submission_arxiv',['main.tex'],'arXiv_Source.zip')]:
         directory=root/folder;zip_bytes(directory/archive,source_files(directory,entries))
     if args.sources_only:
-        print('Final IEEE and arXiv source ZIPs rebuilt: two TeX files and six used figure PDFs each.');return
+        print('Final source ZIPs rebuilt: IEEE main (2 files), separate supplement (3 files), arXiv (4 files).');return
     archive=(args.output or root.parent/'publication_release_final.zip').resolve()
     if archive.is_relative_to(root):raise SystemExit('Release ZIP must be outside its input directory')
     data=payloads(root)
