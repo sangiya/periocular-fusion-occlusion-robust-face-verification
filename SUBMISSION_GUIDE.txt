@@ -42,9 +42,3 @@ approval or exemption is claimed. Disclosure compliance requires author review.
 Official instructions are linked from the journal and arXiv sites; local
 compilation is not portal validation. Submission administration is kept outside
 the public research tree. Earlier versions remain recoverable in Git history.
-
-DATA AVAILABILITY FORM
-The main manuscript now contains a clickable public GitHub repository link in
-the Reproducibility section. After uploading this updated manuscript, select
-"I have included a link in my manuscript." The repository-deposit DOI option
-can remain unchecked; no dataset DOI is claimed.

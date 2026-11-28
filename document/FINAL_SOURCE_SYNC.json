@@ -46,6 +46,5 @@
     "IEEEtran.cls"
   ],
   "inline_supplement_figures": 1,
-  "supplement_change": "Architecture converted to inline TikZ in both supporting-material sources; text, captions and numeric table values preserved.",
-  "data_availability_link": "Clickable public GitHub repository link added to Reproducibility in IEEE and arXiv main sources; no dataset DOI claimed."
+  "supplement_change": "Architecture converted to inline TikZ in both supporting-material sources; text, captions and numeric table values preserved."
 }
