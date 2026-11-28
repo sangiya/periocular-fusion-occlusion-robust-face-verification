@@ -23,5 +23,10 @@
   "abstract_spacing": "guarantee~\\mbox{reliable performance}; visually and text-extraction checked",
   "scope": "Source/PDF spacing, targeted spellings, paragraph endings, numerical table/source checks and layout; not a proprietary plagiarism scan or journal clearance",
   "AI_acknowledgment_present": false,
-  "dataset_permissions_verified": false
+  "dataset_permissions_verified": false,
+  "data_availability_link": {
+    "IEEE_main_PDF": "clickable GitHub URL verified on page 9",
+    "arxiv_PDF": "clickable GitHub URL verified",
+    "DOI_claimed": false
+  }
 }

@@ -40,6 +40,7 @@ def verify_documents(root):
     assert 'Consent from individuals or full permission for images in this work could not be verified' in supp
     assert supp.count(r'\section{') == 8 and r'\section{Provenance}' in supp
     assert 'Supplemental Section VIII.' in main
+    assert r'\href{https://github.com/sangiya/periocular-fusion-occlusion-robust-face-verification}{public GitHub repository}' in main
     assert 'There was no external funding for this work.' in main and 'There are no competing interests to declare.' in main
     keys=re.findall(r'\\bibitem\{([^}]+)\}',main);seen=[]
     assert len(keys)==len(set(keys))==38
