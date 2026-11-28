@@ -46,3 +46,6 @@ The author-approved upload of 23 November 2026 supplies the eight-section suppor
 
 28 NOVEMBER LAYOUT REVISION
 The source note ends with the complete ROF/MFR2/RMFRD list and a period, kept in one column. The abstract keeps "reliable performance" on the same line. All three PDFs and both source upload ZIPs have been rebuilt; page counts and numerical results are unchanged. Source-check dates and unresolved permissions/review facts were preserved.
+
+LATEST AUTHOR REQUEST, 28 NOVEMBER
+The dated source-list note was removed from all supporting-material versions. Main/supplement page counts, numerical results and ethics statements remain unchanged.

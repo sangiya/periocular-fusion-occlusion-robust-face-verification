@@ -20,5 +20,7 @@
       "pages": 13,
       "critical_layout_checks": "passed"
     }
-  ]
+  ],
+  "latest_author_request": "Remove the dated source-list note entirely.",
+  "current_source_note_status": "absent in Word, both TeX variants and both compiled supporting PDFs"
 }

@@ -8,7 +8,7 @@
     "submission_ieee/fig_rof_masked_scores.pdf": "8f2955c4f5c792c0be40869472f6a4ee29db3e3b7e7e41084bc612c421037336",
     "submission_ieee/fig_rof_sunglasses_roc.pdf": "54a55a61d472ab94e972e553c25a42c4130d63ba824f1c1c6a55998a9f8fe74d",
     "submission_ieee/main.tex": "619abb6c63c011d4d8e41926defcf62771205f8d4cbfdf2c4148348449030ca3",
-    "submission_ieee/supplement.tex": "dae6713a54857d13955ba3e532bb5925e0bd3fedb81b41b022f237aa26924025",
+    "submission_ieee/supplement.tex": "84a8c20982074da7c686bba9b3ca1db4605321022de4e58caad8cf7cb6358407",
     "submission_arxiv/fig_auc_cross_dataset.pdf": "8b41719e1a2184a76481349493ce1e45ad58479210660dcefc301683ead8c8ef",
     "submission_arxiv/fig_gated_architecture.pdf": "7d7ccffd3d4b8a3b454f174a24da127e223d6f2a3a0476bee2d4dd51873a062d",
     "submission_arxiv/fig_mfr2_roc.pdf": "ee42a96e84af8f9cd57c1a0d5887746c6fc30f7c8de44882d7f49f5ae3e1c651",
@@ -16,7 +16,7 @@
     "submission_arxiv/fig_rof_masked_scores.pdf": "8f2955c4f5c792c0be40869472f6a4ee29db3e3b7e7e41084bc612c421037336",
     "submission_arxiv/fig_rof_sunglasses_roc.pdf": "54a55a61d472ab94e972e553c25a42c4130d63ba824f1c1c6a55998a9f8fe74d",
     "submission_arxiv/main.tex": "f46889fc8a6aae47e43f3988f5723da85a440f41527af68c86371fdbb1828ba5",
-    "submission_arxiv/supplement_body.tex": "f11cd0affca888ac7bba5658c77b29f3a7e9db2de97a2dfb30cd9f308d629ad3"
+    "submission_arxiv/supplement_body.tex": "579895e8192ad8c5fa60f7cdef5f7ef418efba11b1cf5ff8364e42879612e470"
   },
   "pdfs": [
     {
@@ -30,22 +30,22 @@
     },
     {
       "file": "submission_ieee/IEEE_TBIOM_Supplement.pdf",
-      "sha256": "f2e3c5af6ed61482cb531ee27d1f89d5f9eb3db0b7ce7f15ac3e4caf231a96b6",
+      "sha256": "52c9538917809598767171c664324dedc8dafeac09bb55ddf74b86b75756b677",
       "pages": 3,
       "overfull_boxes": 0,
       "missing_characters": 0,
       "undefined_citations_or_references": false,
-      "source_archive_compile": "Recompiled for 2026-11-28 layout fix; extracted-source ZIP build checked separately."
+      "source_archive_compile": "Rebuilt after author-requested dated source-note removal; archive compilation checked separately."
     },
     {
       "file": "submission_arxiv/arXiv_Preprint.pdf",
-      "sha256": "d57c073386feeb4a117a91a88bb3bdd179d24e72d2e70467b0c21ccb48e086c4",
+      "sha256": "e03a62270a13b7a6bdbca8658627d3316040429382ef7599a62e49d32c242095",
       "pages": 13,
       "overfull_boxes": 0,
       "missing_characters": 0,
       "undefined_citations_or_references": false,
-      "source_archive_compile": "Recompiled for 2026-11-28 layout fix; extracted-source ZIP build checked separately."
+      "source_archive_compile": "Rebuilt after author-requested dated source-note removal; archive compilation checked separately."
     }
   ],
-  "validation": "Local builds and rendered geometry confirm the complete source note stays within one column and reliable performance stays together. Scientific content and ethics wording unchanged. Not portal validation."
+  "validation": "Local builds checked after removal of the dated source-list note. Main-paper abstract spacing fix retained; scientific content and ethics paragraphs unchanged. Not portal validation."
 }

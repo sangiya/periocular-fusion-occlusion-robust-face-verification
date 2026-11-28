@@ -22,5 +22,6 @@
   "remaining_clearance": "Image permissions, consent and the applicable ethics-review requirement remain unverified. No committee approval or exemption claimed.",
   "main_paper_cross_reference_correction": "Supplemental Section IX -> VIII in both TeX files and the Word main paper; no result changes.",
   "official_guidance_checked": "2026-11-23",
-  "latest_layout_fix": "document/LAYOUT_RECHECK_2026-11-28.json"
+  "latest_layout_fix": "document/LAYOUT_RECHECK_2026-11-28.json",
+  "latest_author_request": "28 November 2026: remove the dated ROF/MFR2/RMFRD source-list note only. Scientific data and provenance/ethics paragraphs retained."
 }

@@ -13,3 +13,5 @@ Official IEEE and arXiv upload guidance was rechecked on 23 November 2026. Local
 Superseded manuscript/result sweeps remain recoverable through Git history and the separately verified local recovery archive; the active repository retains the canonical final venue files and current reproducibility artifacts.
 
 28 November layout check: the dated provenance source note is complete and stays in one column, with closing punctuation. The abstract keeps "reliable performance" together with a normal space. All three PDFs and freshly extracted upload sources were rebuilt. Scientific wording, SFace values, architecture and ethics/permissions statements are unchanged.
+
+Latest author request, 28 November: the dated source-list note was removed entirely from the Word supplement, standalone PDF and combined arXiv version. The abstract spacing fix remains. Scientific content and the full provenance/ethics paragraphs are unchanged.
