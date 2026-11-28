@@ -78,12 +78,17 @@ def verify_documents(root):
     import hashlib
     for name,plot in zip(names,inline):
         assert hashlib.sha256(plot.encode()).hexdigest()==inline_audit['figure_tex_sha256'][name]
+    architecture=re.findall(r'\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}',supp,re.S)
+    assert len(architecture)==1 and r'\includegraphics' not in supp
+    diagram_audit=json.loads((root/'document/INLINE_ARCHITECTURE_AUDIT.json').read_text())
+    assert hashlib.sha256(architecture[0].encode()).hexdigest()==diagram_audit['diagram_tex_sha256']
+    assert architecture==re.findall(r'\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}',body,re.S)
     for folder,texts,expected,archive_name in [
         (ieee,main,{'main.tex','IEEEtran.cls'},'IEEE_TBIOM_Source.zip'),
         (ieee,supp,{'supplement.tex','IEEEtran.cls'},'IEEE_TBIOM_Supplement_Source.zip'),
         (arxiv,pre+body,{'main.tex','supplement_body.tex','IEEEtran.cls'},'arXiv_Source.zip')]:
         figures=set(re.findall(r'\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}',texts))
-        assert figures==(set() if archive_name=='IEEE_TBIOM_Source.zip' else {'fig_gated_architecture.pdf'})
+        assert not figures
         for name in figures:
             assert Path(name).name==name and (folder/name).is_file()
             assert digest(ieee/name)==digest(arxiv/name)
@@ -97,4 +102,4 @@ def verify_documents(root):
     assert {r['file']:r['pages'] for r in build['pdfs']}==expected
     for item in build['pdfs']:assert digest(root/recorded_relative_path(item['file']))==item['sha256']
     assert all(not item['overfull_boxes'] and not item['missing_characters'] and not item['undefined_citations_or_references'] for item in build['pdfs'])
-    return {'main_tables':10,'supplement_tables':3,'headline_mean_SD_cells':cells,'references':38,'venue_source_alignment':True,'source_archives':3,'inline_main_figures':5,'compiled_PDF_bindings':3,'supplement_SFace_AUC_cells':10}
+    return {'main_tables':10,'supplement_tables':3,'headline_mean_SD_cells':cells,'references':38,'venue_source_alignment':True,'source_archives':3,'inline_main_figures':5,'inline_supplement_figures':1,'compiled_PDF_bindings':3,'supplement_SFace_AUC_cells':10}

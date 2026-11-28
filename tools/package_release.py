@@ -53,7 +53,7 @@ def main():
     for folder,entries,archive in [('submission_ieee',['main.tex'],'IEEE_TBIOM_Source.zip'),('submission_ieee',['supplement.tex'],'IEEE_TBIOM_Supplement_Source.zip'),('submission_arxiv',['main.tex'],'arXiv_Source.zip')]:
         directory=root/folder;zip_bytes(directory/archive,source_files(directory,entries))
     if args.sources_only:
-        print('Final source ZIPs rebuilt: IEEE main (2 files), separate supplement (3 files), arXiv (4 files).');return
+        print('Final source ZIPs rebuilt: IEEE main (2 files), separate supplement (2 files), arXiv (3 files); all figures inline.');return
     archive=(args.output or root.parent/'publication_release_final.zip').resolve()
     if archive.is_relative_to(root):raise SystemExit('Release ZIP must be outside its input directory')
     data=payloads(root)

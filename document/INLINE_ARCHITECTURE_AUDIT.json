@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "status": "passed",
+  "diagram_tex_sha256": "2b7fc8fd932aa317180c961e7fcd64afbcfb6f50e2a0837375b56cfc0c554adf",
+  "external_image_files_required": false,
+  "preserved_components": [
+    "whole-face crop",
+    "periocular crop",
+    "two DINOv2 + LoRA branches",
+    "normalized branch embeddings",
+    "constant auxiliary vector [1,0,0,1]",
+    "embedding-conditioned gate g",
+    "normalized weighted sum",
+    "cosine comparison to enrolment embedding"
+  ],
+  "training_only_classifier": "not used during inference",
+  "caption_tables_prose_changed": false,
+  "supplement_pages": 3,
+  "arxiv_pages": 13,
+  "visual_check": "Rendered final supplementary page; checked labels, 11 directed connections, fixed auxiliary vector, normalised weighted sum and clean provenance ending."
+}

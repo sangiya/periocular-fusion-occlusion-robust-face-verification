@@ -24,5 +24,12 @@
     "ieee_supplement": 3,
     "arxiv_combined": 13
   },
-  "note": "No result, frozen manifest or executed training/evaluation source bytes changed."
+  "note": "No result, frozen manifest or executed training/evaluation source bytes changed.",
+  "inline_supplement_architecture": {
+    "figures": 1,
+    "external_image_dependencies": 0,
+    "supplement_pages": 3,
+    "arxiv_pages": 13,
+    "extracted_source_compile": "passed"
+  }
 }

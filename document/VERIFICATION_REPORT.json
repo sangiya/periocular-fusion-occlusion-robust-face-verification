@@ -23,6 +23,7 @@
       "venue_source_alignment": true,
       "source_archives": 3,
       "inline_main_figures": 5,
+      "inline_supplement_figures": 1,
       "compiled_PDF_bindings": 3,
       "supplement_SFace_AUC_cells": 10
     }

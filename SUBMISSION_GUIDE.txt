@@ -7,12 +7,12 @@ Main LaTeX upload: submission_ieee/IEEE_TBIOM_Source.zip
 Main review PDF: submission_ieee/IEEE_TBIOM_Paper.pdf (10 pages).
 Supplementary Material for Review: submission_ieee/IEEE_TBIOM_Supplement.pdf (3 pages).
 Optional supplement source: submission_ieee/IEEE_TBIOM_Supplement_Source.zip
-  supplement.tex, IEEEtran.cls, fig_gated_architecture.pdf.
+  supplement.tex and IEEEtran.cls. The architecture is inline TikZ.
 Current editable Word exports are provided; their pagination differs from the PDF.
 
 arXiv
 Source upload: submission_arxiv/arXiv_Source.zip
-  main.tex, supplement_body.tex, IEEEtran.cls, fig_gated_architecture.pdf.
+  main.tex, supplement_body.tex and IEEEtran.cls. The architecture is inline TikZ.
 Select pdfLaTeX and main.tex. The same main-paper text and supporting material
 are compiled together into arXiv_Preprint.pdf (13 pages).
 Bibliography is inline; no BibTeX run, .bib or .bbl is needed.

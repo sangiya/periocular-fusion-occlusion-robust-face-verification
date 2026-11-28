@@ -34,12 +34,17 @@
   "arxiv_source_zip_members": [
     "main.tex",
     "supplement_body.tex",
-    "IEEEtran.cls",
-    "fig_gated_architecture.pdf"
+    "IEEEtran.cls"
   ],
   "word_exports": "regenerated from current sources; editable single-column layout",
   "current_primary_result_grid": 15,
   "new_training_or_inference": false,
   "public_submission_performed": false,
-  "unresolved_clearance": "Image-use permissions, consent, applicable ethics-review requirement and author disclosure compliance remain unverified."
+  "unresolved_clearance": "Image-use permissions, consent, applicable ethics-review requirement and author disclosure compliance remain unverified.",
+  "supplement_source_zip_members": [
+    "supplement.tex",
+    "IEEEtran.cls"
+  ],
+  "inline_supplement_figures": 1,
+  "supplement_change": "Architecture converted to inline TikZ in both supporting-material sources; text, captions and numeric table values preserved."
 }
