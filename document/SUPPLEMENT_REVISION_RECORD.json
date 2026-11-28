@@ -21,5 +21,6 @@
   "no_external_submission": true,
   "remaining_clearance": "Image permissions, consent and the applicable ethics-review requirement remain unverified. No committee approval or exemption claimed.",
   "main_paper_cross_reference_correction": "Supplemental Section IX -> VIII in both TeX files and the Word main paper; no result changes.",
-  "official_guidance_checked": "2026-11-23"
+  "official_guidance_checked": "2026-11-23",
+  "latest_layout_fix": "document/LAYOUT_RECHECK_2026-11-28.json"
 }

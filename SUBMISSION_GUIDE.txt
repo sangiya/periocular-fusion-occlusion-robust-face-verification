@@ -1,4 +1,4 @@
-FINAL SUBMISSION FILE GUIDE - 23 NOVEMBER 2026
+FINAL SUBMISSION FILE GUIDE - 28 NOVEMBER 2026
 
 IEEE T-BIOM
 Main review PDF: submission_ieee/IEEE_TBIOM_Paper.pdf (10 pages).
@@ -43,3 +43,6 @@ Confirmed on 22 November 2026: no external funding; no competing interests; sole
 
 LATEST APPROVED SUPPLEMENT
 The author-approved upload of 23 November 2026 supplies the eight-section supporting text. Two recovery descriptions were clarified locally; no numerical table value changed. The main-paper pointer now identifies Supplemental Section VIII. See document/SUPPLEMENT_REVISION_RECORD.json. IEEE retains a separate supplement; arXiv includes the same supporting content within its 13-page preprint.
+
+28 NOVEMBER LAYOUT REVISION
+The source note ends with the complete ROF/MFR2/RMFRD list and a period, kept in one column. The abstract keeps "reliable performance" on the same line. All three PDFs and both source upload ZIPs have been rebuilt; page counts and numerical results are unchanged. Source-check dates and unresolved permissions/review facts were preserved.

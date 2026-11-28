@@ -40,7 +40,8 @@
   "author_name_order_confirmed": true,
   "supplement_wording_approved_by_author": true,
   "supplement_revision_record": "document/SUPPLEMENT_REVISION_RECORD.json",
-  "prepared_release_date": "2026-11-23",
+  "prepared_release_date": "2026-11-28",
   "supplement_sections": 8,
-  "release_status": "Packaged and locally verified; image-use/consent records and the applicable ethics-review requirement remain unverified; actual submission not performed."
+  "release_status": "Packaged and locally verified; image-use/consent records and the applicable ethics-review requirement remain unverified; actual submission not performed.",
+  "latest_layout_revision": "Complete source-note block retained in one column; abstract reliable performance kept together. No scientific or ethics wording changed."
 }

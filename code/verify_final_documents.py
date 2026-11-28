@@ -26,6 +26,9 @@ def verify_documents(root):
     assert blocks(main)==blocks(pre) and blocks(supp)==blocks(body)
     assert len(blocks(main))==10 and len(blocks(supp))==3
     assert r'\mbox{occluded verification}' in main and '95\\% identity-resampling sensitivity interval' in main
+    assert r'\mbox{reliable performance}' in main
+    assert r'\begin{samepage}\raggedright\noindent 22nd November 2026' in supp
+    assert r'RMFRD repo].\par\end{samepage}' in supp
     assert 'no known exact-name overlap remains' in main and 'RMFRD is exploratory' in main
     assert 'Aligned SFace diagnostic' in main and 'Shared-crop SFace preprocessing control' in main
     assert 'post-hoc exploratory cohort-composition sensitivity analysis' in main

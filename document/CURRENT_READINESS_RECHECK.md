@@ -1,4 +1,4 @@
-# Current publication release - 23 November 2026
+# Current publication release - 28 November 2026
 
 The canonical files are in `submission_ieee` and `submission_arxiv`. The IEEE paper is ten pages with a separate three-page supplement. The arXiv preprint is thirteen pages and includes the same supporting material. Both upload ZIPs contain two TeX files and six used vector figures; all three documents compile from freshly extracted archives.
 
@@ -11,3 +11,5 @@ The author confirms sole authorship as Sangiya Pararajasingham, no external fund
 Official IEEE and arXiv upload guidance was rechecked on 23 November 2026. Local compilation and arithmetic verification do not certify the portal/server build or resolve data-use clearance. Final publication forms, account/category/license choices and any server-generated PDF require author review. No external submission or acceptance is asserted.
 
 Superseded manuscript/result sweeps remain recoverable through Git history and the separately verified local recovery archive; the active repository retains the canonical final venue files and current reproducibility artifacts.
+
+28 November layout check: the dated provenance source note is complete and stays in one column, with closing punctuation. The abstract keeps "reliable performance" together with a normal space. All three PDFs and freshly extracted upload sources were rebuilt. Scientific wording, SFace values, architecture and ethics/permissions statements are unchanged.
