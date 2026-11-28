@@ -32,7 +32,8 @@ def payloads(root):
     for path in sorted(root.rglob('*')):
         rel=path.relative_to(root)
         if not path.is_file() or any(p in {'.git','__pycache__','data','work','.venv','.pytest_cache'} for p in rel.parts):continue
-        if rel.as_posix() in {'RELEASE_MANIFEST.json','verify_output.txt'} or path.name.startswith('~$') or path.suffix in {'.log','.aux','.out','.pyc'}:continue
+        if rel.as_posix() in {'RELEASE_MANIFEST.json','verify_output.txt','submission_ieee/main.pdf','submission_ieee/supplement.pdf','submission_arxiv/main.pdf'} or path.name.startswith('~$') or path.suffix in {'.log','.aux','.out','.pyc','.pt','.pth','.onnx'}:continue
+        if rel.as_posix().startswith('reproduction/research_completion_2026-11-02/cpu_runs/tests/'):continue
         result[rel.as_posix()]=path.read_bytes()
     return result
 

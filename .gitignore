@@ -47,3 +47,10 @@ verify_output.txt
 /submission_ieee/main.pdf
 /submission_ieee/supplement.pdf
 /submission_arxiv/main.pdf
+
+# Regenerable recovery-test and model outputs, not research source artifacts.
+/reproduction/research_completion_2026-11-02/cpu_runs/tests/
+*.pt
+*.pth
+*.onnx
+.pytest_cache/

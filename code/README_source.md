@@ -10,3 +10,5 @@
 - `../reproduction/research_completion_2026-11-02/`: byte-preserved executed CPU sources and runtime. Follow the root reproduction guide; do not edit signed source bytes or misrepresent old weights as newly trained models.
 
 No training is needed for score-level verification. Image and checkpoint binaries are excluded. Obsolete paper-generation and old-sweep asset writers have been removed from the active release.
+
+For final-model training and evaluation, use the preserved CPU coordinator and trainer under `reproduction/`; `code/train.py` is the reference implementation, not the entry point for the completed CPU sweep. Preprocessing/reference modules remain to trace input construction and guard against substituting original audit inputs for the final manifest.

@@ -1,62 +1,71 @@
-# Occlusion-robust face verification - final publication release
+# Regional Complementarity and Learned Weighting for Occluded Face Verification
 
-Updated 22 November 2026. Publication files are prepared; submission, permissions clearance and acceptance are not asserted.
+Research by **Sangiya Pararajasingham**, Independent Researcher. [ORCID](https://orcid.org/0009-0005-3407-2154).
 
-## Final manuscripts and LaTeX
+This repository contains the current manuscripts, training and evaluation code, frozen protocols, recorded scores and verification tools. Updated 28 November 2026. Journal/arXiv submission and acceptance are not asserted.
 
-| Target | Read | LaTeX entry point | Upload source |
-| --- | --- | --- | --- |
-| IEEE T-BIOM | [10-page paper](submission_ieee/IEEE_TBIOM_Paper.pdf) and [separate 3-page supplement](submission_ieee/IEEE_TBIOM_Supplement.pdf) | [main.tex](submission_ieee/main.tex), [supplement.tex](submission_ieee/supplement.tex) | [IEEE_TBIOM_Source.zip](submission_ieee/IEEE_TBIOM_Source.zip) |
-| arXiv | [13-page preprint, including supporting material](submission_arxiv/arXiv_Preprint.pdf) | [main.tex](submission_arxiv/main.tex) includes [supplement_body.tex](submission_arxiv/supplement_body.tex) | [arXiv_Source.zip](submission_arxiv/arXiv_Source.zip) |
+## Read the paper
 
-Editable IEEE Word documents, submission metadata and an cover letter for final author review are in `submission_ieee/`. Corresponding-author email: asan935para@gmail.com. Use [SUBMISSION_GUIDE.txt](SUBMISSION_GUIDE.txt) for exact file selections and unresolved author fields.
+| Version | PDF | Editable source |
+| --- | --- | --- |
+| IEEE T-BIOM manuscript | [Paper, 10 pages](submission_ieee/IEEE_TBIOM_Paper.pdf) and [Supplement, 3 pages](submission_ieee/IEEE_TBIOM_Supplement.pdf) | [LaTeX](submission_ieee/main.tex), [Supplement LaTeX](submission_ieee/supplement.tex), [Paper Word](submission_ieee/IEEE_TBIOM_Paper.docx), [Supplement Word](submission_ieee/IEEE_TBIOM_Supplement.docx) |
+| arXiv preprint version | [Paper with supporting material, 13 pages](submission_arxiv/arXiv_Preprint.pdf) | [LaTeX](submission_arxiv/main.tex), [Supporting material](submission_arxiv/supplement_body.tex) |
 
-arXiv does not mandate a separate supplement. This preprint includes the supporting material because the text refers to its architecture diagram, parameter table, SFace controls and provenance records. `supplement_body.tex` is a required source input for this version, not a second article or separate upload. IEEE keeps the same material in a separate PDF to respect the regular-paper limit. References are inline in the TeX; no separate BibTeX file is required by these sources.
+The [IEEE source ZIP](submission_ieee/IEEE_TBIOM_Source.zip) and [arXiv source ZIP](submission_arxiv/arXiv_Source.zip) each contain two TeX files and six used vector figures. The arXiv version appends the supporting material; the IEEE version keeps it separate. References are included in the TeX files. See [the file guide](SUBMISSION_GUIDE.txt).
 
-## Final experiments
+## Verify the recorded results
 
-All fifteen CPU models completed five epochs: five configurations, seeds 7/42/123, 1,380 optimizer steps per model. The frozen ROF manifest has 6,171 rows: 4,405 training, 844 validation and 922 test. Retained external protocols contain 802 MFR2 pairs and 21,798 exploratory RMFRD pairs.
-
-- `results/cpu_clean/`: 120 raw-score files, 15 evaluation reports, training records, 25 summary rows, ten paired AUC contrasts and validation-calibrated operating points.
-- `results/sface/`: aligned YuNet/SFace diagnostic.
-- `results/shared_crop_sface/`: separate shared-crop preprocessing control.
-- `results/strengthening/`: nine masked identity-deletion sensitivity subsets.
-- `manifests/cpu_followup/`: final training and ROF protocols. Its plan is the original frozen pre-training record; final completion is established by `results/cpu_clean/`.
-- `manifests/cleaned/`: retained external pairs and exclusion evidence.
-- Other frozen manifests document original input and cleaning provenance; they are not the current training protocol.
-- `reproduction/research_completion_2026-11-02/`: byte-preserved executed CPU trainer, evaluator, coordinator, runtime and recovery tests.
-
-Periocular LoRA leads masked mean AUC (0.922061); fixed fusion leads sunglasses (0.894972) and exploratory RMFRD (0.724015); learned fusion leads neutral (0.945826) and retained MFR2 (0.954794). Constant/permuted gate controls and the unmatched SFace diagnostics bound the interpretation. No universal robustness, state-of-the-art or population low-FAR security claim is made.
-
-## Verify
-
-From the repository root, Python 3.10 or newer, Windows or Linux:
+From the repository root, with Python 3.10 or newer:
 
 ```sh
 python code/verify_results.py
-python code/verify_completed_cpu.py
 python -m unittest discover -s code/tests -v
 ```
 
-The final-only verifier checks current raw-score arithmetic, alignment, thresholds, counts, summaries, all headline mean/SD cells, auxiliary tables, frozen source hashes, matching venue sources, source ZIP dependencies and compiled-PDF bindings. It uses only the Python standard library. It does not regenerate embeddings, establish semantic identity truth or grant data-use rights. Stored Windows separators are read portably without altering signed original records.
+These checks use only the Python standard library. They recompute metrics from archived scores, check protocol/source hashes and calibration, compare manuscript table values, and verify the paired venue sources and source ZIPs. They do not rerun neural inference or establish dataset permissions. Windows and Linux verification runs are configured in [GitHub Actions](.github/workflows/verify-release.yml).
 
-Optional independent plot checks need NumPy, Matplotlib and scikit-learn:
+## Code and experiment layout
+
+| Location | Contents |
+| --- | --- |
+| [Executed training and evaluation sources](reproduction/research_completion_2026-11-02/) | CPU trainer, evaluator, sweep coordinator, runtime snapshots and recovery tests used for the final experiment |
+| [Code entry points](code/README_source.md) | Verification, preprocessing, shared-crop SFace, sensitivity analysis and figure generation |
+| [Environment](ENVIRONMENT.md) and `configs/` | Recorded software versions and experiment settings |
+| [Training reproduction guide](WINDOWS_REPRODUCTION_GUIDE.md) | Required input layout and commands for reproducing the CPU sweep |
+| [Manifest guide](manifests/README.txt) | Current training/test protocols and retained input/cleaning provenance |
+| `results/cpu_clean/` | Fifteen completed model records, 120 raw-score files, calibration and paired comparisons |
+| `results/sface/` and `results/shared_crop_sface/` | Aligned and shared-crop SFace controls, respectively |
+| `results/strengthening/` | Masked-identity sensitivity results |
+| `document/` | Build bindings, numerical/figure/reference audits and dataset-source evidence |
+
+The experiment uses five configurations and seeds 7, 42 and 123. All 15 models completed five epochs on CPU, with 1,380 optimizer steps each. The final ROF manifest contains 6,171 images: 4,405 training, 844 validation and 922 test. External protocols retain 802 MFR2 pairs and 21,798 exploratory RMFRD pairs. Source face images, pretrained weights and the full trained checkpoints are not included.
+
+To inspect completion without starting training:
 
 ```sh
+python run_seed_sweep.py --status
+```
+
+Reproducing training requires permission to use the images, the recorded crops/paths, pretrained weights and the environment described in the guide. The executed source snapshots and frozen manifests retain their original bytes because result records bind them by SHA-256. Historical input-stage manifests are retained as cleaning evidence; use `manifests/cpu_followup/` for the final training protocol.
+
+## Figures and release verification
+
+```sh
+python code/regenerate_completed_assets.py
 python tools/audit_current_figures.py
 python tools/audit_paired_intervals.py
 ```
 
-Regenerate current vector figures with `python code/regenerate_completed_assets.py`. Any source/figure change requires recompilation and refreshed build bindings before packaging. Package final upload sources and a deterministic release with `python tools/package_release.py`.
+These optional tools require the numerical/plotting dependencies in the recorded environment. Figure/source edits require recompilation and refreshed build bindings. To check packaged file hashes, run `python tools/package_release.py --check`. To rebuild the deterministic research archive, run `python tools/package_release.py`.
 
-`run_seed_sweep.py --status` reports the recorded final grid. Reproduction of training requires licensed image/crop inputs and pretrained weights; use the exact preserved coordinator as explained in [WINDOWS_REPRODUCTION_GUIDE.md](WINDOWS_REPRODUCTION_GUIDE.md). No image or checkpoint binaries are redistributed.
+## Interpretation and data-use status
 
-## Remaining author facts
+The study reports condition-dependent regional complementarity and negative gating findings. The SFace comparisons use different training/preprocessing pipelines; RMFRD remains exploratory. The small masked cohort, semantic-label uncertainty, unknown aliases and pretraining overlap limit generalisation claims.
 
-Dataset/image permissions, the applicable ethics-review requirement, consent documentation, final content approval, and publication/account/license choices remain unresolved. The small masked cohort, semantic labels, unknown aliases and pretraining overlap remain scientific limitations. See [current readiness](document/CURRENT_READINESS_RECHECK.md) and [dataset source records](document/DATASET_SOURCE_TRACE.md).
+The author confirms no external funding, no competing interests and no ethics committee review. Complete image-use permissions, participant consent and the applicable ethics-review requirement remain unverified. Public download availability is not treated as permission or consent. See [dataset-source evidence](document/DATASET_SOURCE_TRACE.md) and [the current release status](document/CURRENT_READINESS_RECHECK.md).
 
-The active tree contains only current publication versions and current result families. Superseded papers, old sweeps and obsolete writing tools were removed; earlier versions remain recoverable through Git. `document/CLEANUP_RECORD.json` records the cleanup and an external local recovery archive. The previous untracked `verify_output.txt` is preserved locally and is not part of release archives.
+## Citation and licences
 
-Author-confirmed declarations: no external funding; sole author Sangiya Pararajasingham.
+Use [CITATION.cff](CITATION.cff) to cite the research software and manuscript. Software licensing is recorded in [code/LICENSE](code/LICENSE); the existing data/documentation licence is in [LICENSE](LICENSE). These licences do not grant rights to third-party dataset images or pretrained weights.
 
-Confirmed on 22 November 2026: no external funding; no competing interests; sole author Sangiya Pararajasingham; no committee review; no current review elsewhere; no formal journal/conference publication. Image-use permissions and the applicable ethics-review requirement remain unverified.
+Only current paper versions and current result families are kept in the shared tree. The [cleanup record](document/REPOSITORY_CLEANUP.json) documents removal of submission-only administration, superseded editorial records and generated test output. Previous versions remain recoverable through Git history.

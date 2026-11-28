@@ -32,10 +32,10 @@
   "retained_current_result_manifest_and_signed_core_source_bytes_unchanged_from_base_commit": true,
   "base_commit": "669c708642f5aa1c121e99a53c6be8f892460eaa",
   "main_scientific_text_change": "Supplemental Section IX -> VIII only.",
-  "supplement_revision_record": "document/SUPPLEMENT_REVISION_RECORD.json",
   "public_submission_performed": false,
   "author_supplement_wording_approved": true,
   "unresolved_clearance": "Image-use permissions, consent and the applicable ethics-review requirement remain unverified; no committee approval or exemption claimed.",
-  "latest_layout_fix": "document/LAYOUT_RECHECK_2026-11-28.json",
-  "source_note_status": "Removed from all supporting-material versions at author request, 28 November 2026."
+  "source_note_status": "Removed from all supporting-material versions at author request, 28 November 2026.",
+  "repository_cleanup_record": "document/REPOSITORY_CLEANUP.json",
+  "shared_tree_scope": "Latest manuscripts and full current reproducibility evidence. Private submission forms and superseded editorial records excluded."
 }

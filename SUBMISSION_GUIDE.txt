@@ -1,51 +1,47 @@
-FINAL SUBMISSION FILE GUIDE - 28 NOVEMBER 2026
+CURRENT MANUSCRIPT FILE GUIDE - 28 NOVEMBER 2026
 
 IEEE T-BIOM
-Main review PDF: submission_ieee/IEEE_TBIOM_Paper.pdf (10 pages).
-Separate supporting PDF: submission_ieee/IEEE_TBIOM_Supplement.pdf (3 pages).
-LaTeX: submission_ieee/main.tex and submission_ieee/supplement.tex.
-Source upload: submission_ieee/IEEE_TBIOM_Source.zip (two TeX files and six used vector figure PDFs).
-Word alternatives: IEEE_TBIOM_Paper.docx and IEEE_TBIOM_Supplement.docx.
-Cover letter: submission_ieee/COVER_LETTER.docx.
-Cover letter and metadata record the confirmed author facts; unresolved permissions/review requirements and final approval still need resolution before submission. Submit the paper, not a thesis. Supporting material must be separate from the main IEEE PDF.
+  Main PDF: submission_ieee/IEEE_TBIOM_Paper.pdf (10 pages)
+  Separate supplement: submission_ieee/IEEE_TBIOM_Supplement.pdf (3 pages)
+  LaTeX: submission_ieee/main.tex and submission_ieee/supplement.tex
+  Source upload: submission_ieee/IEEE_TBIOM_Source.zip
+  Editable copies: IEEE_TBIOM_Paper.docx and IEEE_TBIOM_Supplement.docx
+  The source ZIP contains two TeX files and six used vector figures.
+  Compile main.tex and supplement.tex separately with XeLaTeX.
 
 arXiv
-Review PDF: submission_arxiv/arXiv_Preprint.pdf (13 pages).
-Upload: submission_arxiv/arXiv_Source.zip.
-Select main.tex, XeLaTeX and an offered compatible TeX Live (checked guidance: 2025). main.tex includes supplement_body.tex. The archive also contains all six referenced vector figures.
-A separate supplemental upload is not mandatory for arXiv. This version appends the supporting material to preserve the parameter table, architecture figure, SFace preprocessing table and provenance sections referenced by the main text. Do not omit supplement_body.tex or separately upload the IEEE supplement for this version.
-Do not upload cover letters, metadata drafts, compiled manuscript PDFs, logs, old manuscripts or the complete repository as the arXiv TeX source submission. Figure PDFs belong in the source archive. Bibliography entries are inline; a .bib or .bbl is not used.
-Inspect the actual arXiv-server-generated PDF, including the appended material. Local compilation does not certify the server build. Choose your license personally and obtain account/category endorsement if requested. Proposed category cs.CV remains subject to author/moderator choice. Leave journal-reference and DOI fields blank unless actually assigned.
+  Local review PDF: submission_arxiv/arXiv_Preprint.pdf (13 pages)
+  Source upload: submission_arxiv/arXiv_Source.zip
+  Select main.tex and XeLaTeX, with a supported TeX Live version (2025
+  was checked). main.tex includes supplement_body.tex. The supporting
+  material is appended, not a second top-level article.
+  The source ZIP contains both TeX files and six used vector figures.
+  Bibliography entries are inline; no .bib or .bbl file is used.
+  Upload the source ZIP rather than the full research archive. Review the
+  actual server-generated PDF before completing a submission.
 
-ALIGNMENT
-The main scientific text, all thirteen measured tables, all six scientific figures/schematics, thirty-eight references and frozen results agree across the two venue versions. Formatting and supporting-material placement differ. Source archives are regenerated from the canonical folders, not copied from an older draft. document/BUILD_REPORT.json binds the checked source inputs and three PDFs; RELEASE_MANIFEST.json binds packaged files.
+RESEARCH REPOSITORY
+  README.md identifies the current paper and source-code entry points.
+  WINDOWS_REPRODUCTION_GUIDE.md explains the preserved CPU execution layout.
+  manifests/README.txt distinguishes final protocols from cleaning inputs.
+  Run python code/verify_results.py to check the archived result arithmetic.
+  Source images, pretrained models and full trained checkpoints are excluded.
 
-AUTHOR CHECKLIST
-[ ] Confirm intended dataset/image use, source permissions and applicable ethics-review/consent position.
-[x] Author reports no external funding and confirms sole authorship as Sangiya Pararajasingham.
-[x] Author confirms no competing interests.
-[ ] Approve final contents and numbers.
-[x] Correspondence email supplied: asan935para@gmail.com.
-[x] Author confirms not under review elsewhere and no formal journal/conference publication.
-[ ] Disclose any additional public preprint version; GitHub research drafts are noted.
-[ ] Resolve required publication declarations and select account/access/copyright/license choices.
-[ ] Record final Git commit with git rev-parse HEAD and inspect any server-generated PDF before completing submission.
-No external submission or acceptance is asserted.
+STATUS
+  The dated source-list note has been removed. The abstract keeps reliable
+  performance together with an ordinary space. Current paper and supplement
+  results, figures, references and frozen protocols are aligned across venues.
+  No external submission, acceptance or data-use clearance is asserted.
+  Complete image-use permissions, participant consent and the applicable
+  ethics-review requirement remain unverified. The author reports no committee
+  review; no formal approval or exemption is claimed.
 
-Official guidance checked 23 November 2026:
-https://ieee-biometrics.org/publications/t-biom/author-instructions/
-https://info.arxiv.org/help/submit_tex.html
-https://info.arxiv.org/help/faq/texlive.html
-https://info.arxiv.org/help/ancillary_files.html
-https://info.arxiv.org/help/license/index.html
+Official guidance last checked 23 November 2026:
+  https://ieee-biometrics.org/publications/t-biom/author-instructions/
+  https://info.arxiv.org/help/submit_tex.html
+  https://info.arxiv.org/help/faq/texlive.html
 
-Confirmed on 22 November 2026: no external funding; no competing interests; sole author Sangiya Pararajasingham; no committee review; no current review elsewhere; no formal journal/conference publication. Image-use permissions and the applicable ethics-review requirement remain unverified.
-
-LATEST APPROVED SUPPLEMENT
-The author-approved upload of 23 November 2026 supplies the eight-section supporting text. Two recovery descriptions were clarified locally; no numerical table value changed. The main-paper pointer now identifies Supplemental Section VIII. See document/SUPPLEMENT_REVISION_RECORD.json. IEEE retains a separate supplement; arXiv includes the same supporting content within its 13-page preprint.
-
-28 NOVEMBER LAYOUT REVISION
-The source note ends with the complete ROF/MFR2/RMFRD list and a period, kept in one column. The abstract keeps "reliable performance" on the same line. All three PDFs and both source upload ZIPs have been rebuilt; page counts and numerical results are unchanged. Source-check dates and unresolved permissions/review facts were preserved.
-
-LATEST AUTHOR REQUEST, 28 NOVEMBER
-The dated source-list note was removed from all supporting-material versions. Main/supplement page counts, numerical results and ethics statements remain unchanged.
+Submission-only administration and old editorial revision records have been
+removed from the shared tree. The author's local submission bundles and a
+verified external recovery archive preserve the removed files. See
+  document/REPOSITORY_CLEANUP.json

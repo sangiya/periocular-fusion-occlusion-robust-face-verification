@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-28",
   "release_guards": {
     "tests": 9,
     "failures": 0
@@ -17,5 +17,6 @@
   "paired_interval_reconstruction": {
     "comparisons": 10,
     "passed": true
-  }
+  },
+  "figure_interval_audits": "Prior independent audit records retained; their result/source/figure inputs are unchanged by repository cleanup."
 }
