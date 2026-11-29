@@ -46,5 +46,9 @@
     "IEEEtran.cls"
   ],
   "inline_supplement_figures": 1,
-  "supplement_change": "Architecture converted to inline TikZ in both supporting-material sources; text, captions and numeric table values preserved."
+  "supplement_change": "Architecture converted to inline TikZ in both supporting-material sources; text, captions and numeric table values preserved.",
+  "AI_acknowledgment": {
+    "added_at_author_request": true,
+    "text": "OpenAI's ChatGPT assisted with writing and language revision throughout this manuscript and with developing, debugging and checking the training, evaluation, verification and figure-generation code. The author takes responsibility for the manuscript, code and reported results."
+  }
 }
