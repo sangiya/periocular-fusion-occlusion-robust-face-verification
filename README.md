@@ -1,52 +1,52 @@
 # Regional Complementarity and Learned Weighting for Occluded Face Verification
 
-Research by Sangiya Pararajasingham, Independent Researcher, Sri Lanka.
+Independent Researcher, Sri Lanka – Sangiya Pararajasingham
 
-This study compares five DINOv2 configurations: frozen whole-face features with a learned projection, whole-face LoRA, periocular LoRA, fixed fusion and learned fusion. Each configuration was trained on CPU with seeds 7, 42 and 123 for five epochs. ROF is used for training and in-domain evaluation; retained MFR2 pairs and an exploratory RMFRD protocol provide cross-dataset tests.
+Five DINOv2 variants were analysed including a frozen global encoder with learnt projection, global LoRA, periocular LoRA, static and learnt fusion. Systems were trained for 5 epochs on a CPU with seeds of 7, 42 and 123. ROF is utilised for both training and in-domain testing. Retained MFR2 pairs and an exploratory RMFRD approach are applied for cross-dataset testing.
 
 ## Files
 
-| Location | Contents |
+| Location | Content |
 | --- | --- |
-| `reproduction/research_completion_2026-11-02/` | Executed CPU training and testing code, runtime, experiment settings and recovery tests |
-| `code/` | Data preparation, evaluation, plotting and result checks |
-| `manifests/` | Image paths, identities, splits, hashes, pair lists and exclusions |
-| `results/cpu_clean/` | Training progress, evaluation reports, raw scores and three-seed summaries |
-| `results/sface/`, `results/shared_crop_sface/` | Aligned and shared-crop SFace tests |
-| `results/strengthening/` | Masked-identity sensitivity results |
-| `evidence/` | Dataset-source comparisons, build records and test evidence |
-| `submission_ieee/`, `submission_arxiv/` | Final PDFs and LaTeX sources, including inline figures |
-| `configs/` | Recorded packages and settings |
+| `reproduction/research_completion_2026-11-02/` | Code and information relating to CPU training and testing. Run-time and recovery tests are also present. |
+| `code/` | Data preparation, evaluation, plotting and checking. |
+| `manifests/` | Lists of image locations, identities and data splits along with hashes and pairings. Exclusions are also present. |
+| `results/cpu_clean/` | Information regarding training, evaluation, raw verification scores and a 3-seed summary. |
+| `results/sface/` and `results/shared_crop_sface/` | Results from aligned and shared-crop SFace tests. |
+| `results/strengthening/` | Information on masked identity sensitivity. |
+| `evidence/` | Comparisons of data sources, build information and evaluation data. |
+| `submission_ieee/` and `submission_arxiv/` | PDF versions, plus relevant LaTeX source material for manuscripts. Embedded plots are also present. |
+| `configs/` | Information about packages and settings. |
 
-## Check the saved results
+## Verify results
 
-From this folder:
+In code directory, there exists:
 
 ```sh
 python code/verify_results.py
 python -m unittest discover -s code/tests -v
-python run_seed_sweep.py --status
 ```
 
-The final trainer is `reproduction/research_completion_2026-11-02/train_cpu.py`; its evaluator is `evaluate_cpu.py` in the same directory.
+CPU training and testing scripts can be found in `reproduction/research_completion_2026-11-02/train_cpu.py` and `reproduction/research_completion_2026-11-02/evaluate_cpu.py`.
 
-These checks use Python only. They recompute stored-score metrics, compare tables, and check source and protocol hashes. They do not load images, repeat neural inference or require a GPU.
+Python is used purely for verification. Data is reanalysed and table, source and protocol hash information is compared. Unlike image and neural network processing, a GPU is not needed for verification.
 
-The complete process is in [RUNNING.md](RUNNING.md): environment setup, data preparation, CPU training, testing, recovery and figures. [DATASETS.md](DATASETS.md) gives download sources, folder layout and source-file comparisons. [ENVIRONMENT.md](ENVIRONMENT.md) records the completed experiment's settings.
+In-depth information on setting up an experimental environment, data preparation, CPU training and evaluation along with recovery, can be found in [RUNNING.md](RUNNING.md). Further details relating to data sources, directory organisation and source file comparisons are given in [DATASETS.md](DATASETS.md). Experimental environment details are specified in [ENVIRONMENT.md](ENVIRONMENT.md).
 
 ## Manuscripts
 
-- IEEE: [paper](submission_ieee/IEEE_TBIOM_Paper.pdf), [supplement](submission_ieee/IEEE_TBIOM_Supplement.pdf), [main source ZIP](submission_ieee/IEEE_TBIOM_Source.zip), [supplement source ZIP](submission_ieee/IEEE_TBIOM_Supplement_Source.zip).
-- arXiv: [combined PDF](submission_arxiv/arXiv_Preprint.pdf), [source ZIP](submission_arxiv/arXiv_Source.zip).
+IEEE: Paper [paper](submission_ieee/IEEE_TBIOM_Paper.pdf), Supplement [supplement](submission_ieee/IEEE_TBIOM_Supplement.pdf), Main Source [ZIP](submission_ieee/IEEE_TBIOM_Source.zip) and Supplement Source [ZIP](submission_ieee/IEEE_TBIOM_Supplement_Source.zip).
 
-Compile with pdfLaTeX. The plots and architecture are inside the LaTeX sources; no separate figure upload is needed.
+arXiv: Preprint [PDF](submission_arxiv/arXiv_Preprint.pdf), Source [ZIP](submission_arxiv/arXiv_Source.zip).
+
+These should be compiled using pdfLaTeX. As plots and system architecture are included in the LaTeX source files, there is no requirement to upload additional figures.
 
 ## Data and scope
 
-The final ROF manifest contains 6,171 images: 4,405 training, 844 validation and 922 test images, with disjoint ROF identities. External testing retains 802 MFR2 pairs and 21,798 exploratory RMFRD pairs. These are evaluation counts, not downloaded-dataset sizes.
+The final ROF manifest has a total of 6171 images. Of these, 4405 are for training, 844 for validation and 922 for testing. There is no identity crossover between the ROF training, validation and testing data. During out-of-domain testing, 802 MFR2 and 21798 exploratory RMFRD pairs are used. Again, these are evaluation related and not related to the size of datasets downloaded.
 
-Source face images, pretrained weights and trained checkpoints are excluded. Dataset access and image-use permissions must be established separately. No ethics committee reviewed this project, and no formal approval or exemption is claimed. Complete image-use permissions and individual consent records could not be verified.
+No source face images, pre-training weights or trained model checkpoints are supplied. Suitable data and image usage permissions should be independently verified. This project did not undergo ethics committee review, and no formal approval or exemption is claimed. Comprehensive image usage permissions and personal consents could not be verified.
 
-Masked ROF testing includes nine identities. RMFRD is exploratory. SFace and DINOv2 differ in training and preprocessing. Unknown aliases, semantic-label errors and pretraining overlap remain possible. The results do not establish universal robustness or state-of-the-art performance.
+Nine identities were analysed during masked ROF testing. RMFRD is of an exploratory nature. Both SFace and DINOv2 utilise distinct training and data preparation approaches. Furthermore, there may be unknown identity aliases, semantic-label errors and pretraining overlap. Therefore, it is not possible to definitively state that results demonstrate general robustness or highlight state-of-the-art performance.
 
-See [LICENSE](LICENSE), [code/LICENSE](code/LICENSE) and [CITATION.cff](CITATION.cff) for software licensing and citation. Software licences do not grant image or model rights.
+Licence and citation information is available in LICENSE, code/LICENSE and [CITATION.cff](CITATION.cff). Software licenses do not bestow permissions for images and models.
