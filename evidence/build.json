@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "compiler": "pdfLaTeX, TeX Live 2026 (TinyTeX v2026.11)",
+  "inputs": {
+    "submission_ieee/IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
+    "submission_ieee/main.tex": "8c7d7810c86c67fb1dcc94d3b6ccf52e7b5a7c5e3bb956bd9243f0d66b1f06a6",
+    "submission_ieee/supplement.tex": "afe6330512b1544a641b2f75b6afb050d6e26340871c2e422ae561250903600d",
+    "submission_arxiv/IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
+    "submission_arxiv/main.tex": "13497e79d1e90c02ba8c31e2c70c5aceec4d173a0804651eb197719a433a6f5c",
+    "submission_arxiv/supplement_body.tex": "48f0473786357eba457ae3677086a891dddc491287258b2dbe2e29903ffb4536"
+  },
+  "pdfs": [
+    {
+      "file": "submission_ieee/IEEE_TBIOM_Paper.pdf",
+      "sha256": "19e2e31580e344e70256de5863c94256e23d6cd329e4f2bb8c273895d1a00d25",
+      "pages": 10,
+      "overfull_boxes": 0,
+      "missing_characters": 0,
+      "undefined_citations_or_references": false,
+      "source_archive_compile": "passed: extracted source ZIP, three pdfLaTeX passes on 2026-11-29",
+      "underfull_messages": 3
+    },
+    {
+      "file": "submission_ieee/IEEE_TBIOM_Supplement.pdf",
+      "sha256": "b08ce6ea6960d2c8fc34c10b4ba5e5dd3aaa878376b7bd9545ae8b87cffd032e",
+      "pages": 3,
+      "overfull_boxes": 0,
+      "missing_characters": 0,
+      "undefined_citations_or_references": false,
+      "source_archive_compile": "passed: extracted source ZIP, three pdfLaTeX passes on 2026-11-29",
+      "underfull_messages": 0
+    },
+    {
+      "file": "submission_arxiv/arXiv_Preprint.pdf",
+      "sha256": "d72af6659ec12e6664c4858c206fb7a231f3dd40cbc93304b278d6406062f8b9",
+      "pages": 13,
+      "overfull_boxes": 0,
+      "missing_characters": 0,
+      "undefined_citations_or_references": false,
+      "source_archive_compile": "passed: extracted source ZIP, three pdfLaTeX passes on 2026-11-29",
+      "underfull_messages": 3
+    }
+  ],
+  "validation": "Extracted source ZIP builds; main-paper inline plots; source tables and references synchronized. No portal submission performed."
+}

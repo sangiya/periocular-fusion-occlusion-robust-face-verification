@@ -1,0 +1,3084 @@
+{
+  "scope": "Counts parsed directly from the 437 hash-matched upstream annotation files. NumPy objects were replaced by inert placeholders; no pickle-provided callable was executed.",
+  "conditions": {
+    "masked": {
+      "annotation_files": 73,
+      "image_entries": 464,
+      "face_entries": 515
+    },
+    "neutral": {
+      "annotation_files": 182,
+      "image_entries": 6970,
+      "face_entries": 6659
+    },
+    "sunglasses": {
+      "annotation_files": 182,
+      "image_entries": 2720,
+      "face_entries": 2963
+    }
+  },
+  "unique_source_urls": 10145,
+  "annotation_files": 437,
+  "folders": [
+    {
+      "annotation": "masked/alexander_zverev_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/amy_klobuchar_wearing_mask.pkl",
+      "url_entries": 7,
+      "annotated_faces": 9,
+      "local_image_files": 7,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/andrey_rublev_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/anthony_davis_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/bernard_arnault_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 4,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/bernie_sanders_wearing_mask.pkl",
+      "url_entries": 11,
+      "annotated_faces": 13,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/bill_gates_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 1,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/bruno_fernandes_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/carlos_sainz_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/charles_leclerc_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/chuck_schumer_wearing_mask.pkl",
+      "url_entries": 22,
+      "annotated_faces": 24,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/cory_booker_wearing_mask.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 4,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/daniel_ricciardo_wearing_mask.pkl",
+      "url_entries": 8,
+      "annotated_faces": 8,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/daniil_medvedev_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 1,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/david_alaba_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/debbie_stabenow_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 2,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/dick_durbin_wearing_mask.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/diego_schwartzman_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 1,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/dominic_thiem_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/donald_trump_wearing_mask.pkl",
+      "url_entries": 7,
+      "annotated_faces": 8,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/elizabeth_warren_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/elon_musk_wearing_mask.pkl",
+      "url_entries": 12,
+      "annotated_faces": 16,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/esteban_ocon_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/fahrettin_koca_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/fernando_alonso_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/gary_peters_wearing_mask.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/george_russell_wearing_mask.pkl",
+      "url_entries": 7,
+      "annotated_faces": 9,
+      "local_image_files": 8,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/giannis_antetokounmpo_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/guiseppe_marotta_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/hasan_salihamidzic_wearing_mask.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/iga_swiatek_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/ilhan_omar_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/immanuel_macron_wearing_mask.pkl",
+      "url_entries": 32,
+      "annotated_faces": 33,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/james_harden_wearing_mask.pkl",
+      "url_entries": 4,
+      "annotated_faces": 6,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/jayson_tatum_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/jean_castex_wearing_mask.pkl",
+      "url_entries": 10,
+      "annotated_faces": 12,
+      "local_image_files": 9,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/jimmy_butler_wearing_mask.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/joe_biden_wearing_mask.pkl",
+      "url_entries": 32,
+      "annotated_faces": 36,
+      "local_image_files": 30,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/joe_manchin_wearing_mask.pkl",
+      "url_entries": 17,
+      "annotated_faces": 18,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/joshua_kimmich_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 8,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/justin_trudeau_wearing_mask.pkl",
+      "url_entries": 14,
+      "annotated_faces": 15,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/kamala_haris_wearing_mask.pkl",
+      "url_entries": 19,
+      "annotated_faces": 21,
+      "local_image_files": 15,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/karim_benzema_wearing_mask.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/kiki_bertens_wearing_mask.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/kylian_mbappe_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/lance_stroll_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/lebron_james_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/lewis_hamilton_wearing_mask.pkl",
+      "url_entries": 26,
+      "annotated_faces": 27,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/lionel_messi_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/manuel_neuer_wearing_mask.pkl",
+      "url_entries": 4,
+      "annotated_faces": 4,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/mark_warner_wearing_mask.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/mark_zuckerberg_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/mohamed_salah_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/naomi_osaka_wearing_mask.pkl",
+      "url_entries": 39,
+      "annotated_faces": 48,
+      "local_image_files": 42,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/neymar_wearing_mask.pkl",
+      "url_entries": 8,
+      "annotated_faces": 10,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/nikita_mazepin_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/novak_djokovic_wearing_mask.pkl",
+      "url_entries": 6,
+      "annotated_faces": 6,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/patrick_leahy_wearing_mask.pkl",
+      "url_entries": 12,
+      "annotated_faces": 13,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/patty_murray_wearing_mask.pkl",
+      "url_entries": 4,
+      "annotated_faces": 5,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/petra_kvitova_wearing_mask.pkl",
+      "url_entries": 8,
+      "annotated_faces": 10,
+      "local_image_files": 6,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/rafael_nadal_wearing_mask.pkl",
+      "url_entries": 11,
+      "annotated_faces": 12,
+      "local_image_files": 8,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "masked/recep_tayip_erdogan_wearing_mask.pkl",
+      "url_entries": 6,
+      "annotated_faces": 6,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/roger_federer_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/sebastian_vettel_wearing_mask.pkl",
+      "url_entries": 10,
+      "annotated_faces": 11,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/serena_williams_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/simona_halep_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/stefanos_tsitsipas_wearing_mask.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/tammy_baldwin_wearing_mask.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/thomas_muller_wearing_mask.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/victoria_azarenka_wearing_mask.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/virgil_van_dijk_wearing_mask.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/yuki_tsunoda_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 6,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "masked/zlatan_ibrahimovic_wearing_mask.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/adrien_brody.pkl",
+      "url_entries": 24,
+      "annotated_faces": 24,
+      "local_image_files": 15,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/alain_delon.pkl",
+      "url_entries": 22,
+      "annotated_faces": 22,
+      "local_image_files": 16,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/alexander_zverev.pkl",
+      "url_entries": 40,
+      "annotated_faces": 26,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/al_pacino.pkl",
+      "url_entries": 16,
+      "annotated_faces": 16,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/amber_heard.pkl",
+      "url_entries": 26,
+      "annotated_faces": 26,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/amy_klobuchar.pkl",
+      "url_entries": 38,
+      "annotated_faces": 29,
+      "local_image_files": 24,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/andrey_rublev.pkl",
+      "url_entries": 36,
+      "annotated_faces": 27,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/anne_hathaway.pkl",
+      "url_entries": 34,
+      "annotated_faces": 36,
+      "local_image_files": 32,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/anthony_davis.pkl",
+      "url_entries": 38,
+      "annotated_faces": 33,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/anthony_mackie.pkl",
+      "url_entries": 28,
+      "annotated_faces": 28,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/antonio_banderas.pkl",
+      "url_entries": 16,
+      "annotated_faces": 16,
+      "local_image_files": 14,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/arnold_schwarzenegger.pkl",
+      "url_entries": 15,
+      "annotated_faces": 16,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/benedict_cumberbatch.pkl",
+      "url_entries": 63,
+      "annotated_faces": 73,
+      "local_image_files": 46,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/ben_mendelsohn.pkl",
+      "url_entries": 63,
+      "annotated_faces": 67,
+      "local_image_files": 48,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/bernard_arnault.pkl",
+      "url_entries": 34,
+      "annotated_faces": 32,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/bernie_sanders.pkl",
+      "url_entries": 36,
+      "annotated_faces": 14,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/bill_gates.pkl",
+      "url_entries": 34,
+      "annotated_faces": 34,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/brad_pitt.pkl",
+      "url_entries": 56,
+      "annotated_faces": 59,
+      "local_image_files": 43,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/brie_larson.pkl",
+      "url_entries": 52,
+      "annotated_faces": 54,
+      "local_image_files": 39,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/bruce_willis.pkl",
+      "url_entries": 26,
+      "annotated_faces": 26,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/bruno_fernandes.pkl",
+      "url_entries": 36,
+      "annotated_faces": 34,
+      "local_image_files": 30,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/bryce_dallas_howard.pkl",
+      "url_entries": 37,
+      "annotated_faces": 44,
+      "local_image_files": 38,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/carlos_sainz.pkl",
+      "url_entries": 41,
+      "annotated_faces": 38,
+      "local_image_files": 31,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/charles_leclerc.pkl",
+      "url_entries": 37,
+      "annotated_faces": 35,
+      "local_image_files": 28,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/christian_bale.pkl",
+      "url_entries": 28,
+      "annotated_faces": 31,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/christopher_walken.pkl",
+      "url_entries": 14,
+      "annotated_faces": 15,
+      "local_image_files": 15,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/chris_evans.pkl",
+      "url_entries": 63,
+      "annotated_faces": 63,
+      "local_image_files": 38,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/chris_hemsworth.pkl",
+      "url_entries": 42,
+      "annotated_faces": 42,
+      "local_image_files": 31,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/chris_pratt.pkl",
+      "url_entries": 62,
+      "annotated_faces": 71,
+      "local_image_files": 44,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/chuck_schumer.pkl",
+      "url_entries": 31,
+      "annotated_faces": 31,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/colin_farell.pkl",
+      "url_entries": 63,
+      "annotated_faces": 70,
+      "local_image_files": 49,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/colin_firth.pkl",
+      "url_entries": 50,
+      "annotated_faces": 51,
+      "local_image_files": 34,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/cory_booker.pkl",
+      "url_entries": 39,
+      "annotated_faces": 36,
+      "local_image_files": 34,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/daniel_ricciardo.pkl",
+      "url_entries": 35,
+      "annotated_faces": 31,
+      "local_image_files": 24,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/daniil_medvedev.pkl",
+      "url_entries": 38,
+      "annotated_faces": 3,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/dave_bautista.pkl",
+      "url_entries": 56,
+      "annotated_faces": 59,
+      "local_image_files": 39,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/david_alaba.pkl",
+      "url_entries": 42,
+      "annotated_faces": 38,
+      "local_image_files": 37,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/debbie_stabenow.pkl",
+      "url_entries": 46,
+      "annotated_faces": 37,
+      "local_image_files": 24,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/denzel_washington.pkl",
+      "url_entries": 28,
+      "annotated_faces": 28,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/dick_durbin.pkl",
+      "url_entries": 39,
+      "annotated_faces": 39,
+      "local_image_files": 31,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/diego_schwartzman.pkl",
+      "url_entries": 39,
+      "annotated_faces": 30,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/dominic_thiem.pkl",
+      "url_entries": 40,
+      "annotated_faces": 1,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/donald_trump.pkl",
+      "url_entries": 34,
+      "annotated_faces": 30,
+      "local_image_files": 28,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/donnie_yen.pkl",
+      "url_entries": 59,
+      "annotated_faces": 65,
+      "local_image_files": 47,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/don_cheadle.pkl",
+      "url_entries": 61,
+      "annotated_faces": 61,
+      "local_image_files": 47,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/dwayne_johnson.pkl",
+      "url_entries": 58,
+      "annotated_faces": 62,
+      "local_image_files": 33,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/edward_norton.pkl",
+      "url_entries": 23,
+      "annotated_faces": 23,
+      "local_image_files": 17,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/ed_harris.pkl",
+      "url_entries": 16,
+      "annotated_faces": 16,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/ed_skrein.pkl",
+      "url_entries": 68,
+      "annotated_faces": 78,
+      "local_image_files": 50,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/elizabeth_olsen.pkl",
+      "url_entries": 66,
+      "annotated_faces": 85,
+      "local_image_files": 54,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/elizabeth_warren.pkl",
+      "url_entries": 40,
+      "annotated_faces": 40,
+      "local_image_files": 34,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/elon_musk.pkl",
+      "url_entries": 37,
+      "annotated_faces": 37,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/emilia_clarke.pkl",
+      "url_entries": 65,
+      "annotated_faces": 67,
+      "local_image_files": 44,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/emily_blunt.pkl",
+      "url_entries": 58,
+      "annotated_faces": 65,
+      "local_image_files": 39,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/esteban_ocon.pkl",
+      "url_entries": 36,
+      "annotated_faces": 25,
+      "local_image_files": 24,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/evangeline_lilly.pkl",
+      "url_entries": 56,
+      "annotated_faces": 57,
+      "local_image_files": 37,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/fahrettin_koca.pkl",
+      "url_entries": 34,
+      "annotated_faces": 34,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/fernando_alonso.pkl",
+      "url_entries": 35,
+      "annotated_faces": 33,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/gary_peters.pkl",
+      "url_entries": 39,
+      "annotated_faces": 39,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/george_clooney.pkl",
+      "url_entries": 25,
+      "annotated_faces": 26,
+      "local_image_files": 20,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/george_russell.pkl",
+      "url_entries": 35,
+      "annotated_faces": 35,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/giannis_antetokounmpo.pkl",
+      "url_entries": 38,
+      "annotated_faces": 20,
+      "local_image_files": 14,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/guiseppe_marotta.pkl",
+      "url_entries": 37,
+      "annotated_faces": 33,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/gwyneth_paltrow.pkl",
+      "url_entries": 61,
+      "annotated_faces": 68,
+      "local_image_files": 50,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/harrison_ford.pkl",
+      "url_entries": 24,
+      "annotated_faces": 25,
+      "local_image_files": 16,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/hasan_salihamidzic.pkl",
+      "url_entries": 37,
+      "annotated_faces": 26,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/heath_ledger.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/idris_elba.pkl",
+      "url_entries": 22,
+      "annotated_faces": 22,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/iga_swiatek.pkl",
+      "url_entries": 39,
+      "annotated_faces": 27,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/ilhan_omar.pkl",
+      "url_entries": 37,
+      "annotated_faces": 36,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/immanuel_macron.pkl",
+      "url_entries": 36,
+      "annotated_faces": 25,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jack_black.pkl",
+      "url_entries": 64,
+      "annotated_faces": 67,
+      "local_image_files": 43,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jack_nicholson.pkl",
+      "url_entries": 11,
+      "annotated_faces": 11,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jake_gyllenhaal.pkl",
+      "url_entries": 25,
+      "annotated_faces": 25,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/james_harden.pkl",
+      "url_entries": 38,
+      "annotated_faces": 33,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/james_mcavoy.pkl",
+      "url_entries": 63,
+      "annotated_faces": 69,
+      "local_image_files": 45,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jamie_lee_curtis.pkl",
+      "url_entries": 51,
+      "annotated_faces": 53,
+      "local_image_files": 44,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jared_leto.pkl",
+      "url_entries": 18,
+      "annotated_faces": 19,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jason_momoa.pkl",
+      "url_entries": 41,
+      "annotated_faces": 43,
+      "local_image_files": 29,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/jason_statham.pkl",
+      "url_entries": 55,
+      "annotated_faces": 57,
+      "local_image_files": 38,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jayson_tatum.pkl",
+      "url_entries": 38,
+      "annotated_faces": 29,
+      "local_image_files": 27,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/jean_castex.pkl",
+      "url_entries": 35,
+      "annotated_faces": 29,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jeff_bridges.pkl",
+      "url_entries": 28,
+      "annotated_faces": 28,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jennifer_lawrence.pkl",
+      "url_entries": 60,
+      "annotated_faces": 61,
+      "local_image_files": 38,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jeremy_renner.pkl",
+      "url_entries": 55,
+      "annotated_faces": 56,
+      "local_image_files": 43,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jimmy_butler.pkl",
+      "url_entries": 42,
+      "annotated_faces": 35,
+      "local_image_files": 31,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/joaquin_phoenix.pkl",
+      "url_entries": 20,
+      "annotated_faces": 22,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/joe_biden.pkl",
+      "url_entries": 35,
+      "annotated_faces": 31,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/joe_manchin.pkl",
+      "url_entries": 41,
+      "annotated_faces": 33,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/johnny_depp.pkl",
+      "url_entries": 8,
+      "annotated_faces": 8,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/john_boyega.pkl",
+      "url_entries": 65,
+      "annotated_faces": 68,
+      "local_image_files": 48,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/john_goodman.pkl",
+      "url_entries": 25,
+      "annotated_faces": 27,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/john_ratzenberger.pkl",
+      "url_entries": 24,
+      "annotated_faces": 24,
+      "local_image_files": 17,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/john_travolta.pkl",
+      "url_entries": 23,
+      "annotated_faces": 25,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/jon_favreau.pkl",
+      "url_entries": 58,
+      "annotated_faces": 62,
+      "local_image_files": 51,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/joshua_kimmich.pkl",
+      "url_entries": 36,
+      "annotated_faces": 24,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/josh_brolin.pkl",
+      "url_entries": 65,
+      "annotated_faces": 70,
+      "local_image_files": 44,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/justin_theroux.pkl",
+      "url_entries": 18,
+      "annotated_faces": 18,
+      "local_image_files": 15,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/justin_trudeau.pkl",
+      "url_entries": 36,
+      "annotated_faces": 33,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/kamala_haris.pkl",
+      "url_entries": 39,
+      "annotated_faces": 34,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/karen_gillan.pkl",
+      "url_entries": 56,
+      "annotated_faces": 62,
+      "local_image_files": 56,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/karim_benzema.pkl",
+      "url_entries": 36,
+      "annotated_faces": 27,
+      "local_image_files": 28,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/keanu_reeves.pkl",
+      "url_entries": 29,
+      "annotated_faces": 31,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/kevin_bacon.pkl",
+      "url_entries": 19,
+      "annotated_faces": 19,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/kevin_costner.pkl",
+      "url_entries": 14,
+      "annotated_faces": 14,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/kevin_spacey.pkl",
+      "url_entries": 33,
+      "annotated_faces": 33,
+      "local_image_files": 25,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/kiki_bertens.pkl",
+      "url_entries": 36,
+      "annotated_faces": 32,
+      "local_image_files": 23,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/kylian_mbappe.pkl",
+      "url_entries": 36,
+      "annotated_faces": 28,
+      "local_image_files": 24,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/lance_stroll.pkl",
+      "url_entries": 36,
+      "annotated_faces": 30,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/laurence_fishburne.pkl",
+      "url_entries": 66,
+      "annotated_faces": 72,
+      "local_image_files": 40,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/lebron_james.pkl",
+      "url_entries": 35,
+      "annotated_faces": 21,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/leonardo_dicaprio.pkl",
+      "url_entries": 31,
+      "annotated_faces": 35,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/lewis_hamilton.pkl",
+      "url_entries": 36,
+      "annotated_faces": 27,
+      "local_image_files": 27,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/liam_neeson.pkl",
+      "url_entries": 54,
+      "annotated_faces": 56,
+      "local_image_files": 44,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/lionel_messi.pkl",
+      "url_entries": 39,
+      "annotated_faces": 33,
+      "local_image_files": 27,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/mahershala_ali.pkl",
+      "url_entries": 58,
+      "annotated_faces": 59,
+      "local_image_files": 46,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/manuel_neuer.pkl",
+      "url_entries": 43,
+      "annotated_faces": 34,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/margot_robbie.pkl",
+      "url_entries": 61,
+      "annotated_faces": 67,
+      "local_image_files": 39,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/mark_hamill.pkl",
+      "url_entries": 34,
+      "annotated_faces": 36,
+      "local_image_files": 25,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/mark_ruffalo.pkl",
+      "url_entries": 58,
+      "annotated_faces": 68,
+      "local_image_files": 50,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/mark_warner.pkl",
+      "url_entries": 43,
+      "annotated_faces": 25,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/mark_zuckerberg.pkl",
+      "url_entries": 35,
+      "annotated_faces": 34,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/matt_damon.pkl",
+      "url_entries": 24,
+      "annotated_faces": 25,
+      "local_image_files": 17,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/mel_gibson.pkl",
+      "url_entries": 29,
+      "annotated_faces": 29,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/meryl_streep.pkl",
+      "url_entries": 68,
+      "annotated_faces": 86,
+      "local_image_files": 59,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/michael_b_jordan.pkl",
+      "url_entries": 58,
+      "annotated_faces": 62,
+      "local_image_files": 48,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/michael_douglas.pkl",
+      "url_entries": 22,
+      "annotated_faces": 22,
+      "local_image_files": 17,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/michael_keaton.pkl",
+      "url_entries": 23,
+      "annotated_faces": 23,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/michelle_pfeiffer.pkl",
+      "url_entries": 17,
+      "annotated_faces": 18,
+      "local_image_files": 17,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/michelle_williams.pkl",
+      "url_entries": 18,
+      "annotated_faces": 18,
+      "local_image_files": 12,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/mohamed_salah.pkl",
+      "url_entries": 40,
+      "annotated_faces": 31,
+      "local_image_files": 28,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/morgan_freeman.pkl",
+      "url_entries": 10,
+      "annotated_faces": 10,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/naomi_osaka.pkl",
+      "url_entries": 39,
+      "annotated_faces": 34,
+      "local_image_files": 28,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/naomi_scott.pkl",
+      "url_entries": 61,
+      "annotated_faces": 64,
+      "local_image_files": 42,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/neymar.pkl",
+      "url_entries": 35,
+      "annotated_faces": 30,
+      "local_image_files": 25,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/nick_jonas.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/nick_nolte.pkl",
+      "url_entries": 11,
+      "annotated_faces": 11,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/nicolas_cage.pkl",
+      "url_entries": 21,
+      "annotated_faces": 21,
+      "local_image_files": 15,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/nicole_kidman.pkl",
+      "url_entries": 29,
+      "annotated_faces": 30,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/nikita_mazepin.pkl",
+      "url_entries": 38,
+      "annotated_faces": 26,
+      "local_image_files": 17,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/novak_djokovic.pkl",
+      "url_entries": 37,
+      "annotated_faces": 26,
+      "local_image_files": 16,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/patrick_leahy.pkl",
+      "url_entries": 40,
+      "annotated_faces": 27,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/patrick_wilson.pkl",
+      "url_entries": 64,
+      "annotated_faces": 68,
+      "local_image_files": 49,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/patty_murray.pkl",
+      "url_entries": 42,
+      "annotated_faces": 38,
+      "local_image_files": 30,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/paul_bettany.pkl",
+      "url_entries": 51,
+      "annotated_faces": 56,
+      "local_image_files": 48,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/paul_rudd.pkl",
+      "url_entries": 64,
+      "annotated_faces": 68,
+      "local_image_files": 51,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/petra_kvitova.pkl",
+      "url_entries": 38,
+      "annotated_faces": 19,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/pom_klementieff.pkl",
+      "url_entries": 57,
+      "annotated_faces": 58,
+      "local_image_files": 43,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/rafael_nadal.pkl",
+      "url_entries": 36,
+      "annotated_faces": 22,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/rami_malek.pkl",
+      "url_entries": 28,
+      "annotated_faces": 28,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/recep_tayip_erdogan.pkl",
+      "url_entries": 35,
+      "annotated_faces": 33,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/robert_de_niro.pkl",
+      "url_entries": 18,
+      "annotated_faces": 18,
+      "local_image_files": 14,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/robert_downey_jr.pkl",
+      "url_entries": 61,
+      "annotated_faces": 64,
+      "local_image_files": 43,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/robert_pattinson.pkl",
+      "url_entries": 22,
+      "annotated_faces": 24,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/robin_williams.pkl",
+      "url_entries": 18,
+      "annotated_faces": 18,
+      "local_image_files": 12,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/roger_federer.pkl",
+      "url_entries": 38,
+      "annotated_faces": 39,
+      "local_image_files": 38,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/russell_crowe.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/samuel_l._jackson.pkl",
+      "url_entries": 65,
+      "annotated_faces": 69,
+      "local_image_files": 55,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/scarlett_johansson.pkl",
+      "url_entries": 58,
+      "annotated_faces": 69,
+      "local_image_files": 42,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/sebastian_stan.pkl",
+      "url_entries": 62,
+      "annotated_faces": 65,
+      "local_image_files": 47,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/sebastian_vettel.pkl",
+      "url_entries": 39,
+      "annotated_faces": 30,
+      "local_image_files": 26,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/serena_williams.pkl",
+      "url_entries": 38,
+      "annotated_faces": 31,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/simona_halep.pkl",
+      "url_entries": 34,
+      "annotated_faces": 25,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/simon_pegg.pkl",
+      "url_entries": 64,
+      "annotated_faces": 70,
+      "local_image_files": 45,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/stefanos_tsitsipas.pkl",
+      "url_entries": 38,
+      "annotated_faces": 30,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/steve_buscemi.pkl",
+      "url_entries": 31,
+      "annotated_faces": 32,
+      "local_image_files": 26,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/tammy_baldwin.pkl",
+      "url_entries": 41,
+      "annotated_faces": 34,
+      "local_image_files": 21,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "neutral/thomas_muller.pkl",
+      "url_entries": 38,
+      "annotated_faces": 35,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/tom_cruise.pkl",
+      "url_entries": 24,
+      "annotated_faces": 24,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/tom_hanks.pkl",
+      "url_entries": 24,
+      "annotated_faces": 26,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/tom_hardy.pkl",
+      "url_entries": 20,
+      "annotated_faces": 22,
+      "local_image_files": 15,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/tom_hiddleston.pkl",
+      "url_entries": 36,
+      "annotated_faces": 36,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/t_j_miller.pkl",
+      "url_entries": 57,
+      "annotated_faces": 58,
+      "local_image_files": 44,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/val_kilmer.pkl",
+      "url_entries": 16,
+      "annotated_faces": 16,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/victoria_azarenka.pkl",
+      "url_entries": 37,
+      "annotated_faces": 23,
+      "local_image_files": 17,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/vin_diesel.pkl",
+      "url_entries": 24,
+      "annotated_faces": 25,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/virgil_van_dijk.pkl",
+      "url_entries": 38,
+      "annotated_faces": 23,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/willem_dafoe.pkl",
+      "url_entries": 34,
+      "annotated_faces": 35,
+      "local_image_files": 31,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/woody_harrelson.pkl",
+      "url_entries": 35,
+      "annotated_faces": 40,
+      "local_image_files": 35,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/yuki_tsunoda.pkl",
+      "url_entries": 38,
+      "annotated_faces": 28,
+      "local_image_files": 25,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/zendaya.pkl",
+      "url_entries": 32,
+      "annotated_faces": 32,
+      "local_image_files": 28,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "neutral/zlatan_ibrahimovic.pkl",
+      "url_entries": 40,
+      "annotated_faces": 22,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/adrien_brody_wearing_sunglasses.pkl",
+      "url_entries": 10,
+      "annotated_faces": 10,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/alain_delon_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 9,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/alexander_zverev_wearing_sunglasses.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/al_pacino_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/amber_heard_wearing_sunglasses.pkl",
+      "url_entries": 14,
+      "annotated_faces": 14,
+      "local_image_files": 13,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/amy_klobuchar_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/andrey_rublev_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/anne_hathaway_wearing_sunglasses.pkl",
+      "url_entries": 37,
+      "annotated_faces": 43,
+      "local_image_files": 33,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/anthony_davis_wearing_sunglasses.pkl",
+      "url_entries": 8,
+      "annotated_faces": 8,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/anthony_mackie_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 13,
+      "local_image_files": 12,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/antonio_banderas_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 10,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/arnold_schwarzenegger_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 23,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/benedict_cumberbatch_wearing_sunglasses.pkl",
+      "url_entries": 49,
+      "annotated_faces": 50,
+      "local_image_files": 42,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/ben_mendelsohn_wearing_sunglasses.pkl",
+      "url_entries": 27,
+      "annotated_faces": 37,
+      "local_image_files": 26,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/bernard_arnault_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/bernie_sanders_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/bill_gates_wearing_sunglasses.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/brad_pitt_wearing_sunglasses.pkl",
+      "url_entries": 46,
+      "annotated_faces": 53,
+      "local_image_files": 45,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/brie_larson_wearing_sunglasses.pkl",
+      "url_entries": 30,
+      "annotated_faces": 35,
+      "local_image_files": 32,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/bruce_willis_wearing_sunglasses.pkl",
+      "url_entries": 15,
+      "annotated_faces": 15,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/bruno_fernandes_wearing_sunglasses.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/bryce_dallas_howard_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/carlos_sainz_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 10,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/charles_leclerc_wearing_sunglasses.pkl",
+      "url_entries": 28,
+      "annotated_faces": 29,
+      "local_image_files": 25,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/christian_bale_wearing_sunglasses.pkl",
+      "url_entries": 18,
+      "annotated_faces": 18,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/christopher_walken_wearing_sunglasses.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/chris_evans_wearing_sunglasses.pkl",
+      "url_entries": 49,
+      "annotated_faces": 54,
+      "local_image_files": 38,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/chris_hemsworth_wearing_sunglasses.pkl",
+      "url_entries": 56,
+      "annotated_faces": 64,
+      "local_image_files": 59,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/chris_pratt_wearing_sunglasses.pkl",
+      "url_entries": 24,
+      "annotated_faces": 31,
+      "local_image_files": 29,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/chuck_schumer_wearing_sunglasses.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/colin_farell_wearing_sunglasses.pkl",
+      "url_entries": 16,
+      "annotated_faces": 20,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/colin_firth_wearing_sunglasses.pkl",
+      "url_entries": 23,
+      "annotated_faces": 25,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/cory_booker_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/daniel_ricciardo_wearing_sunglasses.pkl",
+      "url_entries": 21,
+      "annotated_faces": 21,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/daniil_medvedev_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/dave_bautista_wearing_sunglasses.pkl",
+      "url_entries": 49,
+      "annotated_faces": 61,
+      "local_image_files": 39,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/david_alaba_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 11,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/debbie_stabenow_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/denzel_washington_wearing_sunglasses.pkl",
+      "url_entries": 14,
+      "annotated_faces": 14,
+      "local_image_files": 9,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/dick_durbin_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/diego_schwartzman_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/dominic_thiem_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/donald_trump_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/donnie_yen_wearing_sunglasses.pkl",
+      "url_entries": 28,
+      "annotated_faces": 32,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/don_cheadle_wearing_sunglasses.pkl",
+      "url_entries": 33,
+      "annotated_faces": 38,
+      "local_image_files": 30,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/dwayne_johnson_wearing_sunglasses.pkl",
+      "url_entries": 80,
+      "annotated_faces": 85,
+      "local_image_files": 65,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/edward_norton_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/ed_harris_wearing_sunglasses.pkl",
+      "url_entries": 6,
+      "annotated_faces": 6,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/ed_skrein_wearing_sunglasses.pkl",
+      "url_entries": 15,
+      "annotated_faces": 15,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/elizabeth_olsen_wearing_sunglasses.pkl",
+      "url_entries": 39,
+      "annotated_faces": 46,
+      "local_image_files": 37,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/elizabeth_warren_wearing_sunglasses.pkl",
+      "url_entries": 4,
+      "annotated_faces": 4,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/elon_musk_wearing_sunglasses.pkl",
+      "url_entries": 6,
+      "annotated_faces": 6,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/emilia_clarke_wearing_sunglasses.pkl",
+      "url_entries": 44,
+      "annotated_faces": 50,
+      "local_image_files": 39,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/emily_blunt_wearing_sunglasses.pkl",
+      "url_entries": 32,
+      "annotated_faces": 36,
+      "local_image_files": 30,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/esteban_ocon_wearing_sunglasses.pkl",
+      "url_entries": 14,
+      "annotated_faces": 14,
+      "local_image_files": 10,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/evangeline_lilly_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 17,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/fahrettin_koca_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/fernando_alonso_wearing_sunglasses.pkl",
+      "url_entries": 25,
+      "annotated_faces": 32,
+      "local_image_files": 25,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/gary_peters_wearing_sunglasses.pkl",
+      "url_entries": 1,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/george_russell_wearing_sunglasses.pkl",
+      "url_entries": 20,
+      "annotated_faces": 20,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/giannis_antetokounmpo_wearing_sunglasses.pkl",
+      "url_entries": 4,
+      "annotated_faces": 5,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/guiseppe_marotta_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 13,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/gwyneth_paltrow_wearing_sunglasses.pkl",
+      "url_entries": 29,
+      "annotated_faces": 33,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/harrison_ford_wearing_sunglasses.pkl",
+      "url_entries": 4,
+      "annotated_faces": 4,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/hasan_salihamidzic_wearing_sunglasses.pkl",
+      "url_entries": 2,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/heath_ledger_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 11,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/idris_elba_wearing_sunglasses.pkl",
+      "url_entries": 17,
+      "annotated_faces": 17,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/iga_swiatek_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/ilhan_omar_wearing_sunglasses.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/immanuel_macron_wearing_sunglasses.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jack_black_wearing_sunglasses.pkl",
+      "url_entries": 19,
+      "annotated_faces": 21,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jack_nicholson_wearing_sunglasses.pkl",
+      "url_entries": 30,
+      "annotated_faces": 33,
+      "local_image_files": 26,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/jake_gyllenhaal_wearing_sunglasses.pkl",
+      "url_entries": 27,
+      "annotated_faces": 27,
+      "local_image_files": 17,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/james_harden_wearing_sunglasses.pkl",
+      "url_entries": 24,
+      "annotated_faces": 27,
+      "local_image_files": 24,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/james_mcavoy_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 26,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jamie_lee_curtis_wearing_sunglasses.pkl",
+      "url_entries": 17,
+      "annotated_faces": 22,
+      "local_image_files": 14,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jared_leto_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 9,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jason_momoa_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 24,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jason_statham_wearing_sunglasses.pkl",
+      "url_entries": 65,
+      "annotated_faces": 67,
+      "local_image_files": 46,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/jayson_tatum_wearing_sunglasses.pkl",
+      "url_entries": 5,
+      "annotated_faces": 6,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jean_castex_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jeff_bridges_wearing_sunglasses.pkl",
+      "url_entries": 14,
+      "annotated_faces": 14,
+      "local_image_files": 13,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/jennifer_lawrence_wearing_sunglasses.pkl",
+      "url_entries": 44,
+      "annotated_faces": 47,
+      "local_image_files": 39,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jeremy_renner_wearing_sunglasses.pkl",
+      "url_entries": 36,
+      "annotated_faces": 38,
+      "local_image_files": 29,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jimmy_butler_wearing_sunglasses.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/joaquin_phoenix_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 13,
+      "local_image_files": 11,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/joe_biden_wearing_sunglasses.pkl",
+      "url_entries": 20,
+      "annotated_faces": 21,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/joe_manchin_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/johnny_depp_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/john_boyega_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 12,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/john_goodman_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 11,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/john_ratzenberger_wearing_sunglasses.pkl",
+      "url_entries": 17,
+      "annotated_faces": 17,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/john_travolta_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/jon_favreau_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 13,
+      "local_image_files": 8,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/joshua_kimmich_wearing_sunglasses.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/josh_brolin_wearing_sunglasses.pkl",
+      "url_entries": 19,
+      "annotated_faces": 22,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/justin_theroux_wearing_sunglasses.pkl",
+      "url_entries": 20,
+      "annotated_faces": 20,
+      "local_image_files": 16,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/justin_trudeau_wearing_sunglasses.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/kamala_haris_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/karen_gillan_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 23,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/karim_benzema_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 13,
+      "local_image_files": 12,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/keanu_reeves_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 11,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/kevin_bacon_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 13,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/kevin_costner_wearing_sunglasses.pkl",
+      "url_entries": 16,
+      "annotated_faces": 16,
+      "local_image_files": 14,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/kevin_spacey_wearing_sunglasses.pkl",
+      "url_entries": 24,
+      "annotated_faces": 24,
+      "local_image_files": 22,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/kiki_bertens_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/kylian_mbappe_wearing_sunglasses.pkl",
+      "url_entries": 8,
+      "annotated_faces": 9,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/lance_stroll_wearing_sunglasses.pkl",
+      "url_entries": 10,
+      "annotated_faces": 10,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/laurence_fishburne_wearing_sunglasses.pkl",
+      "url_entries": 26,
+      "annotated_faces": 31,
+      "local_image_files": 27,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/lebron_james_wearing_sunglasses.pkl",
+      "url_entries": 14,
+      "annotated_faces": 14,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/leonardo_dicaprio_wearing_sunglasses.pkl",
+      "url_entries": 26,
+      "annotated_faces": 26,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/lewis_hamilton_wearing_sunglasses.pkl",
+      "url_entries": 10,
+      "annotated_faces": 11,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/liam_neeson_wearing_sunglasses.pkl",
+      "url_entries": 21,
+      "annotated_faces": 27,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/lionel_messi_wearing_sunglasses.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/mahershala_ali_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 29,
+      "local_image_files": 24,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/manuel_neuer_wearing_sunglasses.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/margot_robbie_wearing_sunglasses.pkl",
+      "url_entries": 29,
+      "annotated_faces": 30,
+      "local_image_files": 21,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/mark_hamill_wearing_sunglasses.pkl",
+      "url_entries": 5,
+      "annotated_faces": 6,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/mark_ruffalo_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 13,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/mark_warner_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/mark_zuckerberg_wearing_sunglasses.pkl",
+      "url_entries": 8,
+      "annotated_faces": 9,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/matt_damon_wearing_sunglasses.pkl",
+      "url_entries": 16,
+      "annotated_faces": 16,
+      "local_image_files": 12,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/mel_gibson_wearing_sunglasses.pkl",
+      "url_entries": 24,
+      "annotated_faces": 25,
+      "local_image_files": 20,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/meryl_streep_wearing_sunglasses.pkl",
+      "url_entries": 29,
+      "annotated_faces": 35,
+      "local_image_files": 22,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/michael_b_jordan_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 25,
+      "local_image_files": 25,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/michael_douglas_wearing_sunglasses.pkl",
+      "url_entries": 8,
+      "annotated_faces": 9,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/michael_keaton_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 13,
+      "local_image_files": 10,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/michelle_pfeiffer_wearing_sunglasses.pkl",
+      "url_entries": 11,
+      "annotated_faces": 12,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/michelle_williams_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/mohamed_salah_wearing_sunglasses.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 5,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/morgan_freeman_wearing_sunglasses.pkl",
+      "url_entries": 15,
+      "annotated_faces": 15,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/naomi_osaka_wearing_sunglasses.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/naomi_scott_wearing_sunglasses.pkl",
+      "url_entries": 7,
+      "annotated_faces": 8,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/neymar_wearing_sunglasses.pkl",
+      "url_entries": 21,
+      "annotated_faces": 21,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/nick_jonas_wearing_sunglasses.pkl",
+      "url_entries": 23,
+      "annotated_faces": 25,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/nick_nolte_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 13,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/nicolas_cage_wearing_sunglasses.pkl",
+      "url_entries": 24,
+      "annotated_faces": 24,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/nicole_kidman_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/nikita_mazepin_wearing_sunglasses.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/novak_djokovic_wearing_sunglasses.pkl",
+      "url_entries": 2,
+      "annotated_faces": 2,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/patrick_leahy_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/patrick_wilson_wearing_sunglasses.pkl",
+      "url_entries": 4,
+      "annotated_faces": 4,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/patty_murray_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/paul_bettany_wearing_sunglasses.pkl",
+      "url_entries": 27,
+      "annotated_faces": 37,
+      "local_image_files": 37,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/paul_rudd_wearing_sunglasses.pkl",
+      "url_entries": 14,
+      "annotated_faces": 15,
+      "local_image_files": 10,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/petra_kvitova_wearing_sunglasses.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/pom_klementieff_wearing_sunglasses.pkl",
+      "url_entries": 7,
+      "annotated_faces": 8,
+      "local_image_files": 3,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/rafael_nadal_wearing_sunglasses.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/rami_malek_wearing_sunglasses.pkl",
+      "url_entries": 26,
+      "annotated_faces": 26,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/recep_tayip_erdogan_wearing_sunglasses.pkl",
+      "url_entries": 19,
+      "annotated_faces": 19,
+      "local_image_files": 9,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/robert_de_niro_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 11,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/robert_downey_jr_wearing_sunglasses.pkl",
+      "url_entries": 51,
+      "annotated_faces": 54,
+      "local_image_files": 37,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/robert_pattinson_wearing_sunglasses.pkl",
+      "url_entries": 26,
+      "annotated_faces": 26,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/robin_williams_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 9,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/roger_federer_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 9,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/russell_crowe_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 9,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/samuel_l._jackson_wearing_sunglasses.pkl",
+      "url_entries": 21,
+      "annotated_faces": 21,
+      "local_image_files": 18,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/scarlett_johansson_wearing_sunglasses.pkl",
+      "url_entries": 37,
+      "annotated_faces": 43,
+      "local_image_files": 42,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/sebastian_stan_wearing_sunglasses.pkl",
+      "url_entries": 30,
+      "annotated_faces": 40,
+      "local_image_files": 33,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/sebastian_vettel_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 22,
+      "local_image_files": 21,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/serena_williams_wearing_sunglasses.pkl",
+      "url_entries": 7,
+      "annotated_faces": 7,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/simona_halep_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/simon_pegg_wearing_sunglasses.pkl",
+      "url_entries": 19,
+      "annotated_faces": 23,
+      "local_image_files": 20,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/stefanos_tsitsipas_wearing_sunglasses.pkl",
+      "url_entries": 4,
+      "annotated_faces": 5,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/steve_buscemi_wearing_sunglasses.pkl",
+      "url_entries": 8,
+      "annotated_faces": 8,
+      "local_image_files": 6,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/tammy_baldwin_wearing_sunglasses.pkl",
+      "url_entries": 0,
+      "annotated_faces": 0,
+      "local_image_files": 0,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/thomas_muller_wearing_sunglasses.pkl",
+      "url_entries": 1,
+      "annotated_faces": 1,
+      "local_image_files": 1,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/tom_cruise_wearing_sunglasses.pkl",
+      "url_entries": 22,
+      "annotated_faces": 24,
+      "local_image_files": 19,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/tom_hanks_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 7,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/tom_hardy_wearing_sunglasses.pkl",
+      "url_entries": 18,
+      "annotated_faces": 19,
+      "local_image_files": 18,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/tom_hiddleston_wearing_sunglasses.pkl",
+      "url_entries": 35,
+      "annotated_faces": 38,
+      "local_image_files": 38,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/t_j_miller_wearing_sunglasses.pkl",
+      "url_entries": 4,
+      "annotated_faces": 4,
+      "local_image_files": 4,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/val_kilmer_wearing_sunglasses.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/victoria_azarenka_wearing_sunglasses.pkl",
+      "url_entries": 5,
+      "annotated_faces": 5,
+      "local_image_files": 2,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/vin_diesel_wearing_sunglasses.pkl",
+      "url_entries": 32,
+      "annotated_faces": 32,
+      "local_image_files": 15,
+      "empty_local_files": 1
+    },
+    {
+      "annotation": "sunglasses/virgil_van_dijk_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 12,
+      "local_image_files": 12,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/willem_dafoe_wearing_sunglasses.pkl",
+      "url_entries": 9,
+      "annotated_faces": 9,
+      "local_image_files": 9,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/will_smith_wearing_sunglasses.pkl",
+      "url_entries": 21,
+      "annotated_faces": 23,
+      "local_image_files": 23,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/woody_harrelson_wearing_sunglasses.pkl",
+      "url_entries": 13,
+      "annotated_faces": 14,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/yuki_tsunoda_wearing_sunglasses.pkl",
+      "url_entries": 3,
+      "annotated_faces": 3,
+      "local_image_files": 3,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/zendaya_wearing_sunglasses.pkl",
+      "url_entries": 8,
+      "annotated_faces": 10,
+      "local_image_files": 8,
+      "empty_local_files": 0
+    },
+    {
+      "annotation": "sunglasses/zlatan_ibrahimovic_wearing_sunglasses.pkl",
+      "url_entries": 12,
+      "annotated_faces": 13,
+      "local_image_files": 13,
+      "empty_local_files": 0
+    }
+  ],
+  "finished_JPEG_files_distributed_under_upstream_ROF_directory": 0
+}

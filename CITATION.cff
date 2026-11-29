@@ -1,3 +1,5 @@
+cff-version: 1.2.0
+
 message: "If you use this code, manifests, or results, please cite the associated manuscript."
 
 title: "Regional Complementarity and Learned Weighting for Occluded Face Verification"

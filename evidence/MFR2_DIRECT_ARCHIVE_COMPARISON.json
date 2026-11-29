@@ -1,0 +1,1916 @@
+{
+  "source_download_url": "https://drive.usercontent.google.com/download?id=1ukk0n_srRqcsotK2MjlFPj7L0sXcR2fH&export=download&confirm=t",
+  "source_archive_bytes": 12945333,
+  "source_archive_sha256": "e99205a612d2a30ad1d7d996182776c3bb204d6cea3b739839ad9f8d8193f2bf",
+  "upstream_files": 271,
+  "identical_local_files": 271,
+  "mismatches_or_missing": [],
+  "local_extra_files": [],
+  "image_dimensions": [
+    {
+      "width": 160,
+      "height": 160,
+      "mode": "RGB",
+      "count": 269
+    }
+  ],
+  "files": [
+    {
+      "upstream_path": "mfr2/AdrianDunbar/AdrianDunbar_0001.png",
+      "local_path": "data/mfr2/AdrianDunbar/AdrianDunbar_0001.png",
+      "bytes": 53817,
+      "upstream_sha256": "aab7ea78f145f4ef83bf13344b338a8716035056944ddffd8366242e75bcd41a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AdrianDunbar/AdrianDunbar_0002.png",
+      "local_path": "data/mfr2/AdrianDunbar/AdrianDunbar_0002.png",
+      "bytes": 49816,
+      "upstream_sha256": "e3d04effb647437215c6ea53e105b086e5c965d483fb0d874a1047410148380e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AdrianDunbar/AdrianDunbar_0003.png",
+      "local_path": "data/mfr2/AdrianDunbar/AdrianDunbar_0003.png",
+      "bytes": 49944,
+      "upstream_sha256": "327c171b6c3b3d0edfcbd8ac52202a4b16e4e9e3f6e2d7e8eef3ee3b3d4f3e3a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AdrianDunbar/AdrianDunbar_0004.png",
+      "local_path": "data/mfr2/AdrianDunbar/AdrianDunbar_0004.png",
+      "bytes": 52707,
+      "upstream_sha256": "945e473208ee25bb4fe21334d90f32eb83baddc4050c09edfbc3a47a26f5540e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AhmadAli/AhmadAli_0001.png",
+      "local_path": "data/mfr2/AhmadAli/AhmadAli_0001.png",
+      "bytes": 51766,
+      "upstream_sha256": "4b1bdf79a498a832570e8c9dc3da012b000a56df85c27287ac2e0038e3242be8",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AhmadAli/AhmadAli_0002.png",
+      "local_path": "data/mfr2/AhmadAli/AhmadAli_0002.png",
+      "bytes": 47634,
+      "upstream_sha256": "97cda9d0cf8679b47f54ffae81efcea8df329fe03f6e11f0501a4fc7b47bfdc5",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AhmadAli/AhmadAli_0003.png",
+      "local_path": "data/mfr2/AhmadAli/AhmadAli_0003.png",
+      "bytes": 51572,
+      "upstream_sha256": "25c3f145474c09b39a9ed5a77468454b26d2a99b472b8ce08ed8a158dfd6f7ce",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AhmadAli/AhmadAli_0004.png",
+      "local_path": "data/mfr2/AhmadAli/AhmadAli_0004.png",
+      "bytes": 47948,
+      "upstream_sha256": "735eba32660b4972cb6e66e3e26b4a5c70c74e7d7a18d752dc1e72dca6863e2b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/AhmadAli/AhmadAli_0005.png",
+      "local_path": "data/mfr2/AhmadAli/AhmadAli_0005.png",
+      "bytes": 53100,
+      "upstream_sha256": "cf9ab9ad6321a4de9cafe7e749491c5041e5bcbe56c6a9b73861014ee0abea2e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ArifAlvi/ArifAlvi_0001.png",
+      "local_path": "data/mfr2/ArifAlvi/ArifAlvi_0001.png",
+      "bytes": 39231,
+      "upstream_sha256": "8abb31e420f00c99e0c166698df49b6c27d06b41b44d80a2968d3ea8a5e3ce0d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ArifAlvi/ArifAlvi_0002.png",
+      "local_path": "data/mfr2/ArifAlvi/ArifAlvi_0002.png",
+      "bytes": 39003,
+      "upstream_sha256": "a4231384a096ecfe3fec26a18ad58ac45e85e3c230d78d2434dc80b247b1ba2e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ArifAlvi/ArifAlvi_0003.png",
+      "local_path": "data/mfr2/ArifAlvi/ArifAlvi_0003.png",
+      "bytes": 59593,
+      "upstream_sha256": "59d196191735be306c3fe465dc14f397d6d8de7aed5dd21128ceffc759a376b2",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ArifAlvi/ArifAlvi_0004.png",
+      "local_path": "data/mfr2/ArifAlvi/ArifAlvi_0004.png",
+      "bytes": 39512,
+      "upstream_sha256": "43fcc29734a9277765fa30924d6242cc09c438e86eb1204dceea40f9ef8ff657",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BellaHadid/BellaHadid_0001.png",
+      "local_path": "data/mfr2/BellaHadid/BellaHadid_0001.png",
+      "bytes": 49727,
+      "upstream_sha256": "dfc83d155cdfaa619dab7c27c305b7c997e54377ecd0de23bad4f978eddc7da6",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BellaHadid/BellaHadid_0002.png",
+      "local_path": "data/mfr2/BellaHadid/BellaHadid_0002.png",
+      "bytes": 50189,
+      "upstream_sha256": "e1f087afc16085bc1678fdd58a8fedd2ca3b48f80f13273b1d2eab0dc1b6d5cc",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BellaHadid/BellaHadid_0003.png",
+      "local_path": "data/mfr2/BellaHadid/BellaHadid_0003.png",
+      "bytes": 48639,
+      "upstream_sha256": "a2decd72f0d537ddeb7bf9de0cfd47c0fd9ae937073d770c50583fa2d07dbb98",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BenAffleck/BenAffleck_0001.png",
+      "local_path": "data/mfr2/BenAffleck/BenAffleck_0001.png",
+      "bytes": 48430,
+      "upstream_sha256": "fefa83dcece28977bb69d736eb4643f50e0e22d646e0417ca220fa8736a8797c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BenAffleck/BenAffleck_0002.png",
+      "local_path": "data/mfr2/BenAffleck/BenAffleck_0002.png",
+      "bytes": 58773,
+      "upstream_sha256": "fa4f7155fe3df66e7d68fee44f9da3c016de040ab69ec79209f2e1797b9b1202",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BenAffleck/BenAffleck_0003.png",
+      "local_path": "data/mfr2/BenAffleck/BenAffleck_0003.png",
+      "bytes": 51435,
+      "upstream_sha256": "d21da91d55f6f43b64554b6aa2e17c11a910a320ce84c18bb0c762e2d04c5e0d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BenAffleck/BenAffleck_0004.png",
+      "local_path": "data/mfr2/BenAffleck/BenAffleck_0004.png",
+      "bytes": 55149,
+      "upstream_sha256": "055ef755e7a5240db7aef9e9d5d389d3f0b5c92b387df1ad030e5ea05da50615",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BenAffleck/BenAffleck_0005.png",
+      "local_path": "data/mfr2/BenAffleck/BenAffleck_0005.png",
+      "bytes": 41969,
+      "upstream_sha256": "e16e46c32c231c6c73fa3149828451bebb9b4223bf855affa10350d39f0db3fc",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BenAffleck/BenAffleck_0006.png",
+      "local_path": "data/mfr2/BenAffleck/BenAffleck_0006.png",
+      "bytes": 51157,
+      "upstream_sha256": "829b7dabccacff8aefe675bc26706b4227df7e1ea7237315552aa2b30593c64c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BenAffleck/BenAffleck_0007.png",
+      "local_path": "data/mfr2/BenAffleck/BenAffleck_0007.png",
+      "bytes": 40995,
+      "upstream_sha256": "a76e2998eed013528125711528ac18d3efa1cfa01c84ae323f6c342684b76bbb",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BrianKemp/BrianKemp_0001.png",
+      "local_path": "data/mfr2/BrianKemp/BrianKemp_0001.png",
+      "bytes": 45299,
+      "upstream_sha256": "ab98a103373c95b22069bbfdc84a2573bb46011760e7cc689cde9715f4d4a2c0",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BrianKemp/BrianKemp_0002.png",
+      "local_path": "data/mfr2/BrianKemp/BrianKemp_0002.png",
+      "bytes": 52928,
+      "upstream_sha256": "238714f1eeae7d769ecc61c3bdfe8fc93c3f1f4597ba5e6097b09c1f857c4ec2",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BrianKemp/BrianKemp_0003.png",
+      "local_path": "data/mfr2/BrianKemp/BrianKemp_0003.png",
+      "bytes": 52232,
+      "upstream_sha256": "d310b77d7c9312da70162b668e77264efdfc31b40de388038f7e10a73f721f8e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BrianKemp/BrianKemp_0004.png",
+      "local_path": "data/mfr2/BrianKemp/BrianKemp_0004.png",
+      "bytes": 46386,
+      "upstream_sha256": "a0b9f54ca78a5e9ae3ef4b16548765478532df3a8051b762273168faaf1a5589",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BrianKemp/BrianKemp_0005.png",
+      "local_path": "data/mfr2/BrianKemp/BrianKemp_0005.png",
+      "bytes": 51586,
+      "upstream_sha256": "25a5ccca8bfd611fe2d466f7dd19b134a925ed588be13a8a7fe1315879225542",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BrodyJenner/BrodyJenner_0001.png",
+      "local_path": "data/mfr2/BrodyJenner/BrodyJenner_0001.png",
+      "bytes": 54190,
+      "upstream_sha256": "69e5097f737ab17a9e1a746ae4605ef12632409999cb10c2301085a08eef44e8",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/BrodyJenner/BrodyJenner_0002.png",
+      "local_path": "data/mfr2/BrodyJenner/BrodyJenner_0002.png",
+      "bytes": 53972,
+      "upstream_sha256": "4cf01e86fa41af385efe87d80cd742c8f1418bd972c4aae01e8e155df1a9e367",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CarrieLam/CarrieLam_0001.png",
+      "local_path": "data/mfr2/CarrieLam/CarrieLam_0001.png",
+      "bytes": 45872,
+      "upstream_sha256": "0af4a94f9f5326242c5fda13f5c15cfcc43392441d313721b1328953a9d1a4ce",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CarrieLam/CarrieLam_0002.png",
+      "local_path": "data/mfr2/CarrieLam/CarrieLam_0002.png",
+      "bytes": 46665,
+      "upstream_sha256": "a03fa31ef14cb5a3aec8f9013b13d391d538163d5344edb61df17b6c48811221",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CarrieLam/CarrieLam_0003.png",
+      "local_path": "data/mfr2/CarrieLam/CarrieLam_0003.png",
+      "bytes": 51936,
+      "upstream_sha256": "9326fca410c5416eb0bcc78db4521dbdf2c48342d0b7af66cca40df7ad470efe",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CarrieLam/CarrieLam_0004.png",
+      "local_path": "data/mfr2/CarrieLam/CarrieLam_0004.png",
+      "bytes": 44123,
+      "upstream_sha256": "0e640392c13aefa258dfeb2c873080ecaa94d891b8d03913363d94dcf4d58f68",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CarrieLam/CarrieLam_0005.png",
+      "local_path": "data/mfr2/CarrieLam/CarrieLam_0005.png",
+      "bytes": 48669,
+      "upstream_sha256": "f3f6a28669f44b5ab22ad98bfaa7d8192b6832442fdaa90b73556abf4955d52c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CarrieLam/CarrieLam_0006.png",
+      "local_path": "data/mfr2/CarrieLam/CarrieLam_0006.png",
+      "bytes": 46482,
+      "upstream_sha256": "020b477108a78c0bff6cb7d31ffe53f257d1b2739a3c08a953618cc84c85ec2b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CharlieBaker/CharlieBaker_0001.png",
+      "local_path": "data/mfr2/CharlieBaker/CharlieBaker_0001.png",
+      "bytes": 42872,
+      "upstream_sha256": "6c86ad0bf0cc0a6d7fdee9c7023ee62320ba80d9242113fa29820944c3057fec",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CharlieBaker/CharlieBaker_0002.png",
+      "local_path": "data/mfr2/CharlieBaker/CharlieBaker_0002.png",
+      "bytes": 53703,
+      "upstream_sha256": "0c120427633260c956f8cc78f7fc07792b3e2c2abfa921d7882f21366d23580b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CharlieBaker/CharlieBaker_0003.png",
+      "local_path": "data/mfr2/CharlieBaker/CharlieBaker_0003.png",
+      "bytes": 50216,
+      "upstream_sha256": "1152cc48089e68c6294f417177d22107e889f59c92d17b46900607c9c0dd8f28",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CharlieBaker/CharlieBaker_0004.png",
+      "local_path": "data/mfr2/CharlieBaker/CharlieBaker_0004.png",
+      "bytes": 56475,
+      "upstream_sha256": "61e093613dd04ea958c996a6e59f14bb796b0bcfc273dcc17d9aeb85732fe7b9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CharlieBaker/CharlieBaker_0005.png",
+      "local_path": "data/mfr2/CharlieBaker/CharlieBaker_0005.png",
+      "bytes": 49943,
+      "upstream_sha256": "44e93b1748c00ffd87bf30bb6ec8af757752da4aa9137f1ec9c75d30511f4fb6",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CharlieBaker/CharlieBaker_0006.png",
+      "local_path": "data/mfr2/CharlieBaker/CharlieBaker_0006.png",
+      "bytes": 49344,
+      "upstream_sha256": "f7bee863a1574627e5d348b3fa8ec183fbd529cb0834756cbf0bba2e679bc6ba",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/CharlieBaker/CharlieBaker_0007.png",
+      "local_path": "data/mfr2/CharlieBaker/CharlieBaker_0007.png",
+      "bytes": 63118,
+      "upstream_sha256": "21212656061f6083261251a1de0ea8798e3c1e1a148820082e084828ce7f1b19",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0001.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0001.png",
+      "bytes": 51110,
+      "upstream_sha256": "9fa8b1134470ae9c04b2298130c6e3be69116b4d5d84b1001ec4fe180915297f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0002.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0002.png",
+      "bytes": 40862,
+      "upstream_sha256": "27a2989b5f5796fc3cf196868c7b4528de3a0e71032f2729ef4c873ad02acc19",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0003.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0003.png",
+      "bytes": 51599,
+      "upstream_sha256": "08020feeaa7bcd766e50cbddfae43452afdbeaffc21bfc30808ccb2144b624a9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0004.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0004.png",
+      "bytes": 49649,
+      "upstream_sha256": "24f2a776abbe1a1f8838d177fd99492e6868353d35ec57f4b8859c764da6704c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0005.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0005.png",
+      "bytes": 52003,
+      "upstream_sha256": "4742679acd878c3c69b6f5e290846f1d9136a4c352809b672774bf7d57b086b5",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0006.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0006.png",
+      "bytes": 45358,
+      "upstream_sha256": "6b19453f42d7c4679152d36b1a422760d41298c9681de93af7fb30301130dfd5",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0007.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0007.png",
+      "bytes": 53083,
+      "upstream_sha256": "a9b5e739dda099cce3054100a7c1d8fb4eafd0c26ad337a2c933a5d2053dc8d1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DennyTamaki/DennyTamaki_0008.png",
+      "local_path": "data/mfr2/DennyTamaki/DennyTamaki_0008.png",
+      "bytes": 43602,
+      "upstream_sha256": "fbd60ad4bbee12d2a38b97faf3786db38ebaed65a501e414786d2b9abd1c559a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DonnellRawlings/DonnellRawlings_0001.png",
+      "local_path": "data/mfr2/DonnellRawlings/DonnellRawlings_0001.png",
+      "bytes": 51131,
+      "upstream_sha256": "4532eae61e99c9c668c635b71785e4063f42912bb6a42588d119b9a48655a848",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DonnellRawlings/DonnellRawlings_0002.png",
+      "local_path": "data/mfr2/DonnellRawlings/DonnellRawlings_0002.png",
+      "bytes": 47439,
+      "upstream_sha256": "f2bc44e796804dfb9f54937cf98c37c05945ec25f8419cd73d64ba618e5f2d5e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DougDucey/DougDucey_0001.png",
+      "local_path": "data/mfr2/DougDucey/DougDucey_0001.png",
+      "bytes": 37891,
+      "upstream_sha256": "f70a26597c5a3ea71486d04c89fd91b4b60c6b8ec3702630dfbbcb9a5cd5be0b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DougDucey/DougDucey_0002.png",
+      "local_path": "data/mfr2/DougDucey/DougDucey_0002.png",
+      "bytes": 40591,
+      "upstream_sha256": "0e4df5c772b0786d412dc3f74e806af82edee51f0b2f583608837e9c398bf1a0",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DougDucey/DougDucey_0003.png",
+      "local_path": "data/mfr2/DougDucey/DougDucey_0003.png",
+      "bytes": 45376,
+      "upstream_sha256": "ab86b7e2469790c6393234ad7220be56b11ce7fcd1d56894afd62a2c4b548b8e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DougDucey/DougDucey_0004.png",
+      "local_path": "data/mfr2/DougDucey/DougDucey_0004.png",
+      "bytes": 47075,
+      "upstream_sha256": "542160a3f67949f73a46c8cf5d461fe65bc7145402a73cbcc4929792670eff2b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DougDucey/DougDucey_0005.png",
+      "local_path": "data/mfr2/DougDucey/DougDucey_0005.png",
+      "bytes": 44772,
+      "upstream_sha256": "b0ef2fe3255353f6845f5c47e5084d572308a63c1b1bc6bc9a850b8bb68f7c0a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/DougDucey/DougDucey_0006.png",
+      "local_path": "data/mfr2/DougDucey/DougDucey_0006.png",
+      "bytes": 44034,
+      "upstream_sha256": "f3dcfe7340fa41930c5cf7051980a5ed9b4a46a5db8388d4a36232003c1c31db",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EmmanuelMacron/EmmanuelMacron_0001.png",
+      "local_path": "data/mfr2/EmmanuelMacron/EmmanuelMacron_0001.png",
+      "bytes": 43406,
+      "upstream_sha256": "b67e4740a9d70deb8833fcb87cd136c468091060744ca4618e1521c1429a813b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EmmanuelMacron/EmmanuelMacron_0002.png",
+      "local_path": "data/mfr2/EmmanuelMacron/EmmanuelMacron_0002.png",
+      "bytes": 38713,
+      "upstream_sha256": "f0a553a92a8c64d01a7bb6d3bbb2d4bfd308a7f0f0f29e1a5ca7b471a7eab607",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EmmanuelMacron/EmmanuelMacron_0003.png",
+      "local_path": "data/mfr2/EmmanuelMacron/EmmanuelMacron_0003.png",
+      "bytes": 50239,
+      "upstream_sha256": "b3bae73c7b9e63c2b9e7730cf4e3741b993e6e5018745fdbf76a86e00a889fb4",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EmmanuelMacron/EmmanuelMacron_0004.png",
+      "local_path": "data/mfr2/EmmanuelMacron/EmmanuelMacron_0004.png",
+      "bytes": 46994,
+      "upstream_sha256": "29f4f3bb79acd8009160888a68a59e9b66b687878ae711fc5b5cba5fedf6af15",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EmmanuelMacron/EmmanuelMacron_0005.png",
+      "local_path": "data/mfr2/EmmanuelMacron/EmmanuelMacron_0005.png",
+      "bytes": 40722,
+      "upstream_sha256": "ee016b2a0a9e619d1189a6bcaa35ee52abb1edd24b34b0e03ddc81e74c9eb9b9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EmmanuelMacron/EmmanuelMacron_0006.png",
+      "local_path": "data/mfr2/EmmanuelMacron/EmmanuelMacron_0006.png",
+      "bytes": 43000,
+      "upstream_sha256": "c10aed219c1aa0b0e0c417d88351ea44ce82c8fcdc6ddc1837fc6b857dcd10d3",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EricGarcetti/EricGarcetti_0001.png",
+      "local_path": "data/mfr2/EricGarcetti/EricGarcetti_0001.png",
+      "bytes": 55639,
+      "upstream_sha256": "e2717426a85f289cdb53ee462b1400265972639969504c31e7e2f81199f5a73a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EricGarcetti/EricGarcetti_0002.png",
+      "local_path": "data/mfr2/EricGarcetti/EricGarcetti_0002.png",
+      "bytes": 49095,
+      "upstream_sha256": "dafa1cda69c86bb822148c06e09efaf2fa25e8e1cbaaf7a430b22abf18838366",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EricGarcetti/EricGarcetti_0003.png",
+      "local_path": "data/mfr2/EricGarcetti/EricGarcetti_0003.png",
+      "bytes": 40795,
+      "upstream_sha256": "fe6308b3426b337dff1fbb6c042f558f67e5423592eb0f15e12a21e8080f1849",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EricGarcetti/EricGarcetti_0004.png",
+      "local_path": "data/mfr2/EricGarcetti/EricGarcetti_0004.png",
+      "bytes": 41864,
+      "upstream_sha256": "df6dd686b86639a7706ccfa1d4429a6fd4b85a150dd20f014c82f0d33ee5e9f4",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/EricGarcetti/EricGarcetti_0005.png",
+      "local_path": "data/mfr2/EricGarcetti/EricGarcetti_0005.png",
+      "bytes": 52371,
+      "upstream_sha256": "5680515c2c43844cd4a9e2b348bbbb931a3c201c0564d086e44b57a7924a7daa",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/FloydMayweather/FloydMayweather_0001.png",
+      "local_path": "data/mfr2/FloydMayweather/FloydMayweather_0001.png",
+      "bytes": 48596,
+      "upstream_sha256": "89cfc1f11af9ffaa1bf18556c2a8d40e2d5be2734c17a425925b7f6748ac0928",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/FloydMayweather/FloydMayweather_0002.png",
+      "local_path": "data/mfr2/FloydMayweather/FloydMayweather_0002.png",
+      "bytes": 46257,
+      "upstream_sha256": "5f8832ccd0b6ce17031fe9802bc1ad8485c2959205fcc50b6f179bf55f13f949",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/FloydMayweather/FloydMayweather_0003.png",
+      "local_path": "data/mfr2/FloydMayweather/FloydMayweather_0003.png",
+      "bytes": 49422,
+      "upstream_sha256": "73eac93bcc2def035ee4a76824b2c52de682661dcb598411ea80e40d01a19d89",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0001.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0001.png",
+      "bytes": 55158,
+      "upstream_sha256": "8359255f70dae46230fe46c118f98598c250e20a1835f617ce7976a0f7e9ed56",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0002.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0002.png",
+      "bytes": 51549,
+      "upstream_sha256": "efc0c4b89d678e202dd156dab306c80fc854a58fe53b295c0cd8d0e9a8877386",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0003.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0003.png",
+      "bytes": 45939,
+      "upstream_sha256": "f29db2955a2f891aa9631db0cf0860dd24a10f5e722b77b6c1497aba200ce858",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0004.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0004.png",
+      "bytes": 53719,
+      "upstream_sha256": "5c7f65f084b781abc61c38ba46fffa9ff03a256818b0ad5a1eb9974f5460061f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0005.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0005.png",
+      "bytes": 52558,
+      "upstream_sha256": "f41f83d4574b5ba6b76b2aef79452519838c00ecfd252a31406ff20004096347",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0006.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0006.png",
+      "bytes": 54769,
+      "upstream_sha256": "ddcdda98a310898e8e6e1c0bfc5d6dfac808972d7b572f711e7b107a8484bf33",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0007.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0007.png",
+      "bytes": 43084,
+      "upstream_sha256": "41130f5497b0f89f6ef4cc277684835947b0e3c293449e36e4dc07d27737b8bd",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0008.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0008.png",
+      "bytes": 47601,
+      "upstream_sha256": "4b889da75765e9b0170ae4bc0697cb9f86be0c1e88b751b3b4e1c32fdd75afc1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GaryHerbert/GaryHerbert_0009.png",
+      "local_path": "data/mfr2/GaryHerbert/GaryHerbert_0009.png",
+      "bytes": 40949,
+      "upstream_sha256": "7c97b964aab62601c1b9253e705eaa0bbcdfef1dafcadb037dbf7fed59f76918",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GavinNewsom/GavinNewsom_0001.png",
+      "local_path": "data/mfr2/GavinNewsom/GavinNewsom_0001.png",
+      "bytes": 50898,
+      "upstream_sha256": "bb84faefc6b3055a911f9f2d6e0a246f1e9ef483f83c6a43a8705786f3d8eb1a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GavinNewsom/GavinNewsom_0002.png",
+      "local_path": "data/mfr2/GavinNewsom/GavinNewsom_0002.png",
+      "bytes": 43398,
+      "upstream_sha256": "b8597da5baab31f12d23a7a2c24fa94587442ed544186a376e503e3e8d6cee8f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GavinNewsom/GavinNewsom_0003.png",
+      "local_path": "data/mfr2/GavinNewsom/GavinNewsom_0003.png",
+      "bytes": 44289,
+      "upstream_sha256": "e6140cf6e839dfccbecbcc41328aadeec127e6b01b51432a92a9094362242ec7",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GavinNewsom/GavinNewsom_0004.png",
+      "local_path": "data/mfr2/GavinNewsom/GavinNewsom_0004.png",
+      "bytes": 40265,
+      "upstream_sha256": "d143c8c1c200503d76fca2c8a066ff1173311c39b41681cc58777d554d65a983",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GavinNewsom/GavinNewsom_0005.png",
+      "local_path": "data/mfr2/GavinNewsom/GavinNewsom_0005.png",
+      "bytes": 51942,
+      "upstream_sha256": "2b3340cdf6d190def47552450a854587cb0bb6b9e8b58b5d12c406fe47a32327",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GavinNewsom/GavinNewsom_0006.png",
+      "local_path": "data/mfr2/GavinNewsom/GavinNewsom_0006.png",
+      "bytes": 43086,
+      "upstream_sha256": "1ac1a006536283bfb01282d54e2969c26864b40a3f9b33443f645c78d8ae6504",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GretchenWhitmer/GretchenWhitmer_0001.png",
+      "local_path": "data/mfr2/GretchenWhitmer/GretchenWhitmer_0001.png",
+      "bytes": 47170,
+      "upstream_sha256": "0f6d2943c811cf690473ebb081e4a1e0d6e05bcc209518b0da2b95a101803404",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GretchenWhitmer/GretchenWhitmer_0002.png",
+      "local_path": "data/mfr2/GretchenWhitmer/GretchenWhitmer_0002.png",
+      "bytes": 58018,
+      "upstream_sha256": "da07cff2396e6345151ea985fd79108003a91917f10fb416a566ef43bd6b7fe9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GretchenWhitmer/GretchenWhitmer_0003.png",
+      "local_path": "data/mfr2/GretchenWhitmer/GretchenWhitmer_0003.png",
+      "bytes": 56488,
+      "upstream_sha256": "b91feb54c03506c3c82302f871b089c58b12f56456366fee62160c7ba2119e7a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GretchenWhitmer/GretchenWhitmer_0004.png",
+      "local_path": "data/mfr2/GretchenWhitmer/GretchenWhitmer_0004.png",
+      "bytes": 49200,
+      "upstream_sha256": "febcf13c604d91f8cf0b4007d1794b771f218daf682e28acbf6b102b7eb19f0b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/GretchenWhitmer/GretchenWhitmer_0005.png",
+      "local_path": "data/mfr2/GretchenWhitmer/GretchenWhitmer_0005.png",
+      "bytes": 52063,
+      "upstream_sha256": "d3c0e531740b5cb1ffb3202cfe9e7899dc057bdd864156b44cd107ba7cee12fa",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/IgorMatovic/IgorMatovic_0001.png",
+      "local_path": "data/mfr2/IgorMatovic/IgorMatovic_0001.png",
+      "bytes": 45527,
+      "upstream_sha256": "34467918d6be7b531312ba158a299690214d1aa2994f935f0dac8d7858b367fe",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/IgorMatovic/IgorMatovic_0002.png",
+      "local_path": "data/mfr2/IgorMatovic/IgorMatovic_0002.png",
+      "bytes": 46068,
+      "upstream_sha256": "87d39463ad23bc553af9fdc9b7ca3e1ad88c8793a300a8c89d22c293eff5a9b9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/IgorMatovic/IgorMatovic_0003.png",
+      "local_path": "data/mfr2/IgorMatovic/IgorMatovic_0003.png",
+      "bytes": 47472,
+      "upstream_sha256": "57bfbb72a2d11069c57d9f1f1332a276968a7d26b7edae3f61ff7713469d5072",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/IgorMatovic/IgorMatovic_0004.png",
+      "local_path": "data/mfr2/IgorMatovic/IgorMatovic_0004.png",
+      "bytes": 44603,
+      "upstream_sha256": "601f42a61f29ad8c0a46054459b4b54823364f92b639515f196d270124fd0496",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/IgorMatovic/IgorMatovic_0005.png",
+      "local_path": "data/mfr2/IgorMatovic/IgorMatovic_0005.png",
+      "bytes": 50365,
+      "upstream_sha256": "f152e4861d7ea01b21422286b8946dcd6c0c2d0b10e65b18c925e831cb47e4e4",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ImranKhan/ImranKhan_0001.png",
+      "local_path": "data/mfr2/ImranKhan/ImranKhan_0001.png",
+      "bytes": 47803,
+      "upstream_sha256": "dbc861a29e5bb122fa9adccd347b156a80415a407d29b6e6f136912c9520ec10",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ImranKhan/ImranKhan_0002.png",
+      "local_path": "data/mfr2/ImranKhan/ImranKhan_0002.png",
+      "bytes": 45746,
+      "upstream_sha256": "60c5be28c920c9ab7f19a1c0812acce9eb0098960bccfa24ced2718b9ec40724",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ImranKhan/ImranKhan_0003.png",
+      "local_path": "data/mfr2/ImranKhan/ImranKhan_0003.png",
+      "bytes": 44963,
+      "upstream_sha256": "14028e7913c81d28684b49092445cb05adb398c5ec7633b64dfef7028265793b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ImranKhan/ImranKhan_0004.png",
+      "local_path": "data/mfr2/ImranKhan/ImranKhan_0004.png",
+      "bytes": 42821,
+      "upstream_sha256": "2704ca82d50e944c64e45fa340c7aebb674169f8824774ae56ca3c4fe0dc4604",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ImranKhan/ImranKhan_0005.png",
+      "local_path": "data/mfr2/ImranKhan/ImranKhan_0005.png",
+      "bytes": 50134,
+      "upstream_sha256": "eae1aa6e518cf374f155e40d743b588591767dc1c43cddeabf5387ec97f19923",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ImranKhan/ImranKhan_0006.png",
+      "local_path": "data/mfr2/ImranKhan/ImranKhan_0006.png",
+      "bytes": 47766,
+      "upstream_sha256": "fc5325f1876f5e59f03fd04922a6b9df85c2d65f52458073f8950752d7374106",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0001.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0001.png",
+      "bytes": 41435,
+      "upstream_sha256": "2ef8d6bace3a51878b0536af754d18e7f9f52ab01e7bc8b3028fd24252c29394",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0002.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0002.png",
+      "bytes": 46522,
+      "upstream_sha256": "8c8035399d19a3036f99b6ddbfd87291c60336f2fc4c0957128fe112b6969762",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0003.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0003.png",
+      "bytes": 45252,
+      "upstream_sha256": "d6bec02c6b9c2be10e4750c01c31a4e3258698443df6215f5d4aaaf6f1abaa7d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0004.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0004.png",
+      "bytes": 42989,
+      "upstream_sha256": "6031b118aac5c020074be27b6e6aa1410802deb285850af92f89933af849a23f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0005.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0005.png",
+      "bytes": 43389,
+      "upstream_sha256": "3f1810d01aa226c38038c6ccc5fbf6da6d7e1d4bc07f863298b0727f441d310f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0006.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0006.png",
+      "bytes": 38755,
+      "upstream_sha256": "e79fe33423d6267d22e89754579fc89b808eefaff1b7f16ee8d89e909c624cd8",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0007.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0007.png",
+      "bytes": 50092,
+      "upstream_sha256": "840a61b43fb64f11009de2dbef62075d7652057173a379136dc55c41e2bc4a5d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0008.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0008.png",
+      "bytes": 49259,
+      "upstream_sha256": "3118f2ca12a3eb9180eca2d5b9d3be443b208c5b79302e3d34bd8a03dc5e2eb2",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0009.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0009.png",
+      "bytes": 47159,
+      "upstream_sha256": "cd57039b2eb9814a174e7686cfc6197b447008f45a3c556c7c2a12cde521ad6b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JaredPolis/JaredPolis_0010.png",
+      "local_path": "data/mfr2/JaredPolis/JaredPolis_0010.png",
+      "bytes": 51857,
+      "upstream_sha256": "176a2e95505b43a9af7864b3994fc7ff3575ae11b2c5d8b604ea00418fb531d1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JoeBiden/JoeBiden_0001.png",
+      "local_path": "data/mfr2/JoeBiden/JoeBiden_0001.png",
+      "bytes": 50517,
+      "upstream_sha256": "05c179589bf195e04aad9b92fa85ae5dd5be1c4451a24b9429d44e2e0b0da2a5",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JoeBiden/JoeBiden_0002.png",
+      "local_path": "data/mfr2/JoeBiden/JoeBiden_0002.png",
+      "bytes": 52262,
+      "upstream_sha256": "513d2dd985cd2d9c63ce38e62941c44ae5468c4c689b8670c7c629934ec5cb0b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JoeBiden/JoeBiden_0003.png",
+      "local_path": "data/mfr2/JoeBiden/JoeBiden_0003.png",
+      "bytes": 55769,
+      "upstream_sha256": "17d342092ac4a5ef9ba8ef37e470db855ce1e2b01c630ee2da51b956607ddd7c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JoeBiden/JoeBiden_0004.png",
+      "local_path": "data/mfr2/JoeBiden/JoeBiden_0004.png",
+      "bytes": 48980,
+      "upstream_sha256": "9d77261e17765ada21ef6a3c181fd969fb356d47c3e1a3263e4f2ccde12b7cc0",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JoeBiden/JoeBiden_0005.png",
+      "local_path": "data/mfr2/JoeBiden/JoeBiden_0005.png",
+      "bytes": 46716,
+      "upstream_sha256": "29625bf3df2854a8af148833fabf6f9adf7e5e51e58772d6fbe336872499c530",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JonathanBennet/JonathanBennet_0001.png",
+      "local_path": "data/mfr2/JonathanBennet/JonathanBennet_0001.png",
+      "bytes": 52432,
+      "upstream_sha256": "ec29e474d80cbe8e4def7dbe4da5fedd6580480eb7115dfa4c5b03e4e08ecd1a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JonathanBennet/JonathanBennet_0002.png",
+      "local_path": "data/mfr2/JonathanBennet/JonathanBennet_0002.png",
+      "bytes": 40490,
+      "upstream_sha256": "be9742296bdb18087617d61413404dfcc674e7eaf56e9a2b0ea659d96319fc16",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JonathanBennet/JonathanBennet_0003.png",
+      "local_path": "data/mfr2/JonathanBennet/JonathanBennet_0003.png",
+      "bytes": 52965,
+      "upstream_sha256": "eb546133a9555514ef865fc46a6da439a9e19e468c281e78527a71cf43d1c381",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JustinTrudeau/JustinTrudeau_0001.png",
+      "local_path": "data/mfr2/JustinTrudeau/JustinTrudeau_0001.png",
+      "bytes": 50180,
+      "upstream_sha256": "b9856631853a557a7ad4391859785ed253d63da0526aa0edaf1ae092498f4d32",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JustinTrudeau/JustinTrudeau_0002.png",
+      "local_path": "data/mfr2/JustinTrudeau/JustinTrudeau_0002.png",
+      "bytes": 54309,
+      "upstream_sha256": "f8ab6bd7c96f6401dfc8e0690e60b4b9d6574372d86279a9be1be19125458a7d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JustinTrudeau/JustinTrudeau_0003.png",
+      "local_path": "data/mfr2/JustinTrudeau/JustinTrudeau_0003.png",
+      "bytes": 39580,
+      "upstream_sha256": "3d1a3772fc8774f5acd967115f833a5ab21210ed50de1930699952adf053b842",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JustinTrudeau/JustinTrudeau_0004.png",
+      "local_path": "data/mfr2/JustinTrudeau/JustinTrudeau_0004.png",
+      "bytes": 54413,
+      "upstream_sha256": "92632e84d9c154e1b750e3da2ff0253c4e0e5cbcd9bebc9e5b545e1f57d56d1c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JustinTrudeau/JustinTrudeau_0005.png",
+      "local_path": "data/mfr2/JustinTrudeau/JustinTrudeau_0005.png",
+      "bytes": 43146,
+      "upstream_sha256": "f0f8bafc434f3b17e1dff5022d105431aecc4c2569cb7e7dff3689f80284b39a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/JustinTrudeau/JustinTrudeau_0006.png",
+      "local_path": "data/mfr2/JustinTrudeau/JustinTrudeau_0006.png",
+      "bytes": 49164,
+      "upstream_sha256": "717e1eda9b131b1de2ccb5c6938ea272d57ab96346d80a93b175f0f7adbd6c71",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/KimKardashian/KimKardashian_0001.png",
+      "local_path": "data/mfr2/KimKardashian/KimKardashian_0001.png",
+      "bytes": 53325,
+      "upstream_sha256": "b8932298995e7e0fbfbdb08fa255f5759c17e79abb8f9037113718fb25d3f9a3",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/KimKardashian/KimKardashian_0002.png",
+      "local_path": "data/mfr2/KimKardashian/KimKardashian_0002.png",
+      "bytes": 53298,
+      "upstream_sha256": "3d00a5122dafe37a950a77d29f406043f296334f478124e482483b28429baede",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0001.png",
+      "local_path": "data/mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0001.png",
+      "bytes": 51503,
+      "upstream_sha256": "19e54ba639cd4089688fffa582c5751b7d21546585ca8fd822f0f558e4e42fbe",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0002.png",
+      "local_path": "data/mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0002.png",
+      "bytes": 49363,
+      "upstream_sha256": "5816712d3f34a911f8bdfacc2e2fd102dcdfaee97c413a931ded1a4927f42772",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0003.png",
+      "local_path": "data/mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0003.png",
+      "bytes": 51221,
+      "upstream_sha256": "b04d235061ab1ea78c11e9fb06fc72dd49d77273375e0ffc3b485e1f907e99c6",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0004.png",
+      "local_path": "data/mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0004.png",
+      "bytes": 47650,
+      "upstream_sha256": "6d58e359b1831cac1fc9068be5ce291c93c15793f3e3fc778c7f24f3971783cf",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0005.png",
+      "local_path": "data/mfr2/KyriakosMitsotakis/KyriakosMitsotakis_0005.png",
+      "bytes": 49232,
+      "upstream_sha256": "e3566abd5db898b0fcfb937e7e06793ff70f72b639a29853df5cf7a5ed45d79f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LadyGaga/LadyGaga_0001.png",
+      "local_path": "data/mfr2/LadyGaga/LadyGaga_0001.png",
+      "bytes": 55675,
+      "upstream_sha256": "0f5f95031d7724269022c07b8b9b79c85e667cb5c799081727ae68511a9340ff",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LadyGaga/LadyGaga_0002.png",
+      "local_path": "data/mfr2/LadyGaga/LadyGaga_0002.png",
+      "bytes": 61001,
+      "upstream_sha256": "91ca5b52c56737ea0c8760e17dd16b1bbea5fd6a4d05d050768001152efc2aaf",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LadyGaga/LadyGaga_0003.png",
+      "local_path": "data/mfr2/LadyGaga/LadyGaga_0003.png",
+      "bytes": 57907,
+      "upstream_sha256": "27dfd56b87d87cfd3bd04f13914f7bfe45e5a06fdb7833b56af9e7dbb81f82b9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LadyGaga/LadyGaga_0004.png",
+      "local_path": "data/mfr2/LadyGaga/LadyGaga_0004.png",
+      "bytes": 53474,
+      "upstream_sha256": "beb12ce12ae879dd0ffae4465f5e99ea46b293594dcd82422eaf6dc1b0a408bb",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LadyGaga/LadyGaga_0005.png",
+      "local_path": "data/mfr2/LadyGaga/LadyGaga_0005.png",
+      "bytes": 50319,
+      "upstream_sha256": "ce0627b9dcf2e4566db6f4d1d008725fce6a91ced680747a9e27018df27ef483",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LarryHogan/LarryHogan_0001.png",
+      "local_path": "data/mfr2/LarryHogan/LarryHogan_0001.png",
+      "bytes": 49068,
+      "upstream_sha256": "f3dd854bd5c53c033d7ba096f480e8ab12e69008bccfb8c6dfdbe8d427a818f9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LarryHogan/LarryHogan_0002.png",
+      "local_path": "data/mfr2/LarryHogan/LarryHogan_0002.png",
+      "bytes": 40594,
+      "upstream_sha256": "e97c8e4be28811f216560bfdb452f44eafa205498c910dcf1a684fae878b331e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LarryHogan/LarryHogan_0003.png",
+      "local_path": "data/mfr2/LarryHogan/LarryHogan_0003.png",
+      "bytes": 42385,
+      "upstream_sha256": "2a18905fb9dbab353078c194eed9a2c466fc669a431657fb94c87249e9ff91c3",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LarryHogan/LarryHogan_0004.png",
+      "local_path": "data/mfr2/LarryHogan/LarryHogan_0004.png",
+      "bytes": 53063,
+      "upstream_sha256": "ebef6c241b3321a0b42cb0746c32c62013d25b8d28fa8e258805cc58a52de1d7",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LarryHogan/LarryHogan_0005.png",
+      "local_path": "data/mfr2/LarryHogan/LarryHogan_0005.png",
+      "bytes": 43116,
+      "upstream_sha256": "8fb73d2604bec826ba75c5a23054ecfb35dd183aa9bae12a4bee16b7da7c1e2c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LarryHogan/LarryHogan_0006.png",
+      "local_path": "data/mfr2/LarryHogan/LarryHogan_0006.png",
+      "bytes": 51428,
+      "upstream_sha256": "dcd8e0052e466548ceadeb8ffb7b606c3bd70cb3c92afcf10c85d5a115e14546",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/LarryHogan/LarryHogan_0007.png",
+      "local_path": "data/mfr2/LarryHogan/LarryHogan_0007.png",
+      "bytes": 44816,
+      "upstream_sha256": "4bafc66ae7d7b794f4e679803115393fa49838d305a3930aac1c66680f34ac35",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MatthewMorrison/MatthewMorrison_0001.png",
+      "local_path": "data/mfr2/MatthewMorrison/MatthewMorrison_0001.png",
+      "bytes": 44402,
+      "upstream_sha256": "8c0011ca719dde27cbc721849a22242516c08e7c0790ec57ad01b59976a3fcd1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MatthewMorrison/MatthewMorrison_0002.png",
+      "local_path": "data/mfr2/MatthewMorrison/MatthewMorrison_0002.png",
+      "bytes": 47447,
+      "upstream_sha256": "5e6082b146084c13d4163cf1b18d0d8c54c66ff3d0b77f7a83686ea4b68efc2a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MatthewMorrison/MatthewMorrison_0003.png",
+      "local_path": "data/mfr2/MatthewMorrison/MatthewMorrison_0003.png",
+      "bytes": 47573,
+      "upstream_sha256": "a5cac43e16bdc220327fd74cf8195a6cc5b87fc8653d08383c008bab77d58993",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MatthewMorrison/MatthewMorrison_0004.png",
+      "local_path": "data/mfr2/MatthewMorrison/MatthewMorrison_0004.png",
+      "bytes": 46850,
+      "upstream_sha256": "336cd1194f15fb001ec86ba4bf335d5bc5d33f76a249b004f0fc28d38014b516",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/mfr2_labels.txt",
+      "local_path": "data/mfr2/mfr2_labels.txt",
+      "bytes": 7370,
+      "upstream_sha256": "ffe682ad1363bb39cb78aef6683028a06c423cfd9651388d9ec9be28819ec701",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MikeDewine/MikeDewine_0001.png",
+      "local_path": "data/mfr2/MikeDewine/MikeDewine_0001.png",
+      "bytes": 51685,
+      "upstream_sha256": "85c74111a64d1fdce3fed87d896c72b507915da21160f8a35c4c5238fd642240",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MikeDewine/MikeDewine_0002.png",
+      "local_path": "data/mfr2/MikeDewine/MikeDewine_0002.png",
+      "bytes": 48308,
+      "upstream_sha256": "7618ae79bb68eb02a817a9fc05184c3a03a17b188ae55d07077591c798a8ebdf",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MikeDewine/MikeDewine_0003.png",
+      "local_path": "data/mfr2/MikeDewine/MikeDewine_0003.png",
+      "bytes": 53438,
+      "upstream_sha256": "0f96da373f2f0b7506b3933c7394ace4800e563ce8e30609d7c1b181ebeff112",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MikeDewine/MikeDewine_0004.png",
+      "local_path": "data/mfr2/MikeDewine/MikeDewine_0004.png",
+      "bytes": 56703,
+      "upstream_sha256": "b18c918ca1563ff8bc6fbef9989a8d948d7ef86654a7b71f99f4d4ccd2584318",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MikeDewine/MikeDewine_0005.png",
+      "local_path": "data/mfr2/MikeDewine/MikeDewine_0005.png",
+      "bytes": 49384,
+      "upstream_sha256": "a3fb47c1cd313eff76b04cae61fc36f2b18f29e1839483bfda3dbdc52d160afb",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MitchMcConnell/MitchMcConnell_0001.png",
+      "local_path": "data/mfr2/MitchMcConnell/MitchMcConnell_0001.png",
+      "bytes": 54534,
+      "upstream_sha256": "330086654c686fdf4fee4c45880c3b17ffcd220aeb01efafb7e94d766a81f2e9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MitchMcConnell/MitchMcConnell_0002.png",
+      "local_path": "data/mfr2/MitchMcConnell/MitchMcConnell_0002.png",
+      "bytes": 48787,
+      "upstream_sha256": "8367c1583c9bcdcd37d230b0977bffc164638a5390ab8057cc8d1079d175aa46",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MitchMcConnell/MitchMcConnell_0003.png",
+      "local_path": "data/mfr2/MitchMcConnell/MitchMcConnell_0003.png",
+      "bytes": 47335,
+      "upstream_sha256": "576bde92c17e732805c9730d040d9bb1a4279d5757d513e36118cecacb4408ac",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MitchMcConnell/MitchMcConnell_0004.png",
+      "local_path": "data/mfr2/MitchMcConnell/MitchMcConnell_0004.png",
+      "bytes": 41477,
+      "upstream_sha256": "e4667ebdf79b8131e4d5311697712d19474fecea824e64504e06cb6e1af36bb3",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MitchMcConnell/MitchMcConnell_0005.png",
+      "local_path": "data/mfr2/MitchMcConnell/MitchMcConnell_0005.png",
+      "bytes": 44944,
+      "upstream_sha256": "d864913020f2c4ae54e5f413bfd05baa809a4cd4affa27104fb85343d31afff9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MitchMcConnell/MitchMcConnell_0006.png",
+      "local_path": "data/mfr2/MitchMcConnell/MitchMcConnell_0006.png",
+      "bytes": 49718,
+      "upstream_sha256": "5ab4dc0ec7455e2687ef29c2a9eaf514113ba55aa9b05cfb7f8deb018c7bd49f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MuhammadFahmi/MuhammadFahmi_0001.png",
+      "local_path": "data/mfr2/MuhammadFahmi/MuhammadFahmi_0001.png",
+      "bytes": 44348,
+      "upstream_sha256": "a31e126a178bd9e4c5a722fd304485668d52f2187fbe04031b8bf27b0a6885f7",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MuhammadFahmi/MuhammadFahmi_0002.png",
+      "local_path": "data/mfr2/MuhammadFahmi/MuhammadFahmi_0002.png",
+      "bytes": 49027,
+      "upstream_sha256": "16e4df619a307d8c6492aecd3a3b0e6c63f9d209c31b1d0cd4f4ecd717ec76a1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MuhammadFahmi/MuhammadFahmi_0003.png",
+      "local_path": "data/mfr2/MuhammadFahmi/MuhammadFahmi_0003.png",
+      "bytes": 47218,
+      "upstream_sha256": "114906f725fdc125b72c5d3c27ef25263437d22a026e4ff38ed354d376788416",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/MuhammadFahmi/MuhammadFahmi_0004.png",
+      "local_path": "data/mfr2/MuhammadFahmi/MuhammadFahmi_0004.png",
+      "bytes": 44915,
+      "upstream_sha256": "bfeb5e0c0f285000c235f4b673cda199ba6382c563d4391eaf2d02a916a5f824",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0001.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0001.png",
+      "bytes": 57447,
+      "upstream_sha256": "3bedd1707506c7fb0e20ac9db454fba5dd60505eecd8bf739dc50ea19f9d7624",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0002.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0002.png",
+      "bytes": 53958,
+      "upstream_sha256": "4639730225409a34a5dd8ae1d40be5897121b8e6a15f3eb73564e7843c0ea21a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0003.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0003.png",
+      "bytes": 50801,
+      "upstream_sha256": "797a0b5a44a840f1cf29aaeb359ac971cc4a3f78fdc5ace80ae8fddf3b9a07ca",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0004.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0004.png",
+      "bytes": 49384,
+      "upstream_sha256": "efac5356b0647aa5fff5392ff0d56327372bb9d33c4d557be30d1734470f5b55",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0005.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0005.png",
+      "bytes": 51938,
+      "upstream_sha256": "a6d509eb9aee7fcde927688186abe1b90f35e085d99cc4b15d331c7951004c8c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0006.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0006.png",
+      "bytes": 48147,
+      "upstream_sha256": "37f6b342069ce13c9ff5ae8948e46c4d77429eb4ea28fe9f2121cac38716d6d1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0007.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0007.png",
+      "bytes": 52324,
+      "upstream_sha256": "df0e8eec77711d1ecbae7ef423d7fff53bff404646e2ad4fbd98b56bbd0ddb4f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/NancyPelosi/NancyPelosi_0008.png",
+      "local_path": "data/mfr2/NancyPelosi/NancyPelosi_0008.png",
+      "bytes": 59268,
+      "upstream_sha256": "adb6e6102300412a3f757ded22a4869fe2129439a5b8c1e4284484856f0293a7",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/pairs.txt",
+      "local_path": "data/mfr2/pairs.txt",
+      "bytes": 19690,
+      "upstream_sha256": "da10def2851afc8c07d7bc4a75f63960f654c4a0efdec34100f47001f1b394ed",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PharrellWilliams/PharrellWilliams_0001.png",
+      "local_path": "data/mfr2/PharrellWilliams/PharrellWilliams_0001.png",
+      "bytes": 56881,
+      "upstream_sha256": "407c05c4420be927efcb147704f6cdb848bbd72f0cc93a7b0633c0cdb5bae201",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PharrellWilliams/PharrellWilliams_0002.png",
+      "local_path": "data/mfr2/PharrellWilliams/PharrellWilliams_0002.png",
+      "bytes": 41263,
+      "upstream_sha256": "cd6b232a75690b3547b424dc415efb500312e794c05fcd9691be11e1df631e55",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PharrellWilliams/PharrellWilliams_0003.png",
+      "local_path": "data/mfr2/PharrellWilliams/PharrellWilliams_0003.png",
+      "bytes": 49192,
+      "upstream_sha256": "0673118b8afe4429f3f9d6195052389c7d17f0c133c76fcb3f86ef4bbfde87da",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PharrellWilliams/PharrellWilliams_0004.png",
+      "local_path": "data/mfr2/PharrellWilliams/PharrellWilliams_0004.png",
+      "bytes": 42488,
+      "upstream_sha256": "4f3bb7c122042db3a01730ade216891a334f3467f440492612126f569a94c581",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PhilMurphy/PhilMurphy_0001.png",
+      "local_path": "data/mfr2/PhilMurphy/PhilMurphy_0001.png",
+      "bytes": 50357,
+      "upstream_sha256": "2122a455886ff93c053f59d7a5a895e499f86d10b7f7eab1b06153c0bfc0c33c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PhilMurphy/PhilMurphy_0002.png",
+      "local_path": "data/mfr2/PhilMurphy/PhilMurphy_0002.png",
+      "bytes": 51595,
+      "upstream_sha256": "17fb2c8b0ae1279fe63088ce5791fc1422afb0e006c36c94ee133a61a6e04644",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PhilMurphy/PhilMurphy_0003.png",
+      "local_path": "data/mfr2/PhilMurphy/PhilMurphy_0003.png",
+      "bytes": 48359,
+      "upstream_sha256": "7d30f244eb3279d18dd34989eb577474d63125af9e57e887372cdefbe985e431",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PhilMurphy/PhilMurphy_0004.png",
+      "local_path": "data/mfr2/PhilMurphy/PhilMurphy_0004.png",
+      "bytes": 44319,
+      "upstream_sha256": "2fc163ce1f755e0d3100dbef83571dddf311586ca69a85f3871c35ee392e407c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PhilMurphy/PhilMurphy_0005.png",
+      "local_path": "data/mfr2/PhilMurphy/PhilMurphy_0005.png",
+      "bytes": 49087,
+      "upstream_sha256": "003fffbd6b945a36480d2556763987cc8dc8ef9330c75eded2ef83729fc13740",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PhilMurphy/PhilMurphy_0006.png",
+      "local_path": "data/mfr2/PhilMurphy/PhilMurphy_0006.png",
+      "bytes": 55039,
+      "upstream_sha256": "15d829033d113b530148cfb723633163a9a54ed41a98446f26f8320d207293eb",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/PhilMurphy/PhilMurphy_0007.png",
+      "local_path": "data/mfr2/PhilMurphy/PhilMurphy_0007.png",
+      "bytes": 57321,
+      "upstream_sha256": "e9323469b4369d1325869bf1a6495354879295ae5103758e5b97867578620c7a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RalphNortham/RalphNortham_0001.png",
+      "local_path": "data/mfr2/RalphNortham/RalphNortham_0001.png",
+      "bytes": 46310,
+      "upstream_sha256": "4a91a439aa0d9616525980735ddf75eac28cfa81ed602ec1ceda7bf2e41172b7",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RalphNortham/RalphNortham_0002.png",
+      "local_path": "data/mfr2/RalphNortham/RalphNortham_0002.png",
+      "bytes": 48615,
+      "upstream_sha256": "5c18b1d1552d7f2b1e1a52e36e47711ca3d2549d1e1386c6b4d2a55dbc56769c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RalphNortham/RalphNortham_0003.png",
+      "local_path": "data/mfr2/RalphNortham/RalphNortham_0003.png",
+      "bytes": 50524,
+      "upstream_sha256": "6f25604ff5df927fa3799ede9f3151f723581bc0c8cfe97f13e9149841434436",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RalphNortham/RalphNortham_0004.png",
+      "local_path": "data/mfr2/RalphNortham/RalphNortham_0004.png",
+      "bytes": 52147,
+      "upstream_sha256": "edff238f65f3cd059c631998e55e3f45ac926be7bfa097011e78312349fa2a13",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RalphNortham/RalphNortham_0005.png",
+      "local_path": "data/mfr2/RalphNortham/RalphNortham_0005.png",
+      "bytes": 48139,
+      "upstream_sha256": "8b707bec33db08c76ba10437cd90b8dbf996268bb6c8cbf6e2e136c5875da630",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ReneeMorrison/ReneeMorrison_0001.png",
+      "local_path": "data/mfr2/ReneeMorrison/ReneeMorrison_0001.png",
+      "bytes": 49118,
+      "upstream_sha256": "36cf597229b3c183465e24d4c66aac9eca11b6885a1e1c7a3984ec1b05b4b62b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ReneeMorrison/ReneeMorrison_0002.png",
+      "local_path": "data/mfr2/ReneeMorrison/ReneeMorrison_0002.png",
+      "bytes": 48510,
+      "upstream_sha256": "1dbfb2501622db4af4b46d8143d58daecb448402eb31b4c3c5e02b452d2baeaa",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ReneeMorrison/ReneeMorrison_0003.png",
+      "local_path": "data/mfr2/ReneeMorrison/ReneeMorrison_0003.png",
+      "bytes": 48198,
+      "upstream_sha256": "2182a923ab697bd207bc9f7aef4225a8e3a644250eaf89f8ba62e65816711694",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RonDesantis/RonDesantis_0001.png",
+      "local_path": "data/mfr2/RonDesantis/RonDesantis_0001.png",
+      "bytes": 49424,
+      "upstream_sha256": "c76ca8073491a8eee327059bde9a3a933cf0991eccf1bf5623f482b0c21eaf8e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RonDesantis/RonDesantis_0002.png",
+      "local_path": "data/mfr2/RonDesantis/RonDesantis_0002.png",
+      "bytes": 51852,
+      "upstream_sha256": "ad91a61891be0214b6ed4743e7eea0057769980e314e03dc0d18ef1f398d8b62",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RonDesantis/RonDesantis_0003.png",
+      "local_path": "data/mfr2/RonDesantis/RonDesantis_0003.png",
+      "bytes": 45754,
+      "upstream_sha256": "a0221a2287a0422cf00ec8d1c913d84496bf78313820a5f4b495c27080848aee",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RonDesantis/RonDesantis_0004.png",
+      "local_path": "data/mfr2/RonDesantis/RonDesantis_0004.png",
+      "bytes": 51153,
+      "upstream_sha256": "45178b256bbc62e4c99087f7dd807c0b8d0d89ae932f81b846068d6e3b9b1da5",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RonDesantis/RonDesantis_0005.png",
+      "local_path": "data/mfr2/RonDesantis/RonDesantis_0005.png",
+      "bytes": 47030,
+      "upstream_sha256": "55db1f1af6688516686d3fe4edbfb9a2d3774fa597c96a9c7ace1d07e20a4ef6",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RonDesantis/RonDesantis_0006.png",
+      "local_path": "data/mfr2/RonDesantis/RonDesantis_0006.png",
+      "bytes": 48179,
+      "upstream_sha256": "2a4cb111a2d3b343d225ad9f85fe6365997bbe0882abf061bea5f831b2bd18c8",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RoyCooper/RoyCooper_0001.png",
+      "local_path": "data/mfr2/RoyCooper/RoyCooper_0001.png",
+      "bytes": 41399,
+      "upstream_sha256": "ba290b915bad3ecc91403bd9e4379b7ad02ba3c475d484ce7fd411b2f249dad5",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RoyCooper/RoyCooper_0002.png",
+      "local_path": "data/mfr2/RoyCooper/RoyCooper_0002.png",
+      "bytes": 50692,
+      "upstream_sha256": "7b404b6b39e3e461b050c5dc5587314c7e162a775b8ecf8eea9d9e52ee7a8eea",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RoyCooper/RoyCooper_0003.png",
+      "local_path": "data/mfr2/RoyCooper/RoyCooper_0003.png",
+      "bytes": 34666,
+      "upstream_sha256": "32e754361c7ba130396a2b0c04e509fa1f83383d279e366b9b4ddd75c9d6d76a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RoyCooper/RoyCooper_0004.png",
+      "local_path": "data/mfr2/RoyCooper/RoyCooper_0004.png",
+      "bytes": 52970,
+      "upstream_sha256": "fe3e4fe4192af1e55d3234c5f0fe2310a91eb18c9492ef82ba2bdd56397f165a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RoyCooper/RoyCooper_0005.png",
+      "local_path": "data/mfr2/RoyCooper/RoyCooper_0005.png",
+      "bytes": 48782,
+      "upstream_sha256": "1b820aa0ff9666d7d6418b48fa614d44a2c358dae58b6ac1b3e778dec5c5a4fa",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/RoyCooper/RoyCooper_0006.png",
+      "local_path": "data/mfr2/RoyCooper/RoyCooper_0006.png",
+      "bytes": 47580,
+      "upstream_sha256": "b761241b5c501e245c05ebc158f765fffedb61c34eba114130359c03fe359e3c",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/SimonCowell/SimonCowell_0001.png",
+      "local_path": "data/mfr2/SimonCowell/SimonCowell_0001.png",
+      "bytes": 43089,
+      "upstream_sha256": "77133ef4050056e0d55a0ee9662ee0e75877c840bf8bed188f62df27a3126403",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/SimonCowell/SimonCowell_0002.png",
+      "local_path": "data/mfr2/SimonCowell/SimonCowell_0002.png",
+      "bytes": 42667,
+      "upstream_sha256": "3eefab568167d92b9d2e70aa168a32a2dfbec06d55b7191026c490406500a1f6",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/SimonCowell/SimonCowell_0003.png",
+      "local_path": "data/mfr2/SimonCowell/SimonCowell_0003.png",
+      "bytes": 36351,
+      "upstream_sha256": "f92e9dba7d43e379358ac67990d3245e1f6fcce3ff9d7284a3f1ce15b071a3d3",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/SimonCowell/SimonCowell_0004.png",
+      "local_path": "data/mfr2/SimonCowell/SimonCowell_0004.png",
+      "bytes": 52857,
+      "upstream_sha256": "7808f93db8e74abbb36a676ce9ac6b1ae2583280bb99939a5dd595ea7b78fe67",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/SteveHarvey/SteveHarvey_0001.png",
+      "local_path": "data/mfr2/SteveHarvey/SteveHarvey_0001.png",
+      "bytes": 47726,
+      "upstream_sha256": "36effab4912554bc97e0557b50b6072c7fad3e7e8f2f1c56eb943300a3db6766",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/SteveHarvey/SteveHarvey_0002.png",
+      "local_path": "data/mfr2/SteveHarvey/SteveHarvey_0002.png",
+      "bytes": 47258,
+      "upstream_sha256": "4bf013b9d90773fa049b4ba6f3742f09f51bff9affc309aaa455df6b2d0e95b4",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/StevenReed/StevenReed_0001.png",
+      "local_path": "data/mfr2/StevenReed/StevenReed_0001.png",
+      "bytes": 40926,
+      "upstream_sha256": "e3318641883d576cd42282321bab3d431a1ee22c2c29c7c2ead37a10ff144433",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/StevenReed/StevenReed_0002.png",
+      "local_path": "data/mfr2/StevenReed/StevenReed_0002.png",
+      "bytes": 40807,
+      "upstream_sha256": "90fcc9a89e92bc1a223989633b42117c73f9ff5a8a3b5e867658ec5c555e1d93",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/StevenReed/StevenReed_0003.png",
+      "local_path": "data/mfr2/StevenReed/StevenReed_0003.png",
+      "bytes": 41260,
+      "upstream_sha256": "4e493629b4cb57e8e52a5d43fa1208263bc8ff4bfe95f5232280618bc8c35acf",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/StevenReed/StevenReed_0004.png",
+      "local_path": "data/mfr2/StevenReed/StevenReed_0004.png",
+      "bytes": 42306,
+      "upstream_sha256": "b04a2abe1182366d21e32368848d5806daf32243d27dedb846a2b46772d2c8a5",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/StevenReed/StevenReed_0005.png",
+      "local_path": "data/mfr2/StevenReed/StevenReed_0005.png",
+      "bytes": 39719,
+      "upstream_sha256": "fcb8ee32ea4439488cc0790847325c9f119272c57a3df3de10bf0a5487419d86",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/StevenReed/StevenReed_0006.png",
+      "local_path": "data/mfr2/StevenReed/StevenReed_0006.png",
+      "bytes": 43386,
+      "upstream_sha256": "f16809dd514e20b8c61e636710e318f73de4000ba1dbd0f92a2d654147d25dc8",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TakeOff/TakeOff_0001.png",
+      "local_path": "data/mfr2/TakeOff/TakeOff_0001.png",
+      "bytes": 41366,
+      "upstream_sha256": "aa3d81632554dcf95769b13fdc956d0a057c5afaa0964d03a29e297fcd9604f8",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TakeOff/TakeOff_0002.png",
+      "local_path": "data/mfr2/TakeOff/TakeOff_0002.png",
+      "bytes": 47385,
+      "upstream_sha256": "84ff89c45d3e2f33fbb71541fd9ee246932367758c12c8ab71eb0dc738ab56c0",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TakeOff/TakeOff_0003.png",
+      "local_path": "data/mfr2/TakeOff/TakeOff_0003.png",
+      "bytes": 52769,
+      "upstream_sha256": "fec72e12cae08c9356b5d9f3aa2703411abb47d0a147fd371d713e345ea97d24",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TaroKono/TaroKono_0001.png",
+      "local_path": "data/mfr2/TaroKono/TaroKono_0001.png",
+      "bytes": 56523,
+      "upstream_sha256": "02e8e2cec830ef798b92ad07ecc555c7cf6ab8470c4e327a17e57827e13dab48",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TaroKono/TaroKono_0002.png",
+      "local_path": "data/mfr2/TaroKono/TaroKono_0002.png",
+      "bytes": 48664,
+      "upstream_sha256": "b985191b66f0f9fc077cbceaa562650e600f5e459f827aeff937b5a48b5f99f1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TomWolf/TomWolf_0001.png",
+      "local_path": "data/mfr2/TomWolf/TomWolf_0001.png",
+      "bytes": 42584,
+      "upstream_sha256": "64a21f02d64c870604aa4a8f46f304f4c687ab83f553abc7f1b0ee61897fd0a2",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TomWolf/TomWolf_0002.png",
+      "local_path": "data/mfr2/TomWolf/TomWolf_0002.png",
+      "bytes": 46876,
+      "upstream_sha256": "8cb3cf5a96df5ca33f8255d89f7f9a9c218dcc01582a09c1f9537c8aba4762c6",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TomWolf/TomWolf_0003.png",
+      "local_path": "data/mfr2/TomWolf/TomWolf_0003.png",
+      "bytes": 49246,
+      "upstream_sha256": "d2104050bef6c5c4e91d556140b967226af604fb942ddb7468633070e7cd0d90",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TomWolf/TomWolf_0004.png",
+      "local_path": "data/mfr2/TomWolf/TomWolf_0004.png",
+      "bytes": 52032,
+      "upstream_sha256": "c4439258031f5c9ec0e6d27b2c52e7058daa261e544de5caf2c4d0c476475884",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TomWolf/TomWolf_0005.png",
+      "local_path": "data/mfr2/TomWolf/TomWolf_0005.png",
+      "bytes": 49353,
+      "upstream_sha256": "75b7b000f59215edb309b8f33bc1fb95c262711b82f3530399a16f16ea2beadf",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TomWolf/TomWolf_0006.png",
+      "local_path": "data/mfr2/TomWolf/TomWolf_0006.png",
+      "bytes": 49612,
+      "upstream_sha256": "be8b091c7223c5e353a8edcd8a40fdd93b12dba9b915196e5d60faff250dd8ea",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TsaiIngwen/TsaiIngwen_0001.png",
+      "local_path": "data/mfr2/TsaiIngwen/TsaiIngwen_0001.png",
+      "bytes": 41362,
+      "upstream_sha256": "6e2c4c2d4750531af2aeb41c9085f5bb5f3dbc7fb3479aab4852a15002382d9d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TsaiIngwen/TsaiIngwen_0002.png",
+      "local_path": "data/mfr2/TsaiIngwen/TsaiIngwen_0002.png",
+      "bytes": 50695,
+      "upstream_sha256": "b991ac4716f5183d8ae0ed0b5704b705cce66e0cf72d6f0ae8197424b8be94a9",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TsaiIngwen/TsaiIngwen_0003.png",
+      "local_path": "data/mfr2/TsaiIngwen/TsaiIngwen_0003.png",
+      "bytes": 46527,
+      "upstream_sha256": "6920b15e43046b1cd50cc2b6ac5b2b2205efaa044202422661e7a0823f66d0fa",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TsaiIngwen/TsaiIngwen_0004.png",
+      "local_path": "data/mfr2/TsaiIngwen/TsaiIngwen_0004.png",
+      "bytes": 44337,
+      "upstream_sha256": "78e04fb4e411441b3ab4a8e2d824c648db1602b1aa99ffcf4b9ec0ab18d603c1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TsaiIngwen/TsaiIngwen_0005.png",
+      "local_path": "data/mfr2/TsaiIngwen/TsaiIngwen_0005.png",
+      "bytes": 41795,
+      "upstream_sha256": "6380f0945ac1bbf22f435f48d4a0be6a6d64a2160d767850d7237ac46dcfb05e",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/TsaiIngwen/TsaiIngwen_0006.png",
+      "local_path": "data/mfr2/TsaiIngwen/TsaiIngwen_0006.png",
+      "bytes": 45884,
+      "upstream_sha256": "f4c45b4dce3be6535d1b09ab5c6514464962616997c89c0661fcc83e7e8f7637",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/UddhavThackery/UddhavThackery_0001.png",
+      "local_path": "data/mfr2/UddhavThackery/UddhavThackery_0001.png",
+      "bytes": 41750,
+      "upstream_sha256": "45e30ee6ba3c057863771efad6a4553cfe53a78f5d62615765520f75eff5918b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/UddhavThackery/UddhavThackery_0002.png",
+      "local_path": "data/mfr2/UddhavThackery/UddhavThackery_0002.png",
+      "bytes": 49502,
+      "upstream_sha256": "f49564a1c35bb249a25307322bd9471f89ea5cff7ea59f5841247bb0c9cfb92d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/UddhavThackery/UddhavThackery_0003.png",
+      "local_path": "data/mfr2/UddhavThackery/UddhavThackery_0003.png",
+      "bytes": 51711,
+      "upstream_sha256": "74b4a5bc8322754e54b46c0510f903e7df3e22fefbbe23ded795b3d3b318b084",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/VassilisKikilias/VassilisKikilias_0001.png",
+      "local_path": "data/mfr2/VassilisKikilias/VassilisKikilias_0001.png",
+      "bytes": 54109,
+      "upstream_sha256": "09adf154a07365f358b5a0a6fbc68da78faade42056d7f923c9037bc89e4cf89",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/VassilisKikilias/VassilisKikilias_0002.png",
+      "local_path": "data/mfr2/VassilisKikilias/VassilisKikilias_0002.png",
+      "bytes": 47735,
+      "upstream_sha256": "5ecfecf2d9fa722db5b3854f3295bb6087ff39df42e59997f1b2493018749aab",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/VassilisKikilias/VassilisKikilias_0003.png",
+      "local_path": "data/mfr2/VassilisKikilias/VassilisKikilias_0003.png",
+      "bytes": 44892,
+      "upstream_sha256": "c732431d1f9bbca8c660f690ff1f1f5fa8794bc9a3c7d7a6b0cb30bf742a0a9d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/XiJinping/XiJinping_0001.png",
+      "local_path": "data/mfr2/XiJinping/XiJinping_0001.png",
+      "bytes": 49078,
+      "upstream_sha256": "8bc36629c7bfa932a8cffeab2f7a10f82ccccb099e506dc7dff37ea032e5fc56",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/XiJinping/XiJinping_0002.png",
+      "local_path": "data/mfr2/XiJinping/XiJinping_0002.png",
+      "bytes": 47962,
+      "upstream_sha256": "7d66c4e8f5128d27e19065c0a250d53bfe7ced5e7c970f50d968ae3fd0731239",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/XiJinping/XiJinping_0003.png",
+      "local_path": "data/mfr2/XiJinping/XiJinping_0003.png",
+      "bytes": 49671,
+      "upstream_sha256": "7160644816519da8db5428ec26f3af2ef18def4b2ef5e95d7b465595f4857823",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/XiJinping/XiJinping_0004.png",
+      "local_path": "data/mfr2/XiJinping/XiJinping_0004.png",
+      "bytes": 50520,
+      "upstream_sha256": "8d1ee938ee6f0b5db9db0ee038afbcaa69f2630bc0885735cd49dc611dd073de",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/XiJinping/XiJinping_0005.png",
+      "local_path": "data/mfr2/XiJinping/XiJinping_0005.png",
+      "bytes": 42821,
+      "upstream_sha256": "dc89d18e013659942d965f4d430fcbcda238b54427e94073dfeb621f42fb0c8f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YoshihideSuga/YoshihideSuga_0001.png",
+      "local_path": "data/mfr2/YoshihideSuga/YoshihideSuga_0001.png",
+      "bytes": 42324,
+      "upstream_sha256": "14df7b41acb4273df70d2fbcedfdaf963c53150bdfe6e26b2e5dfa755cd152dd",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YoshihideSuga/YoshihideSuga_0002.png",
+      "local_path": "data/mfr2/YoshihideSuga/YoshihideSuga_0002.png",
+      "bytes": 41339,
+      "upstream_sha256": "4fd6591aac22b66dc08e29e8ba45e82ee596811f0be09484ab04cc334b5c2754",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YoshihideSuga/YoshihideSuga_0003.png",
+      "local_path": "data/mfr2/YoshihideSuga/YoshihideSuga_0003.png",
+      "bytes": 49008,
+      "upstream_sha256": "48c49f5cfe2ebcd25b83dd8343407aa6d7bc6571088b05f1b4d878dfd6bb26ee",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YoshihideSuga/YoshihideSuga_0004.png",
+      "local_path": "data/mfr2/YoshihideSuga/YoshihideSuga_0004.png",
+      "bytes": 50982,
+      "upstream_sha256": "93cab8faadb5c5f66940aa128bed96e5db0513d8d91bfa4d6171ef30ddcba502",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YoshihideSuga/YoshihideSuga_0005.png",
+      "local_path": "data/mfr2/YoshihideSuga/YoshihideSuga_0005.png",
+      "bytes": 51839,
+      "upstream_sha256": "c5a07a2d54c4166464e74ea38a5c815bc3534ff391ccb4c582ac716df15d46fa",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YoshihideSuga/YoshihideSuga_0006.png",
+      "local_path": "data/mfr2/YoshihideSuga/YoshihideSuga_0006.png",
+      "bytes": 41567,
+      "upstream_sha256": "395d31114e1f27d64b35da5eba268957d89af55586c6ff3582524fdf7b1cfbbf",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YurikoKoike/YurikoKoike_0001.png",
+      "local_path": "data/mfr2/YurikoKoike/YurikoKoike_0001.png",
+      "bytes": 48048,
+      "upstream_sha256": "d8d18beb7e5ac5ac7ff17e1ae8b6834a648b0d28cf7ce3ef1c79ac9f5e0515ad",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YurikoKoike/YurikoKoike_0002.png",
+      "local_path": "data/mfr2/YurikoKoike/YurikoKoike_0002.png",
+      "bytes": 51610,
+      "upstream_sha256": "7c4f950a6f224b442bc1062b73ad2631690196b24cf5e0ff05da3214b3602d18",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YurikoKoike/YurikoKoike_0003.png",
+      "local_path": "data/mfr2/YurikoKoike/YurikoKoike_0003.png",
+      "bytes": 46444,
+      "upstream_sha256": "2918e53b2a3afada4784a68c007525151ad6f5f347e298c1f29b330b75462a59",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YurikoKoike/YurikoKoike_0004.png",
+      "local_path": "data/mfr2/YurikoKoike/YurikoKoike_0004.png",
+      "bytes": 47498,
+      "upstream_sha256": "dc072e300c7c214a13c03373b0b465cb472fc560b17645463b707f03c0560f3f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YurikoKoike/YurikoKoike_0005.png",
+      "local_path": "data/mfr2/YurikoKoike/YurikoKoike_0005.png",
+      "bytes": 40080,
+      "upstream_sha256": "173dc39bd82665ee4f11309d5cfc614f7300cf78f6a41a8a58d94a4c865f262d",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YurikoKoike/YurikoKoike_0006.png",
+      "local_path": "data/mfr2/YurikoKoike/YurikoKoike_0006.png",
+      "bytes": 45521,
+      "upstream_sha256": "1751797ea642955018af0e0e66babd51d88b7ef2898598322c7865a9ec5ef64a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/YurikoKoike/YurikoKoike_0007.png",
+      "local_path": "data/mfr2/YurikoKoike/YurikoKoike_0007.png",
+      "bytes": 45847,
+      "upstream_sha256": "f0be368770e8df168dde3d2cec06d4562e38bf26dc7fd0d8f172130a0da52f22",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZacEfron/ZacEfron_0001.png",
+      "local_path": "data/mfr2/ZacEfron/ZacEfron_0001.png",
+      "bytes": 48614,
+      "upstream_sha256": "1aa8e49e631a26093535e0f9ea84105516d3d62f18ecc6af46d5fe890efc99c6",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZacEfron/ZacEfron_0002.png",
+      "local_path": "data/mfr2/ZacEfron/ZacEfron_0002.png",
+      "bytes": 40043,
+      "upstream_sha256": "279906a056545b7c5045fc3d71fc62c7c0a2958df7a2912b27f62b0eabdb2f2f",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZacEfron/ZacEfron_0003.png",
+      "local_path": "data/mfr2/ZacEfron/ZacEfron_0003.png",
+      "bytes": 49822,
+      "upstream_sha256": "d8fedb53d9c849c4b6cd466b921c224ac0257e002dfea915cf4a6ff40c282ed2",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0001.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0001.png",
+      "bytes": 50640,
+      "upstream_sha256": "acd4d110870276f269e7cffaefe7563440abbb5dffc60d5974853a75987ff6f1",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0002.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0002.png",
+      "bytes": 57237,
+      "upstream_sha256": "6ee923ea01d75caacb62dd23548a1fa442361f9f7863813e825621ab28914167",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0003.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0003.png",
+      "bytes": 54415,
+      "upstream_sha256": "7e612a62d7d257a72fda6c37c1b6b809f0109eb0d82e4951522411c3fbe3f2f4",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0004.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0004.png",
+      "bytes": 54514,
+      "upstream_sha256": "1dbdf6a595e4bf9019eb099fe2c7ebf44a33dbe6451d277ee64aaff575cfab7b",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0005.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0005.png",
+      "bytes": 47284,
+      "upstream_sha256": "4ee0fc3dcd405d7824d8a59957cb0dd946ba709332974e94130cbd9785e28fea",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0006.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0006.png",
+      "bytes": 46142,
+      "upstream_sha256": "b030bf5c10738632e44aa08d360de6872f404cbb886b5281ebff9705c1aec856",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0007.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0007.png",
+      "bytes": 42958,
+      "upstream_sha256": "0d77f1e0d4f5c9804fe671bb336b63aed86c73356549e412ee13d94bcdb0b77a",
+      "match": true
+    },
+    {
+      "upstream_path": "mfr2/ZuzanaCaputova/ZuzanaCaputova_0008.png",
+      "local_path": "data/mfr2/ZuzanaCaputova/ZuzanaCaputova_0008.png",
+      "bytes": 56271,
+      "upstream_sha256": "b1e4c8c19cc49fdd764837a1ea6324e368c27bfe31d9f1d3732c8e15d08a3c23",
+      "match": true
+    }
+  ]
+}
