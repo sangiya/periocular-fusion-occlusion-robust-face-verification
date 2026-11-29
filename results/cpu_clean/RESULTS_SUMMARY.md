@@ -1,8 +1,8 @@
 # CPU research results
 
-Completed and evaluated models: 15/15. Status: complete.
+All models have been generated and analysed (15/15).
 
-All new runs use the frozen 6,171-row duplicate-excluded manifest. Historical models are separate.
+New models are based on the static deduplicated list (n=6171). Previous models are also available.
 
 | Protocol | Variant | Seeds complete | Mean AUC | Seed SD |
 |---|---|---:|---:|---:|
@@ -32,5 +32,5 @@ All new runs use the frozen 6,171-row duplicate-excluded manifest. Historical mo
 | rmfrd | fixed_fusion | 3 | 0.724015 | 0.009870 |
 | rmfrd | gated_fusion | 3 | 0.717452 | 0.012143 |
 
-Validation-calibrated operating points, actual FAR counts, gate controls, and provenance are in each EVALUATION_REPORT.json.
-The completed grid supplies the current manuscript tables. No journal-readiness or detector-clearance claim is made.
+Calibration data, true FAR values, gate settings and source information can be found in each EVALUATION_REPORT.json file. 
+The final model has been used to populate tables in this manuscript. Neither journal suitability nor detector approval is stated.
