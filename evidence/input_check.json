@@ -1,0 +1,11 @@
+{
+  "inputs": 7807,
+  "created_crops": 0,
+  "checked_source_hashes": 7807,
+  "checked_crop_hashes": 3402,
+  "missing": [],
+  "mismatches": [],
+  "crop_failures": [],
+  "crop_hash_unavailable": 4405,
+  "passed": true
+}

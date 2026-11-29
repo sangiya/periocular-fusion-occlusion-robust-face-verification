@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-29",
+  "command": "python -m unittest discover -s code/tests -v",
+  "tests": 11,
+  "failures": 0,
+  "scope": "Recorded paths, metric calculations, pair alignment, duplicate-content and identity split guards. Dataset-path traversal rejection and cross-platform path resolution."
+}

@@ -163,7 +163,7 @@ def main():
             else:text=text.replace(old,figures[name],1)
         if not args.check:path.write_text(text,encoding='utf-8',newline='\n')
     if not args.check:
-        (ROOT/'document/INLINE_FIGURE_AUDIT.json').write_text(json.dumps({
+        (ROOT/'evidence/figure_sources.json').write_text(json.dumps({
             'date':'2026-11-29','status':'passed','external_main_figure_files':0,
             'roc_conversion':'Exact post-step paths; only interior collinear vertices removed.',
             'figure_tex_sha256':{name:hashlib.sha256(value.encode()).hexdigest() for name,value in figures.items()},

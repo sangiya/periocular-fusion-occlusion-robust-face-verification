@@ -3,16 +3,16 @@
   "compiler": "pdfLaTeX, TeX Live 2026 (TinyTeX v2026.11)",
   "inputs": {
     "submission_ieee/IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
-    "submission_ieee/main.tex": "0d62c68a2cf5d616235afe4c48b289379bbd9679906af8e1f77790129b273e6e",
+    "submission_ieee/main.tex": "172c513db302c503de8d1b0c5281ed72b30d66a965bfa64fb131860a585b247d",
     "submission_ieee/supplement.tex": "afe6330512b1544a641b2f75b6afb050d6e26340871c2e422ae561250903600d",
     "submission_arxiv/IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
-    "submission_arxiv/main.tex": "f9045dacfd16529663fff8d93abfb96e26f94e77930fb1ba5979e57d9dc6441d",
+    "submission_arxiv/main.tex": "f775fba5b2b44ee91eff3512d10427abf1d8dfe3b48f3fefcede021b664db1c4",
     "submission_arxiv/supplement_body.tex": "48f0473786357eba457ae3677086a891dddc491287258b2dbe2e29903ffb4536"
   },
   "pdfs": [
     {
       "file": "submission_ieee/IEEE_TBIOM_Paper.pdf",
-      "sha256": "a084fcfa554d734e71086e81128a1b9b534e4ed8cfbbb0c023208c623b06de0f",
+      "sha256": "2700a4a53a6ecdb4b157deb24d1a4dd1b2168307c2a42f6a2e2654cb4e50285c",
       "pages": 10,
       "overfull_boxes": 0,
       "missing_characters": 0,
@@ -22,7 +22,7 @@
     },
     {
       "file": "submission_ieee/IEEE_TBIOM_Supplement.pdf",
-      "sha256": "a252af5431c95bb47825deb077fb2b0602c6db4117e1b2b43e63a4d3ee080537",
+      "sha256": "eb5b99298a0009982ee21ca3ff4f0009d13c5b59a6aa016243acb388e7ad82ad",
       "pages": 3,
       "overfull_boxes": 0,
       "missing_characters": 0,
@@ -32,7 +32,7 @@
     },
     {
       "file": "submission_arxiv/arXiv_Preprint.pdf",
-      "sha256": "55c911b99144fa98812043f86b99c76f518bb38baa9b657180277b3c0f67f6f0",
+      "sha256": "fbbd7cde53d9e10382dbeab9e60b3ceade118a5b8ed8e9536194e27fc56c085d",
       "pages": 13,
       "overfull_boxes": 0,
       "missing_characters": 0,

@@ -14,7 +14,7 @@ class ArtifactGuards(unittest.TestCase):
                      r'cpu_runs/evaluation\seed7_gated_fusion/EVALUATION_REPORT.json']:
             with self.subTest(path=path):
                 self.assertEqual(recorded_relative_path(path,prefix='cpu_runs'),expected)
-        self.assertEqual(recorded_relative_path(r'document\BUILD_REPORT.json'),PurePosixPath('document/BUILD_REPORT.json'))
+        self.assertEqual(recorded_relative_path(r'evidence\build.json'),PurePosixPath('evidence/build.json'))
 
     def test_recorded_paths_reject_outside_release_and_wrong_prefix(self):
         for path in ['', '.', '../outside.json', r'cpu_runs\..\outside.json',

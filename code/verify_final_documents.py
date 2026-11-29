@@ -40,7 +40,7 @@ def verify_documents(root):
     assert 'Consent from individuals or full permission for images in this work could not be verified' in supp
     assert supp.count(r'\section{') == 8 and r'\section{Provenance}' in supp
     assert 'Supplemental Section VIII.' in main
-    assert r'\section*{Acknowledgment}' in main and "OpenAI's ChatGPT assisted with writing" in main
+    assert r'\section*{Acknowledgment}' in main and "OpenAI's ChatGPT provided coding assistance." in main
     assert 'There was no external funding for this work.' in main and 'There are no competing interests to declare.' in main
     keys=re.findall(r'\\bibitem\{([^}]+)\}',main);seen=[]
     assert len(keys)==len(set(keys))==38
@@ -74,14 +74,14 @@ def verify_documents(root):
         displayed(shared['protocols'][c]['metrics']['auc'],s,'shared SFace');assert int(f)==shared['protocols'][c]['failed_pairs']
     inline=re.findall(r'\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}',main,re.S)
     assert len(inline)==5 and r'\includegraphics' not in main and 'fontspec' not in main
-    inline_audit=json.loads((root/'document/INLINE_FIGURE_AUDIT.json').read_text())
+    inline_audit=json.loads((root/'evidence/figure_sources.json').read_text())
     names=['fig_rof_masked_roc','fig_rof_sunglasses_roc','fig_mfr2_roc','fig_auc_cross_dataset','fig_rof_masked_scores']
     import hashlib
     for name,plot in zip(names,inline):
         assert hashlib.sha256(plot.encode()).hexdigest()==inline_audit['figure_tex_sha256'][name]
     architecture=re.findall(r'\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}',supp,re.S)
     assert len(architecture)==1 and r'\includegraphics' not in supp
-    diagram_audit=json.loads((root/'document/INLINE_ARCHITECTURE_AUDIT.json').read_text())
+    diagram_audit=json.loads((root/'evidence/architecture_source.json').read_text())
     assert hashlib.sha256(architecture[0].encode()).hexdigest()==diagram_audit['diagram_tex_sha256']
     assert architecture==re.findall(r'\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}',body,re.S)
     for folder,texts,expected,archive_name in [
@@ -97,7 +97,7 @@ def verify_documents(root):
         with zipfile.ZipFile(archive) as z:
             assert z.testzip() is None and set(z.namelist())==expected|figures
             for name in z.namelist():assert z.read(name)==(folder/name).read_bytes()
-    build=json.loads((root/'document/BUILD_REPORT.json').read_text())
+    build=json.loads((root/'evidence/build.json').read_text())
     for name,value in build['inputs'].items():assert digest(root/recorded_relative_path(name))==value,('build input changed',name)
     expected={'submission_ieee/IEEE_TBIOM_Paper.pdf':10,'submission_ieee/IEEE_TBIOM_Supplement.pdf':3,'submission_arxiv/arXiv_Preprint.pdf':13}
     assert {r['file']:r['pages'] for r in build['pdfs']}==expected
