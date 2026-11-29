@@ -1,46 +1,71 @@
-# Datasets
+Data
 
-Keep image files outside the repository. The training and testing code expects this layout under a common working directory:
+Original and generated data should not be stored in the code area. Training and test code is structured as follows:
 
-```text
 data_plan/
-  publication_release/
-  data/
-    ROF/images/{masked,neutral,sunglasses}/...
-    ROF/ROF/<condition>/*.pkl
-    mfr2/<identity>/*.png
-    mfr2/pairs.txt
-    mfr2/mfr2_labels.txt
-    RMFRD/AFDB_face_dataset/<identity>/...
-    RMFRD/AFDB_masked_face_dataset/<identity>/...
-  work/
-    periocular_person_disjoint/
-    mfr2_periocular/
-    rmfrd_periocular/
-```
 
-## Download sources
+publication_release/
 
-**ROF:** [RealWorldOccludedFaces](https://github.com/ekremerakin/RealWorldOccludedFaces). Follow the repository's acquisition instructions. It provides annotations and download/cropping code, not a complete archive of the JPEG crops used here. Some external URLs may no longer work. A new download cannot be assumed to reproduce the local collection byte for byte.
+data/
 
-**MFR2:** [MaskTheFace maintainer page](https://sites.google.com/view/masktheface/mfr2-dataset). Use the dataset download linked on that page. The checked archive contained 269 RGB images, all 160 by 160 pixels, plus `pairs.txt` and `mfr2_labels.txt`. All 271 local files matched the archive by SHA-256. The archive hash was `e99205a612d2a30ad1d7d996182776c3bb204d6cea3b739839ad9f8d8193f2bf`.
+ROF/images/{masked,neutral,sunglasses}/...
 
-**RMFRD copy used here:** [Kaggle masked-facerecognition](https://www.kaggle.com/datasets/muhammeddalkran/masked-facerecognition), version 4. Use the page's Download action. The `/code` address is the notebook tab of the same dataset. Flatten the duplicated outer AFDB folder level when extracting, to obtain the layout above. The checked copy contained 91,867 images: 90,468 in the unmasked folder and 1,399 in the masked folder. Every normalized filename, uncompressed size and ZIP CRC32 matched the archive directory. CRC32 is not a cryptographic SHA-256 comparison. Original dataset attribution is also given in the [RMFRD maintainer repository](https://github.com/X-zhangyang/Real-World-Masked-Face-Dataset).
+ROF/ROF/.pkl
 
-## Source comparisons
+mfr2/.png
 
-The direct comparison on 29 November 2026 used actual archive entries and repository annotations, rather than counts quoted in papers.
+mfr2/pairs.txt
 
-- ROF: all 437 annotation files matched upstream Git blobs. The local collection had 7,751 crop files, including 56 empty files. None of the empty files occurs in the final 6,171-image manifest. Matching annotations does not certify every reconstructed JPEG or source URL.
-- MFR2: all 271 files matched by SHA-256, with no missing or extra files.
-- RMFRD: all 91,867 files matched names, sizes and CRC32 values, with no missing or extra files after folder normalization.
+mfr2/mfr2_labels.txt
 
-See [the comparison record](evidence/DIRECT_SOURCE_FILE_COMPARISON.txt) and the accompanying JSON files in `evidence/`. Source-image dimensions vary in ROF and RMFRD. DINOv2 uses 224-by-224 inputs and SFace uses 112-by-112 inputs; these are separate from downloaded image sizes.
+RMFRD/AFDB_face_dataset//...
 
-## Frozen inputs
+RMFRD/AFDB_masked_face_dataset//...
 
-Use `manifests/cpu_followup/training_manifest.csv` for the final ROF experiment, the six ROF pair lists in that directory, and the two external protocols in `manifests/cleaned/`: `mfr2_official_complete_pairs.csv` and `rmfrd_pairs.csv`. Earlier manifests explain exclusions; they must not replace the final protocols.
+work/
 
-The raw RMFRD inventory has 91,849 rows and is not a complete index of the 91,867 downloaded files. Its condition column is not a validated mask label. The separate crop and pair manifests define the evaluated subset. The final protocol excludes known exact-content conflicts; remaining semantic labels are not independently certified.
+periocular_person_disjoint/
 
-Public download availability does not establish consent or redistribution rights. This release does not include face images or grant image rights. No ethics committee reviewed this project. Complete image-use permissions and individual consent could not be established from available records. Obtain any required permissions before acquiring, reusing or sharing the images.
+mfr2_periocular/
+
+rmfrd_periocular/
+
+Sources
+
+ROF
+
+See the data collection guidance in the source area. Alongside code for retrieving and cutting, source metadata is also provided. Unfortunately neither retrieved nor cut JPEGs are saved. External links may no longer be active. It can therefore not always be assumed that re-retrieval will yield a byte-wise identical source data set to the current one.
+
+MFR2
+
+Information about the data is on the MaskTheFace source page. Data can then be retrieved using the data set link. Inside the data .ZIP file there were 269 160x160 RGB images, plus the pairs.txt and mfr2_labels.txt files. All 271 local files were verified to correspond to those in the .ZIP file using SHA-256. The .ZIP file hash was e99205a612d2a30ad1d7d996182776c3bb204d6cea3b739839ad9f8d8193f2bf.
+
+RMFRD
+
+On Kaggle, visit the masked-facerecognition source (version 4). Click on ‘Download’. Note that /code points to the notebook tab for this data set. Post-decompression, merge the duplicate top-level AFDB folder, ensuring all sub-folders containing images are retained so that the above data structure is achieved. The .ZIP file included 91,867 images: 90,468 non-masked and 1,399 masked. Standardised names, decompressed file sizes and CRC32 checksums for all local files corresponded to those of the .ZIP file. Unlike SHA-256, the CRC32 checksum is a .ZIP specific verification mechanism. Further original source information relating to RMFRD can be viewed on the source page of the data set’s maintainer.
+
+Comparison
+
+Comparisons were conducted on 29th November 2026. Real archive and source metadata was analysed, not statistical information from literature.
+
+ROF
+
+Whilst all 437 source metadata files were verified to correspond to upstream Git blob hashes, there were 7,751 local cut images. Of these, 56 were blank. None of the blank files are listed in the final manifest which includes 6,171 images. Even where source metadata is verified, this does not guarantee that all locally regenerated JPEGs are of authentic and accurate origin.
+
+MFR2
+
+All 271 files were verified to correspond to each other using SHA-256. No surplus or absent files existed.
+
+RMFRD
+
+As with MFR2, all 91,867 files were verified to correspond to those in the .ZIP file, again using name, decompressed file size and CRC32 checksum. Again, there were no surplus or absent files post-data structure standardisation.
+
+See [this comparison log]\(evidence/DIRECT_SOURCE_FILE_COMPARISON.txt) along with pertinent JSON files in evidence/. Furthermore, there are differing image resolutions for ROF and RMFRD. Both DINOv2 and SFace take 224x224 and 112x112 inputs respectively. These are distinct from the original source image resolutions.
+
+Frozen inputs
+
+Final experimental data for ROF is specified in manifests/cpu_followup/training_manifest.csv and six ROF pair verification files, also located in this directory. Two more pair verification files, mfr2_official_complete_pairs.csv and rmfrd_pairs.csv, exist in manifests/cleaned/. Historic manifests provide information as to why certain sources have been omitted. Nonetheless, these must never be used in place of final protocol files.
+
+Whilst the raw RMFRD source list has 91,849 lines, it does not fully list the 91,867 retrieved files. Moreover, the ‘condition’ column does not accurately depict actual source masking metadata. The cut and pair manifests specify which data is analysed. The final pair protocol does not analyse pairs where there is known identical content across different identities. Further semantic identity metadata has not been independently validated.
+
+Although sources may be freely downloadable, this does not necessarily permit or allow their use or re-distribution. Neither are facial images provided and no image use licence is given. Furthermore, this project was not assessed by an ethics committee. Full image use licences and personal consents could not be determined from the available information. Always check and acquire appropriate permissions for image retrieval, use and/or re-distribution.
