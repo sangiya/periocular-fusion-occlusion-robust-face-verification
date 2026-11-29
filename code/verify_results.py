@@ -1,4 +1,4 @@
-"""Verify CPU results, raw scores, result tables and portable provenance.
+"""Verify final CPU results, raw scores, manuscript tables and portable provenance.
 No model weights, image datasets, torch, or sklearn are needed.
 ALL CHECKS PASSED means these explicit artifact checks pass, not journal readiness.
 """
@@ -81,8 +81,8 @@ def verify(root,results=None):
     counts={};failures=[]
     from verify_completed_cpu import verify_completed
     from verify_strengthening import verify_strengthening
-    from verify_result_tables import verify_tables
-    for name,fn in [('completed_cpu',verify_completed),('strengthening',verify_strengthening),('result_tables',verify_tables)]:
+    from verify_final_documents import verify_documents
+    for name,fn in [('completed_cpu',verify_completed),('strengthening',verify_strengthening),('final_documents',verify_documents)]:
         try:counts[name]=fn(root)
         except Exception as exc:failures.append(f'{name}: {type(exc).__name__}: {exc}')
     manifest=root/'RELEASE_MANIFEST.json'
@@ -93,7 +93,7 @@ def verify(root,results=None):
                 p=root/recorded_relative_path(name)
                 assert p.is_file() and p.stat().st_size==item['bytes'] and digest(p)==item['sha256'],name
         except Exception as exc:failures.append(f'release_manifest: {type(exc).__name__}: {exc}')
-    return {'counts':counts,'failures':failures,'scope':'CPU/SFace score arithmetic, calibration, frozen protocols, executed-source provenance and CSV result tables. No new training or neural inference; manuscript/reference/layout checks are outside this code-and-results package.'}
+    return {'counts':counts,'failures':failures,'scope':'Final CPU/SFace score arithmetic, calibration, frozen protocols, executed-source provenance, final manuscript tables, source archives and compiled bindings. No new neural inference, permission clearance or publication approval.'}
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)

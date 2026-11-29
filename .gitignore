@@ -54,14 +54,3 @@ verify_output.txt
 *.pth
 *.onnx
 .pytest_cache/
-
-# Local manuscript and editorial files retained on the author's machine.
-/document/
-/submission_ieee/
-/submission_arxiv/
-/SUBMISSION_GUIDE.txt
-/code/verify_final_documents.py
-/tools/audit_current_figures.py
-/tools/audit_paired_intervals.py
-/tools/draw_method_diagram.py
-/tools/inline_figures.py

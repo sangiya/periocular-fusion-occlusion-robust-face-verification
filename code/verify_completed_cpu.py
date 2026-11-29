@@ -89,8 +89,9 @@ def verify_completed(root):
     # Shipped report paths are recorded relative to the original execution folder.
     for path,value in summary['evaluation_report_hashes'].items():
         assert digest(base/recorded_relative_path(path,prefix='cpu_runs'))==value
-    from verify_result_tables import table_rows
-    def lines(label):return table_rows(root,label)
+    tex=(root/'submission_ieee/main.tex').read_text(encoding='utf-8')
+    def lines(label):
+        return [x for x in tex.split('\\label{tab:'+label+'}')[1].split('\\bottomrule')[0].splitlines() if '&' in x and not x.startswith(('Protocol','Configuration'))]
     conditions=['test_masked','test_sunglasses','test_neutral','mfr2','rmfrd']
     for c,line in zip(conditions,lines('checked8')):
         key='validation_calibrated' if c.startswith('test_') else 'transferred_rof_validation_thresholds'
@@ -121,7 +122,7 @@ def verify_completed(root):
         assert abs(float(cells[1])-baseline['protocols'][c]['all_pairs_metrics']['auc'])<=.000050001
         assert int(cells[2])==baseline['protocols'][c]['failed_pairs']
     counts['sface_score_files']=len(baseline['protocols'])
-    counts['auxiliary_result_tables']=4
+    counts['auxiliary_manuscript_tables']=4
     return counts
 
 if __name__=='__main__':

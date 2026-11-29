@@ -22,9 +22,9 @@ def empirical_roc(y,s):
     return np.r_[0,np.cumsum(1-y)[ends]/sum(1-y)],np.r_[0,np.cumsum(y)[ends]/sum(y)]
 
 def save(fig,name):
-    directory=ROOT/'results/figures'
-    directory.mkdir(parents=True,exist_ok=True)
-    fig.savefig(directory/(name+'.pdf'),bbox_inches='tight',metadata={'CreationDate':None,'ModDate':None})
+    for directory in [ROOT/'submission_ieee',ROOT/'submission_arxiv']:
+        directory.mkdir(parents=True,exist_ok=True)
+        fig.savefig(directory/(name+'.pdf'),bbox_inches='tight',metadata={'CreationDate':None,'ModDate':None})
     plt.close(fig)
 
 def main():

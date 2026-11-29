@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-28",
+  "base_commit": "64c94617e609ca0ea51494cd99ae4b0557f1ed24",
+  "scope": "Clean the active shared tree; preserve all final manuscripts, source upload ZIPs, results, frozen provenance inputs and signed executed source snapshots. No history rewrite or visibility change.",
+  "removed": [
+    {
+      "file": "submission_ieee/COVER_LETTER.docx",
+      "sha256": "416b29e8b7cde131d36d05420d3ca73907116fa2f8db0d347de9595696d3584f",
+      "bytes": 37887,
+      "reason": "Private submission administration"
+    },
+    {
+      "file": "submission_ieee/COVER_LETTER.txt",
+      "sha256": "e31366dd0d7a37df7c734ff0747ebef4a9b8118441e48f98ec3dd8354da84a12",
+      "bytes": 2454,
+      "reason": "Private submission administration"
+    },
+    {
+      "file": "submission_ieee/SUBMISSION_METADATA.json",
+      "sha256": "63b89ced209e92f44b29e97ace92794c885d0dfd4137c7b56e53cdeef12bbd8c",
+      "bytes": 4845,
+      "reason": "Private submission administration"
+    },
+    {
+      "file": "submission_ieee/AUTHOR_CLEARANCE_PENDING.txt",
+      "sha256": "a4d9ce62911781131aafc75ea75827d5666e91922175ad0796bc1e89d5b7de70",
+      "bytes": 1023,
+      "reason": "Private submission administration"
+    },
+    {
+      "file": "submission_arxiv/SUBMISSION_METADATA.json",
+      "sha256": "6e65db621dcec0ad4fb5398d81d02dc3994f4367de80bcbceb6da73e61db4fd3",
+      "bytes": 5026,
+      "reason": "Private submission administration"
+    },
+    {
+      "file": "submission_arxiv/AUTHOR_CLEARANCE_PENDING.txt",
+      "sha256": "a4d9ce62911781131aafc75ea75827d5666e91922175ad0796bc1e89d5b7de70",
+      "bytes": 1023,
+      "reason": "Private submission administration"
+    },
+    {
+      "file": "submission_arxiv/TITLE_AUTHORS_ABSTRACT.txt",
+      "sha256": "1fe28aadc1276be6550940e5c2f1b1ee8b4a2660d94bb2049939a8d7ea6ad338",
+      "bytes": 2231,
+      "reason": "Private submission administration"
+    },
+    {
+      "file": "document/CLEANUP_RECORD.json",
+      "sha256": "275d5ac0c8373f4be8b80bd87e4834c9ab55091fdb5b434ea6daddb04ae3bfb4",
+      "bytes": 85023,
+      "reason": "Superseded editorial/cleanup record"
+    },
+    {
+      "file": "document/WORD_SPACING_AUDIT.json",
+      "sha256": "c2f365f083c27017862b7688665c119c7062a60aba0c801cb86e4c539e875c56",
+      "bytes": 4754,
+      "reason": "Superseded editorial/cleanup record"
+    },
+    {
+      "file": "document/LAYOUT_RECHECK_2026-11-28.json",
+      "sha256": "6248b2965f4194e51c568d75f6398655beff95232ce8b70b312012b1f54e3784",
+      "bytes": 1127,
+      "reason": "Superseded editorial/cleanup record"
+    },
+    {
+      "file": "document/SUPPLEMENT_REVISION_RECORD.json",
+      "sha256": "c0e02dc97897f54a51f6e739e1e013e1615480e8a66d6540908fc8e166f5cce1",
+      "bytes": 1760,
+      "reason": "Superseded editorial/cleanup record"
+    },
+    {
+      "file": "document/REFERENCE_RELEVANCE_AUDIT.json",
+      "sha256": "886be791fd7fc3451214fc2436d183ef60132feae074884c52bc8c0ef068c341",
+      "bytes": 22696,
+      "reason": "Superseded editorial/cleanup record"
+    },
+    {
+      "file": "reproduction/research_completion_2026-11-02/cpu_runs/tests/resume_fixture.pt",
+      "sha256": "6536ff34ef9cbac0718d4de0e39fa91a2cf41a904a3f52003cc168c7307dc90d",
+      "bytes": 19345,
+      "reason": "Generated toy recovery-test checkpoint; recreated by the test"
+    }
+  ],
+  "recovery_archive_sha256": "6a7fc181946d201a1d905cb71dab6b20a4c67b3e3cac7a1baada8db90fb1fc38",
+  "recovery": "Verified local recovery archive and private submission copies retained outside the repository; previous versions also remain in Git history.",
+  "scientific_artifacts_changed": false,
+  "verification": {
+    "release_tests": 9,
+    "CPU_pipeline_recovery_tests": 15,
+    "failures": 0,
+    "code_compile": "passed",
+    "manuscript_results_frozen_inputs_and_signed_sources_unchanged": true
+  }
+}

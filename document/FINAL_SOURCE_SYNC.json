@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "status": "passed",
+  "base_commit": "8ca328bc3ca57adf6028ce18965d1eb999a22a97",
+  "main_scientific_text_change": "Latest author-approved wording, spacing fix and targeted grammar/interpretation corrections; all numeric table rows and references preserved.",
+  "source_archive_builds": [
+    {
+      "folder": "submission_ieee",
+      "entry_point": "main.tex",
+      "pages": 10,
+      "fresh_source_archive_compile": "passed, pdfLaTeX, three passes"
+    },
+    {
+      "folder": "submission_ieee",
+      "entry_point": "supplement.tex",
+      "pages": 3,
+      "fresh_source_archive_compile": "passed, pdfLaTeX, three passes"
+    },
+    {
+      "folder": "submission_arxiv",
+      "entry_point": "main.tex",
+      "pages": 13,
+      "fresh_source_archive_compile": "passed, pdfLaTeX, three passes"
+    }
+  ],
+  "main_tables": 10,
+  "supplement_tables": 3,
+  "references": 38,
+  "inline_main_figures": 5,
+  "main_source_zip_members": [
+    "main.tex",
+    "IEEEtran.cls"
+  ],
+  "arxiv_source_zip_members": [
+    "main.tex",
+    "supplement_body.tex",
+    "IEEEtran.cls"
+  ],
+  "word_exports": "regenerated from current sources; editable single-column layout",
+  "current_primary_result_grid": 15,
+  "new_training_or_inference": false,
+  "public_submission_performed": false,
+  "unresolved_clearance": "Image-use permissions, consent, applicable ethics-review requirement and author disclosure compliance remain unverified.",
+  "supplement_source_zip_members": [
+    "supplement.tex",
+    "IEEEtran.cls"
+  ],
+  "inline_supplement_figures": 1,
+  "supplement_change": "Architecture converted to inline TikZ in both supporting-material sources; text, captions and numeric table values preserved."
+}

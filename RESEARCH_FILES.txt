@@ -1,0 +1,76 @@
+RESEARCH FILE GUIDE
+
+TRAINING AND TESTING
+reproduction/research_completion_2026-11-02/train_cpu.py
+  The trainer used for the 15 completed CPU models.
+reproduction/research_completion_2026-11-02/evaluate_cpu.py
+  The evaluator used for the recorded verification protocols and controls.
+reproduction/research_completion_2026-11-02/run_cpu_sweep.py
+  The coordinator that trains, evaluates and resumes the five configurations
+  across seeds 7, 42 and 123.
+reproduction/research_completion_2026-11-02/cpu_runs/runtime/
+  The model and metric implementations used by those runs.
+code/train.py
+  The reference trainer; use the executed CPU trainer above to reproduce
+  the completed experiment.
+
+IMAGE PATHS AND PROTOCOLS
+manifests/cpu_followup/training_manifest.csv
+  Final ROF rows, including face_path, peri_path, identity, split and sha256.
+manifests/cpu_followup/val_*_pairs.csv
+manifests/cpu_followup/test_*_pairs.csv
+  The frozen ROF validation and testing pairs.
+manifests/cleaned/mfr2_official_complete_pairs.csv
+manifests/cleaned/rmfrd_pairs.csv
+  The retained external evaluation protocols.
+manifests/README.txt
+  Explains which manifests define the final experiment and which record
+  earlier inputs or exclusions.
+
+RESULTS AND TEST EVIDENCE
+results/cpu_clean/training/
+  Completion, optimiser-step counts and run signatures for each model.
+results/cpu_clean/evaluation/
+  Evaluation reports, raw verification scores and image-provenance ledgers.
+results/cpu_clean/RESULTS_SUMMARY.json
+  Three-seed summaries and paired AUC comparisons.
+results/sface/
+results/shared_crop_sface/
+  Scores, image ledgers and reports for the two SFace preprocessing protocols.
+results/strengthening/MASKED_IDENTITY_SENSITIVITY.json
+  The nine masked-identity removal analyses.
+code/tests/
+reproduction/research_completion_2026-11-02/test_cpu*.py
+  Regression, numerical and checkpoint-recovery tests.
+
+DATASET SOURCE RECORDS
+ document/DATASET_SOURCE_TRACE.md
+ document/DATASET_PROVENANCE.json
+ document/LOCAL_SOURCE_EVIDENCE.json
+  Original source identifiers, recorded execution-copy paths and the
+  available local evidence. These records do not establish a complete
+  per-image acquisition history, consent or image-use permission.
+
+RECORDED CHECKS
+ document/VERIFICATION_REPORT.json
+ document/TEST_REPORT.json
+  The numerical and regression-test outcomes.
+ document/FIGURE_DATA_AUDIT.json
+ document/PAIRED_INTERVAL_AUDIT.json
+  The figure-input and paired-interval reconstructions.
+ document/BUILD_REPORT.json
+ document/FINAL_SOURCE_SYNC.json
+  Source hashes, PDF hashes, page counts and source-package build checks.
+ document/REFERENCE_IDENTITY_AUDIT.json
+  The earlier reference-identity review; it is not a plagiarism report.
+
+PUBLICATION FILES
+submission_ieee/
+  The current paper, separate supplement, Word copies and LaTeX packages.
+submission_arxiv/
+  The combined preprint and its LaTeX package.
+
+The numerical files and executed-source snapshots have not been rewritten
+for style. Run python code/verify_results.py to check the saved evidence.
+Image and checkpoint binaries are not supplied; their paths and hashes do
+not substitute for the files needed to repeat inference.

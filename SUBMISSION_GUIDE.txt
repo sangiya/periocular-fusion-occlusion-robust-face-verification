@@ -1,0 +1,44 @@
+CURRENT MANUSCRIPT FILE GUIDE - 29 NOVEMBER 2026
+
+IEEE T-BIOM
+Main LaTeX upload: submission_ieee/IEEE_TBIOM_Source.zip
+  Exactly main.tex and IEEEtran.cls. All five graphs are inline PGFPlots.
+  Select pdfLaTeX and main.tex. No separate main-paper image upload is needed.
+Main review PDF: submission_ieee/IEEE_TBIOM_Paper.pdf (10 pages).
+Supplementary Material for Review: submission_ieee/IEEE_TBIOM_Supplement.pdf (3 pages).
+Optional supplement source: submission_ieee/IEEE_TBIOM_Supplement_Source.zip
+  supplement.tex and IEEEtran.cls. The architecture is inline TikZ.
+Current editable Word exports are provided; their pagination differs from the PDF.
+
+arXiv
+Source upload: submission_arxiv/arXiv_Source.zip
+  main.tex, supplement_body.tex and IEEEtran.cls. The architecture is inline TikZ.
+Select pdfLaTeX and main.tex. The same main-paper text and supporting material
+are compiled together into arXiv_Preprint.pdf (13 pages).
+Bibliography is inline; no BibTeX run, .bib or .bbl is needed.
+Inspect the server-generated PDF before completing any submission.
+
+REPRODUCIBILITY
+python code/verify_results.py
+python -m unittest discover -s code/tests -v
+python tools/package_release.py --check
+python tools/inline_figures.py --check  (NumPy required)
+
+All 15 CPU models and current results remain unchanged. No new inference or
+training was performed for this final manuscript synchronization. Standalone
+plot PDFs are retained as reproducibility assets, not main-upload dependencies.
+Source face images, pretrained model weights and full trained checkpoints
+are excluded. The supplement retains the architecture diagram.
+
+STATUS
+Current wording, numeric tables, references and supporting material are aligned
+across IEEE and arXiv. Build and source-sync reports record actual checks.
+The source uses a nonbreaking space between guarantee and reliable.
+No external submission, acceptance or data-use clearance is asserted.
+Complete image-use permissions, participant consent and the applicable
+ethics-review requirement remain unverified; no committee review, formal
+approval or exemption is claimed. Disclosure compliance requires author review.
+
+Official instructions are linked from the journal and arXiv sites; local
+compilation is not portal validation. Submission administration is kept outside
+the public research tree. Earlier versions remain recoverable in Git history.
