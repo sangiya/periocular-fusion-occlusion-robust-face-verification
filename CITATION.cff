@@ -1,24 +1,32 @@
-cff-version: 1.2.0
 message: "If you use this code, manifests, or results, please cite the associated manuscript."
+
 title: "Regional Complementarity and Learned Weighting for Occluded Face Verification"
+
 type: software
+
 authors:
   - family-names: "Pararajasingham"
     given-names: "Sangiya"
     orcid: "https://orcid.org/0009-0005-3407-2154"
     email: "asan935para@gmail.com"
+
 license: Apache-2.0
+
 repository-code: "https://github.com/sangiya/periocular-fusion-occlusion-robust-face-verification"
+
 abstract: >-
-  Final research implementation, frozen protocol manifests, and complete
-  result files for a five-model ablation of parameter-efficient whole-face +
-  periocular fusion (DINOv2 + LoRA + learned gating) for occlusion-robust
-  face verification. Includes masked, sunglasses, and neutral protocols on
-  ROF, cross-dataset evaluation on MFR2 and RMFRD, three training seeds, and
-  identity-aware paired bootstrap comparisons.
+  This includes the code and experimental results for a parameter-efficient
+  ablation study into full and periocular fusion for face verification
+  utilising DINOv2, LoRA and learned gates. Masked, sunglasses and neutral
+  ROF protocols have been tested. Cross-dataset evaluation has also been
+  performed on the MFR2 dataset. Further, experimental RMFRD protocols
+  have been investigated. Experiments make use of three training seeds and
+  two-endpoint identity re-sampling. Original data, pre-trained weights
+  and trained checkpoints are not provided.
+
 keywords:
   - face verification
-  - occlusion robust recognition
+  - occlusion robustness
   - periocular
   - LoRA
   - DINOv2
