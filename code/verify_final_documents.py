@@ -5,7 +5,7 @@ record and remain bound to the compiled bytes; this is not portal validation.
 """
 from pathlib import Path
 import json,re,statistics,zipfile
-from verify_results import SEEDS,VARIANTS,KEYS,digest,recorded_relative_path
+from verify_results import SEEDS,VARIANTS,KEYS,digest,recorded_relative_path,read
 
 def blocks(tex):
     return re.findall(r'\\begin\{table\}.*?\\end\{table\}',tex,re.S)
@@ -24,6 +24,7 @@ def verify_documents(root):
     pre=(arxiv/'main.tex').read_text(encoding='utf-8');body=(arxiv/'supplement_body.tex').read_text(encoding='utf-8')
     assert main.split(r'\begin{abstract}',1)[1].rsplit(r'\end{document}',1)[0]==pre.split(r'\begin{abstract}',1)[1].split(r'\input{supplement_body.tex}',1)[0].rstrip()+'\n'
     assert blocks(main)==blocks(pre) and blocks(supp)==blocks(body)
+    assert supp.split(r'\maketitle',1)[1].rsplit(r'\end{document}',1)[0].strip()==body[body.index(r'\begin{table}'):].strip()
     assert len(blocks(main))==10 and len(blocks(supp))==3
     assert r'\mbox{occluded verification}' in main and '95\\% identity-resampling sensitivity interval' in main
     assert r'guarantee~\mbox{reliable performance}' in main
@@ -51,6 +52,17 @@ def verify_documents(root):
     assert seen==keys
     assert main.split(r'\begin{thebibliography}',1)[1].split(r'\end{thebibliography}',1)[0]==pre.split(r'\begin{thebibliography}',1)[1].split(r'\end{thebibliography}',1)[0]
     reports={(seed,v):json.loads((root/f'results/cpu_clean/evaluation/seed{seed}_{v}/EVALUATION_REPORT.json').read_text()) for seed in SEEDS for v in VARIANTS}
+    abstract=main.split(r'\begin{abstract}',1)[1].split(r'\end{abstract}',1)[0]
+    headlines=re.findall(r'(0\.\d+) \\ensuremath\{\\pm\} (0\.\d+)',abstract)
+    assert len(headlines)==5
+    for (mean,sd),(condition,variant) in zip(headlines,[('test_masked','peri_lora'),('test_sunglasses','fixed_fusion'),('test_neutral','gated_fusion'),('mfr2','gated_fusion'),('rmfrd','fixed_fusion')]):
+        values=[reports[seed,variant]['protocols'][condition]['metrics']['auc'] for seed in SEEDS]
+        displayed(statistics.mean(values),mean,('abstract',condition,'mean'))
+        displayed(statistics.stdev(values),sd,('abstract',condition,'SD'))
+    official=len(read(root/'manifests/mfr2_official_pairs.csv'))
+    complete=len(read(root/'manifests/mfr2_official_complete_pairs.csv'))
+    assert f'official MFR2 protocol contains {official} pairs' in main
+    assert f'{complete} complete-case comparisons remain after {official-complete} crop-endpoint exclusions' in main
     cells=0
     for num,condition in zip(range(3,8),['test_masked','test_sunglasses','test_neutral','mfr2','rmfrd']):
         rows=table_rows(main,'checked'+str(num));assert len(rows)==5
@@ -103,4 +115,4 @@ def verify_documents(root):
     assert {r['file']:r['pages'] for r in build['pdfs']}==expected
     for item in build['pdfs']:assert digest(root/recorded_relative_path(item['file']))==item['sha256']
     assert all(not item['overfull_boxes'] and not item['missing_characters'] and not item['undefined_citations_or_references'] for item in build['pdfs'])
-    return {'main_tables':10,'supplement_tables':3,'headline_mean_SD_cells':cells,'references':38,'venue_source_alignment':True,'source_archives':3,'inline_main_figures':5,'inline_supplement_figures':1,'compiled_PDF_bindings':3,'supplement_SFace_AUC_cells':10}
+    return {'main_tables':10,'supplement_tables':3,'headline_mean_SD_cells':cells,'abstract_mean_SD_cells':10,'supplement_content_alignment':True,'mfr2_pair_count_chain':[official,complete,len(read(root/'manifests/cleaned/mfr2_official_complete_pairs.csv'))],'references':38,'venue_source_alignment':True,'source_archives':3,'inline_main_figures':5,'inline_supplement_figures':1,'compiled_PDF_bindings':3,'supplement_SFace_AUC_cells':10}
