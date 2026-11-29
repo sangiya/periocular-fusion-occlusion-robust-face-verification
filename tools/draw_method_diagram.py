@@ -33,6 +33,5 @@ def main():
     fig.tight_layout(pad=.3)
     out=ROOT/'submission_ieee';out.mkdir(exist_ok=True)
     fig.savefig(out/'fig_gated_architecture.pdf',bbox_inches='tight',metadata={'CreationDate':None,'ModDate':None})
-    (ROOT/'submission_arxiv/fig_gated_architecture.pdf').write_bytes((out/'fig_gated_architecture.pdf').read_bytes())
     print('Saved inference diagram for the final supplement/preprint.')
 if __name__=='__main__':main()

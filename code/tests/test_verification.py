@@ -1,6 +1,6 @@
 ﻿"""Standard-library regression checks for metric validity and unsafe input rejection."""
 from pathlib import Path,PurePosixPath
-import ast,csv,importlib.util,os,sys,unittest
+import ast,csv,importlib.util,json,os,sys,tempfile,unittest
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/"code"))
 from verify_results import score_metrics,align,recorded_relative_path,digest
@@ -53,14 +53,25 @@ class ArtifactGuards(unittest.TestCase):
         with self.assertRaises(ValueError):
             align([{"label":"1","pair_id":"wrong"}],[{"label":"1","pair_id":"actual"}])
     def test_archived_training_input_is_rejected_before_loading_images(self):
-        tree=ast.parse((ROOT/"code/train.py").read_text(encoding="utf-8"))
-        fn=next(x for x in tree.body if isinstance(x,ast.FunctionDef) and x.name=="read_rows")
-        namespace={"Path":Path,"csv":csv}
-        exec(compile(ast.Module(body=[fn],type_ignores=[]),"<trainer input guard>","exec"),namespace)
-        with self.assertRaisesRegex(ValueError,"content-unique"):
-            namespace["read_rows"](ROOT/"manifests/crop_manifest_training_person_disjoint.csv")
+        # Execute the actual CPU trainer's input guards without importing torch.
+        source=ROOT/'reproduction/research_completion_2026-11-02/train_cpu.py'
+        tree=ast.parse(source.read_text(encoding='utf-8'))
+        main=next(x for x in tree.body if isinstance(x,ast.FunctionDef) and x.name=='main')
+        def assigns(node,name):
+            return isinstance(node,ast.Assign) and any(isinstance(t,ast.Name) and t.id==name for t in node.targets)
+        start=next(i for i,x in enumerate(main.body) if assigns(x,'manifest'))
+        end=next(i for i,x in enumerate(main.body) if assigns(x,'labels'))
+        guards=compile(ast.Module(body=main.body[start:end],type_ignores=[]),str(source),'exec')
+        with tempfile.TemporaryDirectory() as directory:
+            experiment=Path(directory)
+            manifest=experiment/'training_manifest.csv'
+            manifest.write_bytes((ROOT/'manifests/crop_manifest_training_person_disjoint.csv').read_bytes())
+            (experiment/'EXPERIMENT_PLAN.json').write_text(json.dumps({'manifest_sha256':digest(manifest)}))
+            with self.assertRaisesRegex(ValueError,'Repeated content'):
+                exec(guards,{'csv':csv,'sha':digest,'EXPERIMENT':experiment,'DATA':experiment})
     def test_clean_manifest_has_unique_content_and_no_label_split_overlap(self):
-        with (ROOT/"manifests/cleaned/rof_training_clean.csv").open(encoding="utf-8") as f:rs=list(csv.DictReader(f))
+        with (ROOT/"manifests/cpu_followup/training_manifest.csv").open(encoding="utf-8") as f:rs=list(csv.DictReader(f))
+        self.assertEqual(len(rs),6171)
         self.assertEqual(len(rs),len({r["sha256"] for r in rs}))
         ids={}
         for r in rs:ids.setdefault(r["identity"],set()).add(r["split"])

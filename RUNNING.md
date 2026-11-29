@@ -116,6 +116,14 @@ Restart the same coordinator command to resume a compatible incomplete run. Chec
 
 Sleep pauses execution; shutdown stops it. Keep the computer powered and awake. Recorded elapsed times include interruptions and are not uninterrupted timing benchmarks.
 
+The preserved numerical and recovery tests can be run without starting training, from the repository root with the recorded dependencies installed:
+
+```sh
+python -m unittest discover -s reproduction/research_completion_2026-11-02 -p "test_cpu_*.py" -v
+```
+
+These check validation thresholds, input hashes, bootstrap calculations and optimizer/RNG recovery. They do not initialize or train a DINOv2 model.
+
 ## 7. Summaries, controls and figures
 
 After the new evaluations finish, from `data_plan/`:
@@ -136,6 +144,10 @@ python code/regenerate_completed_assets.py
 ```
 
 These regenerate the sensitivity analysis and five figures from that copy's saved results. To analyse a new run, arrange its outputs in a separate matching result layout first. Do not mix new and archived scores.
+
+The earlier input manifests and exclusion records remain under `manifests/` to explain the final protocol. `prepare_experiment.py` under the executed-source directory reconstructs the ROF protocol from the retained image inventory, near-duplicate candidates and upstream annotation tree. The exclusion of the confirmed photograph was a recorded manual decision; new candidate lists need review. Run protocol preparation only in a separate workspace, as it writes its `experiment/` files. Training uses the supplied frozen files directly and does not need protocol preparation to be rerun.
+
+Standalone figure PDFs have one copy in `submission_ieee/`. Both venue manuscripts draw their figures inline.
 
 ## 8. Compile and package the papers
 

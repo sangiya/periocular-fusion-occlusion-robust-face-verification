@@ -9,7 +9,7 @@ This study compares five DINOv2 configurations: frozen whole-face features with 
 | Location | Contents |
 | --- | --- |
 | `reproduction/research_completion_2026-11-02/` | Executed CPU training and testing code, runtime, experiment settings and recovery tests |
-| `code/` | Data preparation, reference models, evaluation, plotting and result checks |
+| `code/` | Data preparation, evaluation, plotting and result checks |
 | `manifests/` | Image paths, identities, splits, hashes, pair lists and exclusions |
 | `results/cpu_clean/` | Training progress, evaluation reports, raw scores and three-seed summaries |
 | `results/sface/`, `results/shared_crop_sface/` | Aligned and shared-crop SFace tests |
@@ -27,6 +27,8 @@ python code/verify_results.py
 python -m unittest discover -s code/tests -v
 python run_seed_sweep.py --status
 ```
+
+The final trainer is `reproduction/research_completion_2026-11-02/train_cpu.py`; its evaluator is `evaluate_cpu.py` in the same directory.
 
 These checks use Python only. They recompute stored-score metrics, compare tables, and check source and protocol hashes. They do not load images, repeat neural inference or require a GPU.
 

@@ -7,6 +7,7 @@ data_plan/
   publication_release/
   data/
     ROF/images/{masked,neutral,sunglasses}/...
+    ROF/ROF/<condition>/*.pkl
     mfr2/<identity>/*.png
     mfr2/pairs.txt
     mfr2/mfr2_labels.txt
