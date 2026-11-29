@@ -1,14 +1,11 @@
-# Final source entry points
+# Source entry points
 
-- `verify_results.py`: final CPU/SFace evidence, final manuscript tables, source dependencies and build bindings.
-- `verify_completed_cpu.py`: all fifteen completed models, 120 raw scores and calibrated operating points.
-- `verify_strengthening.py`: shared-crop SFace and nine-identity cohort sensitivity.
-- `verify_final_documents.py`: thirteen measured tables, matching IEEE/arXiv sources, thirty-eight references and two source ZIPs.
-- `regenerate_completed_assets.py`: the five measured publication plots.
-- `evaluate_shared_crop_sface.py` and `analyze_masked_identity_sensitivity.py`: recorded additional controls; their signed source bytes are retained.
-- Remaining data/preprocessing modules and frozen input manifests preserve protocol construction and auditing. The final training input is exclusively `manifests/cpu_followup/training_manifest.csv`; original audit inputs must not be substituted.
-- `../reproduction/research_completion_2026-11-02/`: byte-preserved executed CPU sources and runtime. Follow the root reproduction guide; do not edit signed source bytes or misrepresent old weights as newly trained models.
+- `verify_results.py`: check archived scores, calibration, hashes and CSV result tables.
+- `verify_completed_cpu.py`: the 15 CPU models and their 120 score files.
+- `verify_strengthening.py`: shared-crop SFace and masked-identity sensitivity results.
+- `verify_result_tables.py`: compare numerical CSV tables with evaluation records.
+- `check_paired_intervals.py`: independently reconstruct paired resampling intervals (NumPy).
+- `regenerate_completed_assets.py`: regenerate five plots in `results/figures/` (NumPy and Matplotlib).
+- `evaluate_shared_crop_sface.py` and `analyze_masked_identity_sensitivity.py`: additional recorded controls.
 
-No training is needed for score-level verification. Image and checkpoint binaries are excluded. Obsolete paper-generation and old-sweep asset writers have been removed from the active release.
-
-For final-model training and evaluation, use the preserved CPU coordinator and trainer under `reproduction/`; `code/train.py` is the reference implementation, not the entry point for the completed CPU sweep. Preprocessing/reference modules remain to trace input construction and guard against substituting original audit inputs for the final manifest.
+The final training and evaluation entry points are under `../reproduction/research_completion_2026-11-02/`. Those executed files and their manifests retain their original bytes because result signatures bind their hashes. `code/train.py` is a reference implementation, not the completed CPU sweep entry point. Use `manifests/cpu_followup/training_manifest.csv` for the final experiment.

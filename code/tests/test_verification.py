@@ -65,5 +65,29 @@ class ArtifactGuards(unittest.TestCase):
         ids={}
         for r in rs:ids.setdefault(r["identity"],set()).add(r["split"])
         self.assertTrue(all(len(x)==1 for x in ids.values()))
+
+    def test_exported_result_tables_match_evaluation_records(self):
+        from verify_result_tables import verify_tables
+        counts=verify_tables(ROOT)
+        self.assertEqual(counts['result_tables'],13)
+        self.assertEqual(counts['headline_mean_SD_cells'],200)
+
+    def test_altered_result_table_auc_is_rejected(self):
+        import shutil,tempfile
+        from verify_result_tables import verify_tables
+        with tempfile.TemporaryDirectory(prefix='result-table-test-') as name:
+            fixture=Path(name)
+            required=list((ROOT/'results/tables').glob('*.csv'))
+            required+=list((ROOT/'results/cpu_clean/evaluation').glob('*/EVALUATION_REPORT.json'))
+            required+=[ROOT/'results/sface/BASELINE_REPORT.json',ROOT/'results/shared_crop_sface/REPORT.json']
+            for source in required:
+                target=fixture/source.relative_to(ROOT)
+                target.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copyfile(source,target)
+            path=fixture/'results/tables/rof_masked.csv'
+            with path.open(encoding='utf-8',newline='') as f:rows=list(csv.reader(f))
+            rows[1][1]='0.0000 +/- 0.000'
+            with path.open('w',encoding='utf-8',newline='') as f:csv.writer(f).writerows(rows)
+            with self.assertRaises(AssertionError):verify_tables(fixture)
 if __name__=="__main__":unittest.main()
 

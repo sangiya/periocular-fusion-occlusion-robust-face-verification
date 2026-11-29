@@ -1,0 +1,6 @@
+Model,Comparison
+M0,"Frozen encoder, trained projection Baseline heads"
+M1,Full face DINOv2 + LoRA Adaptation
+M2,Periocular DINOv2 + LoRA Periocular only
+M3,"Two LoRA, fixed fusion No gate"
+M4,"Two LoRA, learned gate Fusion"
