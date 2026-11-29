@@ -1,10 +1,10 @@
-# Running the experiment
+# Execution
 
-Use the repository folder name `publication_release`. The executed CPU code expects this folder beside the datasets and working folders. Use a separate checkout for new runs so that the released results remain intact.
+Folders for ‘publication_release’, ‘data’ and ‘work’ need to be present and new checkouts should be used to ensure outputs are static.
 
-## 1. Check the stored results
+## 1. Verification
 
-From `publication_release/`:
+In folder ‘publication_release/’ execute:
 
 ```sh
 python code/verify_results.py
@@ -12,9 +12,9 @@ python -m unittest discover -s code/tests -v
 python run_seed_sweep.py --status
 ```
 
-These commands need Python's standard library only. They do not repeat training or inference. A passing check does not establish data permissions.
+Only base python packages are used. There is no re-training and/or re-inference. Being able to verify outputs does not imply data availability.
 
-## 2. Arrange the training workspace
+## 2. Training
 
 ```text
 data_plan/
@@ -24,146 +24,130 @@ data_plan/
   work/
 ```
 
-Copy the executed-source directory to the sibling location shown above. From `data_plan/`, in PowerShell:
+Place code to execute in the above-level folder. In PowerShell in folder ‘data_plan/’:
 
 ```powershell
 Copy-Item -LiteralPath publication_release/reproduction/research_completion_2026-11-02 -Destination research_completion_2026-11-02 -Recurse
 ```
 
-On Linux or macOS:
+Or, for Linux/macOS:
 
 ```sh
 cp -R publication_release/reproduction/research_completion_2026-11-02 research_completion_2026-11-02
 ```
 
-Use a new destination. Keep `experiment/` and `cpu_runs/runtime/` with the scripts. Do not merge into an older training run. The released copy excludes checkpoints, caches and live process files. Its trainer and runtime retain their recorded bytes.
+Ensure that the destination is distinct. As before, scripts should also be kept in ‘experiment/’ and ‘cpu_runs/runtime/’. No connection should be made to previous training. Whereas the reproduced output has runtime code, it does not contain model checkpoints, or cache and temporary files. Both the trainer and runtime keep a record of their source code bytes.
 
-## 3. Install the environment and cache DINOv2
+## 3. Environment and DINOv2 cache
 
-The completed run used Windows, Python 3.11 and CPU PyTorch. From `data_plan/`:
+Windows, Python 3.11 and CPU PyTorch were used for completion. Within ‘data_plan/’:
 
 ```sh
 python -m venv .venv
 ```
 
-Activate with `.venv\Scripts\Activate.ps1` in PowerShell, or `source .venv/bin/activate` in a POSIX shell. Then:
+Use .venv\Scripts\Activate.ps1 (PowerShell) or .venv/bin/activate (POSIX shell) to initiate this. Then execute:
 
 ```sh
 python -m pip install -r publication_release/configs/requirements-cpu-completed.txt
 python -m pip check
 ```
 
-The requirements file is the installed-environment snapshot; wheel availability and compatibility on another system are not guaranteed. Use a compatible CPU PyTorch build and record any changes with the new run. [ENVIRONMENT.md](ENVIRONMENT.md) gives the experimental settings.
+Software versions are specified at a particular point in time. There are no assurances that packages will be both available and suitable for alternative environments. Appropriate CPU PyTorch should be chosen and any changes made for the new execution noted. Additional environmental details are detailed in ENVIRONMENT.md.
 
-The trainer sets offline mode. Cache its pretrained model while online, using the same user and cache as the later training run:
+Training is conducted in offline mode. Online, the trainer’s pre-trained model is cached under the same user account and cache as for subsequent training:
 
 ```sh
 python -c "from transformers import AutoModel; AutoModel.from_pretrained('facebook/dinov2-base')"
 ```
 
-Unset any enclosing shell's `HF_HUB_OFFLINE` and `TRANSFORMERS_OFFLINE` variables for this download. Model terms apply separately.
+Verify that neither the HF_HUB_OFFLINE nor TRANSFORMERS_OFFLINE environment variables are active in the current shell. Moreover, these pertain to different models.
 
-## 4. Prepare and check images
+## 4. Data and results checking
 
-Follow [DATASETS.md](DATASETS.md). Put source images under `data_plan/data/` and restore existing periocular crops under `data_plan/work/` if available. From `data_plan/`:
+See DATASETS.md. Data should be deposited in ‘data_plan/data/'. Previous periocular crop data may also be re-introduced in ‘data_plan/work/'. Again in ‘data_plan/’:
 
 ```sh
 python publication_release/tools/prepare_inputs.py --data-root . --report input_check.json
 ```
 
-The helper checks source-image hashes, required files and recorded evaluation-crop hashes. Training crops without an archived crop hash are counted separately; existence alone cannot certify their original bytes.
+This checks data, and confirms essential data and periocular crop hash existence. Data containing training crops but without a periocular crop hash is separately investigated. Having data does not necessarily mean original bytes have been retained.
 
-To create missing crops at the exact paths named in the final manifests:
+To generate periocular crops at the exact positions detailed in terminal manifests:
 
 ```sh
 python publication_release/tools/prepare_inputs.py --data-root . --create-crops --report crop_preparation.json
 ```
 
-It uses the included MediaPipe crop function with margin 0.20 and size 224. It preserves existing crops and manifests. It checks available hashes and fails on missing inputs, detection failures or mismatches. Do not ignore mismatches or substitute whole-face inputs for failed periocular crops. Different source images, MediaPipe or JPEG implementations may prevent exact reconstruction.
+MediaPipe is used for periocular cropping. Parameters are a 0.20 padding and 224 pixels. Current periocular crops and manifests are retained. Hashes are checked and where data, detection and/or hashes are missing, warnings are issued. Pay attention to discrepancies and do not substitute general facial data for failed periocular data. Variance between source, MediaPipe and/or JPEG data may prevent perfect reproducibility.
 
-The row-by-row implementation is `code/generate_periocular_mediapipe.py`. Its default margin is 0.35, whereas the reported experiment used 0.20. Use the helper for frozen paths: generating filenames from a differently ordered manifest would change their meaning.
+Code to generate periocular crops is in code/generate_periocular_mediapipe.py. Although default padding is 0.35, 0.20 was used for experimentation. This script should be used when periocular crop positions are fixed. Should the manifest order change then so too would file names and data importance.
 
-## 5. Train and test on CPU
+## 5. CPU training and evaluation
 
-From `data_plan/`:
+In ‘data_plan/’:
 
 ```sh
 python -u research_completion_2026-11-02/run_cpu_sweep.py
 ```
 
-The coordinator trains and evaluates five configurations with seeds 7, 42 and 123. Recorded settings are five full epochs, batch size 16, eight CPU threads, AdamW learning rate 0.0001 and weight decay 0.0001. The reported runs have no batch limit.
+The coordinator trains and evaluates three seeds (7, 42 and 123) in five settings. Run parameters are 5 epochs, batch size 16, 8 CPU threads, and trainer: AdamW with a learning rate of 0.0001 and a weight decay of 0.0001. There is no batch-count limit; the batch size is 16.
 
-To run one model instead of the sweep:
+For individual model training and evaluation:
 
 ```sh
 python -u research_completion_2026-11-02/train_cpu.py --seed 42 --variant gated_fusion --threads 8
+```
+```sh
 python -u research_completion_2026-11-02/evaluate_cpu.py --seed 42 --variant gated_fusion --threads 8
 ```
 
-Valid variants are `frozen_whole`, `whole_lora`, `peri_lora`, `fixed_fusion` and `gated_fusion`. Run one coordinator at a time. Its process lock was implemented for Windows; saved-score portability checks do not establish cross-platform training equivalence.
+Options for --variant are frozen_whole, whole_lora, peri_lora, fixed_fusion and gated_fusion. Only one coordinator should be run at a time. Process blocking was designed for Windows. Equal training performance across platforms cannot be assured due to the incompatibility of score checking via transferable files.
 
-New checkpoints go to `research_completion_2026-11-02/cpu_runs/checkpoints/`, evaluation files to `cpu_runs/evaluation/`, and console logs to `cpu_runs/logs/`. These are separate from `publication_release/results/cpu_clean/`. Do not present archived results as outputs of a new run.
+New checkpoints are saved to research_completion_2026-11-02/cpu_runs/checkpoints/. Evaluation results are saved to cpu_runs/evaluation/. Logs are also saved to cpu_runs/logs/. These are separate from publication_release/results/cpu_clean/. Published results must not be mistaken for new run outputs.
 
-## 6. Monitor and resume
+## 6. Monitoring and resuming
 
-Once the coordinator has written its first status file:
+After the initial creation of a coordinator status file:
 
 ```sh
 python research_completion_2026-11-02/status_cpu.py
 ```
 
-Restart the same coordinator command to resume a compatible incomplete run. Checkpoints contain model and optimizer state, sample order, next-batch position and random-number-generator states. They are saved about every ten minutes and at epoch boundaries. Unsaved batches are repeated. A changed resume signature causes an error.
+Issue the original coordinator command to resume a suitable mid-way run. Checkpoints contain model, optimiser, shuffling, batch and random state. They are roughly created every 10 minutes and on moving between epochs. Any missed batches are re-run. An alternate resuming signature results in an error.
 
-Sleep pauses execution; shutdown stops it. Keep the computer powered and awake. Recorded elapsed times include interruptions and are not uninterrupted timing benchmarks.
+Runs can be paused and stopped. The computer must stay on and functioning. Overall times incorporate pauses.
 
-The preserved numerical and recovery tests can be run without starting training, from the repository root with the recorded dependencies installed:
+Even without training, post-run results and resuming checks can be made from the repository root using already installed dependencies:
 
 ```sh
 python -m unittest discover -s reproduction/research_completion_2026-11-02 -p "test_cpu_*.py" -v
 ```
 
-These check validation thresholds, input hashes, bootstrap calculations and optimizer/RNG recovery. They do not initialize or train a DINOv2 model.
+Scripts check evaluation boundaries, data, bootstrapping and resuming of both optimiser and random states. No DINOv2 model is initialised or trained.
 
-## 7. Summaries, controls and figures
+## 7. Investigation, controls and representation
 
-After the new evaluations finish, from `data_plan/`:
+After new evaluation, within ‘data_plan/’:
 
 ```sh
 python research_completion_2026-11-02/summarize_cpu_results.py
 ```
 
-This reads the new reports and writes summary and paired-comparison results under the new run's `cpu_runs/` directory. Check its completion state and model count.
+This investigates new reports and builds summary and comparative information about the new run in the cpu_runs/ folder. Confirm run and model numbers. Parallel SFace is controlled by research_completion_2026-11-02/run_sface_baseline.py. It is expected that ‘models/' inside this folder contains ‘models/sface.onnx’ and ‘models/yunet.onnx’. The OpenCV Zoo SFace model (face_recognition_sface_2021dec.onnx) and YuNet detector (face_detection_yunet_2023mar.onnx) should be renamed to sface.onnx and yunet.onnx respectively. Compare the hashes of these files with those in results/sface/BASELINE_REPORT.json. Common crop controls are performed via `python code/evaluate_shared_crop_sface.py --data-root <data_plan> --model <sface.onnx>` using an active repository. As with data, different data preparation approaches are taken. Shared crop scripts save data to an active repository’s results folder.
 
-Aligned SFace uses `research_completion_2026-11-02/run_sface_baseline.py`. It expects `models/sface.onnx` and `models/yunet.onnx` under that directory. Use the [OpenCV Zoo SFace](https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface) `face_recognition_sface_2021dec.onnx` and [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) `face_detection_yunet_2023mar.onnx` files, saved as `sface.onnx` and `yunet.onnx`. Compare their hashes with `results/sface/BASELINE_REPORT.json`. The shared-crop control uses `code/evaluate_shared_crop_sface.py --data-root <data_plan> --model <sface.onnx>` from a working repository. These are distinct preprocessing protocols. The shared-crop script writes to that working repository's result folder.
-
-From a working copy of `publication_release/`:
+With an active ‘publication_release/’ checkout:
 
 ```sh
 python code/analyze_masked_identity_sensitivity.py
+```
+```sh
 python code/regenerate_completed_assets.py
 ```
 
-These regenerate the sensitivity analysis and five figures from that copy's saved results. To analyse a new run, arrange its outputs in a separate matching result layout first. Do not mix new and archived scores.
+These re-produce masked identity sensitivity and five representations based on saved outputs from this checkout. Before investigating new run results, its outputs should be organised in a similar manner to existing results. New and historic scores should not be combined.
 
-The earlier input manifests and exclusion records remain under `manifests/` to explain the final protocol. `prepare_experiment.py` under the executed-source directory reconstructs the ROF protocol from the retained image inventory, near-duplicate candidates and upstream annotation tree. The exclusion of the confirmed photograph was a recorded manual decision; new candidate lists need review. Run protocol preparation only in a separate workspace, as it writes its `experiment/` files. Training uses the supplied frozen files directly and does not need protocol preparation to be rerun.
+Manifests and non-manifests are stored in the ‘manifests/’ folder. From the running code, ‘prepare_experiment.py’ analyses the present list of images, near-duplicates and existing annotation structure to infer how ROF data has been pre-processed. It was deliberately decided to omit verified images. Updated near-duplicate lists must be examined. Whilst pre-processing occurs in one specific area only as it generates files for the ‘experiment/’ folder, there is no requirement to again pre-process data for training. Training can instead immediately access and utilise given frozen manifests and procedures.
 
-Standalone figure PDFs have one copy in `submission_ieee/`. Both venue manuscripts draw their figures inline.
+PDFs containing visualisations are in submission_ieee/. Hard copies also contain visualisations.
 
-## 8. Compile and package the papers
-
-Use a TeX installation with IEEEtran, PGFPlots and TikZ. All plots and the architecture diagram are inline.
-
-- In `submission_ieee/`, run `pdflatex -halt-on-error main.tex` three times, and `pdflatex -halt-on-error supplement.tex` three times.
-- In `submission_arxiv/`, run `pdflatex -halt-on-error main.tex` three times. This includes `supplement_body.tex`.
-
-Compiler outputs are `main.pdf` and `supplement.pdf`; the named release PDFs are the checked builds. Changes to sources or compiler require checking the new PDF and updating its build record.
-
-From the repository root:
-
-```sh
-python tools/package_release.py --sources-only
-python tools/package_release.py
-python tools/package_release.py --check
-```
-
-These rebuild upload ZIPs, create the full archive and check packaged hashes. Packaging does not rerun training or certify a newly compiled PDF.
